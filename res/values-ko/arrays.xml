@@ -812,35 +812,35 @@
         <item>5</item>
     </string-array>
     <string-array name="web_type_title">
-        <item>기본</item>
-        <item>제목</item>
-        <item>링크</item>
-        <item>버튼</item>
+        <item>@string/type_browse_web_default</item>
+        <item>@string/type_browse_web_heading</item>
+        <item>@string/type_browse_web_link</item>
+        <item>@string/type_browse_web_button</item>
 
-        <item>렌드마크</item>
-        <item>편집창</item>
-        <item>초점</item>
-        <item>컨트롤</item>
-        <item>이미지</item>
-        <item>체크상자</item>
-        <item>콤보상자</item>
-        <item>표</item>
-        <item>목록</item>
-        <item>목록항목</item>
+        <item>@string/type_browse_web_landmark</item>
+        <item>@string/type_browse_web_edit</item>
+        <item>@string/type_browse_web_focusable</item>
+        <item>@string/type_browse_web_control</item>
+        <item>@string/type_browse_web_image</item>
+        <item>@string/type_browse_web_checkbox</item>
+        <item>@string/type_browse_web_combo</item>
+        <item>@string/type_browse_web_table</item>
+        <item>@string/type_browse_web_list</item>
+        <item>@string/type_browse_web_list_item</item>
 
-        <item>스크롤</item>
-        <item>보기</item>
+        <item>@string/type_browse_web_scroll</item>
+        <item>@string/type_browse_web_view</item>
 
-        <item>글자</item>
-        <item>단어</item>
-        <item>줄</item>
-        <item>문단</item>
-        <item>페이지</item>
-        <item>복사</item>
-        <item>음량</item>
-        <item>음성속도</item>
-        <item>번역 및 OCR</item>
-        <item>창</item>
+        <item>@string/type_browse_web_character</item>
+        <item>@string/type_browse_web_word</item>
+        <item>@string/type_browse_web_line</item>
+        <item>@string/type_browse_web_paragraph</item>
+        <item>@string/type_browse_web_page</item>
+        <item>@string/type_browse_web_copy</item>
+        <item>@string/type_browse_web_media_volume</item>
+        <item>@string/type_browse_web_rate</item>
+        <item>@string/type_browse_web_ocr</item>
+        <item>@string/type_browse_web_window</item>
     </string-array>
     <string-array name="hot_key_help_items" >
         <item>CTRL+DPAD_UP: 이전 읽기제어로 이동</item>
@@ -864,30 +864,30 @@
         <item>ALT+L: 목록 탐색</item>
     </string-array>
       <string-array name="view_type_title" >
-        <item>기본</item>
-        <item>텍스트</item>
-        <item>버튼</item>
-        <item>편집창</item>
-        <item>이미지</item>
-        <item>체크상자</item>
-        <item>진행율 표시줄</item>
-        <item>목록</item>
-        <item>목록 항목</item>
-        <item>초점</item>
-        <item>클릭 가능한 요소</item>
-        <item>객체</item>
-        <item>슬라이더</item>
-        <item>수직 이동</item>
-        <item>글자</item>
-        <item>단어</item>
-        <item>줄</item>
-        <item>문단</item>
-        <item>페이지</item>
-        <item>복사</item>
-        <item>음량</item>
-        <item>음성속도</item>
-        <item>번역 및 OCR</item>
-        <item>창</item>
+        <item>@string/type_browse_native_default</item>
+        <item>@string/type_browse_native_text</item>
+        <item>@string/type_browse_native_button</item>
+        <item>@string/type_browse_native_edit</item>
+        <item>@string/type_browse_native_image</item>
+        <item>@string/type_browse_native_checkbox</item>
+        <item>@string/type_browse_native_seek</item>
+        <item>@string/type_browse_native_list</item>
+        <item>@string/type_browse_native_list_item</item>
+        <item>@string/type_browse_native_focusable</item>
+        <item>@string/type_browse_native_clickable</item>
+        <item>@string/type_browse_native_node</item>
+        <item>@string/type_browse_native_scroll</item>
+        <item>@string/type_browse_native_vertical</item>
+        <item>@string/type_browse_native_character</item>
+        <item>@string/type_browse_native_word</item>
+        <item>@string/type_browse_native_line</item>
+        <item>@string/type_browse_native_paragraph</item>
+        <item>@string/type_browse_native_page</item>
+        <item>@string/type_browse_native_copy</item>
+        <item>@string/type_browse_native_media_volume</item>
+        <item>@string/type_browse_native_rate</item>
+        <item>@string/type_browse_native_ocr</item>
+        <item>@string/type_browse_native_window</item>
       </string-array>
 
 

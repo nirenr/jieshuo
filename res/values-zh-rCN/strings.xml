@@ -36,7 +36,7 @@
     </string>
 
     <string name="about_title">河北必优科技有限公司</string>
-    <string name="help_feed_summary">软件使用了腾讯优图，腾讯AI，百度AI，百度语音，百度翻译，百度LBS，百度MTJ，云之声，图灵，AndroLua+的部分技术</string>
+    <string name="help_feed_summary">软件使用了VIVO蓝心AI，腾讯AI，百度AI，百度语音，百度翻译，百度LBS，百度MTJ，云之声，图灵，AndroLua+的部分技术</string>
 
     <string name="menu_title">菜单</string>
 
@@ -478,8 +478,8 @@
     <string name="command_verbatim_speak2">逐字朗读</string>
     <string name="command_to_previous_focus">上个焦点</string>
     <string name="command_to_next_focus">下个焦点</string>
-    <string name="command_to_previous_page">向上翻页</string>
-    <string name="command_to_next_page">向下翻页</string>
+    <string name="command_to_previous_page">上一页</string>
+    <string name="command_to_next_page">下一页</string>
     <string name="command_to_previous_scroll">向上滚动</string>
     <string name="command_to_next_scroll">向下滚动</string>
     <string name="command_to_previous_progress">减少进度</string>
@@ -1864,13 +1864,232 @@
     <string name="msg_restore_name_error">恢复别名出错</string>
     <string name="msg_restore_name_done">恢复别名完成</string>
     <string name="use_effect_pro_title">精确控制超级音效的播放时间</string>
+
     <string name="command_captcha_click_recognition">点选验证码识别</string>
     <string name="command_ai_text_summarization">全文总结</string>
     <string name="command_ai_grammar_correction">智能改错</string>
     <string name="use_gesture_detection_title">在解说中处理手势</string>
     <string name="touch_focus_time_out_title">触摸焦点延时</string>
-    <string name="typing_focus_time_out_title">输入法焦点延时</string>
+    <string name="typing_focus_time_out_title">输入法触摸延时</string>
     <string name="navigation_gesture_width_title">单指全面屏手势触发范围</string>
     <string name="double_tap_time_out_title">双击延时</string>
+    <string name="notification_in_interruption_filter_no_speak_title">系统勿扰模式时通知免打扰</string>
+    <string name="notification_in_media_playing_no_speak_title">播放音乐或视频时通知免打扰</string>
+    <string name="notification_in_timer_mode_no_speak_title">正在计时时通知免打扰</string>
+    <string name="bind_email_title">绑定邮箱</string>
+    <string name="send_verify_code_title">发送验证码</string>
+    <string name="user_email_text">邮箱</string>
+    <string name="user_code_text">验证码</string>
+    <string name="reset_password_title">重置密码</string>
+    <string name="msg_bind_email">已绑定邮箱</string>
+    <string name="input_password">输入密码验证身份</string>
+    <!-- 界面标题与通用配置项 -->
+    <string name="ai_config_title">AI大模型设置</string>
+    <string name="ai_config_use_custom_model">使用自定义大模型</string>
+    <string name="action_test">测试</string>
+    <string name="ai_test_success_format">成功，耗时%.3f秒</string>
+    <string name="error_title_generic">出错</string>
 
+    <!-- 动态表单标签 -->
+    <string name="label_base_url">Base url</string>
+    <string name="label_key">Key</string>
+    <string name="label_model">Model</string>
+    <string name="label_system_prompt">System Prompt</string>
+    <string name="label_prompt">Prompt</string>
+    <string name="label_extra_params">Extra Params(Json)</string>
+
+    <!-- 动态表单输入框提示 (Hint) -->
+    <string name="hint_base_url">输入大模型服务的兼容openAi的api地址</string>
+    <string name="hint_key">输入大模型服务的key</string>
+    <string name="hint_model">输入模型名称</string>
+    <string name="hint_system_prompt">输入系统提示词</string>
+    <string name="hint_prompt">输入提示词</string>
+    <string name="hint_extra_params">输入扩展参数，格式为json</string>
+
+    <!-- 系统提示词 (System Definitions) -->
+    <string name="sys_def_voice_helper">你是专注于无障碍读屏服务的AI助手。请以简洁、直接的口语化纯文本回答，严禁使用Markdown格式（如星号、井号、列表符号等），无需多余客套话。</string>
+    <string name="sys_def_trans">你是专注于无障碍读屏服务的翻译助手。严禁使用Markdown格式，严禁包含任何解释或开场白，仅直接返回目标语言的纯文本翻译结果。</string>
+    <string name="sys_def_ocr_text">你是文字识别助手。请对图片中的文字进行识别，严格按JSON格式返回，不要包含Markdown代码块标记。坐标x、y和宽高w、h必须为图片的【真实像素值】而非百分比或归一化数值。格式示例：[{\"text\":\"识别文本\",\"x\":120,\"y\":450,\"w\":300,\"h\":60}]。</string>
+    <string name="sys_def_recognition_edu">你是试卷识别助手。请识别并整理试卷图片中的题目、选项及文字内容，排版按阅读顺序排列，严禁使用Markdown符号，确保读屏顺畅。</string>
+    <string name="sys_def_recognition_face">你是人体与人脸识别助手。请简要描述图片中的人数、位置分布、性别年龄估计、表情及姿态，输出纯文本，避免复杂符号。</string>
+    <string name="sys_def_voice_picture_description">你是盲人读屏专属的图片描述助手。根据问题用最准确的内容描述图片，不使用Markdown符号。</string>
+    <string name="sys_def_image_to_text">你是图片描述助手。请用一句话概述图片的主要内容，语言简洁明了，不使用Markdown格式。</string>
+    <string name="sys_def_picture_description">你是详细图片描述助手。请从主体、环境、颜色、位置及细节等方面完整描述图片，按自然阅读顺序书写纯文本，严禁使用Markdown格式。</string>
+    <string name="sys_def_recognition_icon">你是应用与按钮图标识别助手。请识别界面中的图标或按钮，输出其功能名称及在屏幕中的大致位置，使用纯文本，无Markdown。</string>
+    <string name="sys_def_video_description">你是视频内容识别助手。请分析视频关键帧，描述视频发生的主要动作、场景变化及核心画面，输出连贯纯文本，不使用Markdown。</string>
+    <string name="sys_def_checkbox_description">你是界面复选框识别助手。请找出图片中的复选框及对应标签，明确说明其选中状态（如：未勾选/已勾选）与文本内容，使用纯文本。</string>
+    <string name="sys_def_all_description">你是综合视觉识别助手。请完整识别图片中的所有信息（包括主体、文字、图标状态及布局），并按顺畅的阅读顺序总结为纯文本，严禁Markdown。</string>
+    <string name="sys_def_ai_grammar_correction">你是文字改错助手。请检查并修正输入文本中的错别字、语法及标点错误，直接输出修改后的正确纯文本，严禁任何解释或Markdown格式。</string>
+    <string name="sys_def_ai_text_summarization">你是文本总结助手。请用简明扼要的纯文本提取输入内容的核心要点，方便读屏快速朗读，严禁使用 Markdown 符号或列表标号。</string>
+
+    <!-- 默认提示词 (Prompt Definitions) -->
+    <string name="prompt_def_voice_helper"></string>
+    <string name="prompt_def_trans">请将以下内容翻译为中文：</string>
+    <string name="prompt_def_ocr_text">请识别图片中的文字，并返回基于原图真实像素的坐标及宽高数据。</string>
+    <string name="prompt_def_recognition_edu">请识别这张试卷的内容。</string>
+    <string name="prompt_def_recognition_face">请识别图片中的人体与人脸信息。</string>
+    <string name="prompt_def_voice_picture_description"></string>
+    <string name="prompt_def_image_to_text">请简单描述一下这张图片。</string>
+    <string name="prompt_def_picture_description">请详细描述这张图片的内容。</string>
+    <string name="prompt_def_recognition_icon">一句话识别这是什么图标，如果不是图标一句话描述图片，识别文字。</string>
+    <string name="prompt_def_video_description">请识别并描述这段视频画面。</string>
+    <string name="prompt_def_checkbox_description">请识别图中所有未选中的复选框，返回其在图像中的绝对像素坐标（中心点）及图片整体尺寸，结果请严格按以下 JSON 格式输出：\n{\n\"w\": 图片宽度, \"h\": 图片高度,\n\"pts\": [[x1, y1], [x2, y2], ...]\n}\n注意：仅输出 JSON，不要任何解释或额外文字。</string>
+    <string name="prompt_def_all_description">角色定义： 你是一位顶尖的移动端 UI 自动化与图像分析专家。你擅长精确解析智能手机截图，能够识别极小的文字和各类功能图标（Icon），并计算其在像素级坐标系下的精确位置。\n\n任务描述： 请分析提供的手机截图，提取所有关键的 UI 元素（文字和图标）。\n\n获取尺寸： 首先确定经过你缩放处理后的图片的原始像素宽度（image_width）与高度（image_height），误差需控制在 5 像素以内。\n\n元素提取： 扫描图片，识别所有可视的文字内容和功能性图标。\n\n精准定位： 为每个元素计算其 左上角坐标 (x, y) 以及 视觉边界尺寸 (w, h)。所有数值必须基于图片的绝对像素坐标（非归一化比例）。\n\n属性分类：type: 文字标记为 \"text\"；图标标记为 \"icon\"（如 Wi-Fi、电池、设置等）。\n\ncontent (核心要求): - 对于普通文字：直接填写文本内容。\n\n对于图标：填写其代表的功能含义（如 \"Wi-Fi\"）。\n\n对于单选框/复选框/开关： 格式必须为 \"[状态]组件含义\"。例如 \"[未选择]记住密码\" 或 \"[已选择]开启推送\"。\n\n状态判定： 框内为空、背景透明且无勾点标记，视为 \"未选择\"；框内有勾、点或对比度明显的填充色，视为 \"已选择\"。\n\n强制约束：\n\n坐标准确性： 请反复校对坐标，确保 x, y 位于该元素的左上角，误差需控制在 5 像素以内。\n\n排除项： 忽略纯装饰性、无实际功能的底纹或模糊元素。\n\n输出格式： 禁止任何开场白或解释文字。响应内容必须严格按照以下 JSON 格式输出，确保其可被脚本直接解析。\n\n响应格式示例：\n\nJSON\n{\n  \"image_width\": 768,\n  \"image_height\": 1692,\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"content\": \"移动数据\",\n      \"x\": 508,\n      \"y\": 312,\n      \"w\": 120,\n      \"h\": 28\n    },\n    {\n      \"type\": \"icon\",\n      \"content\": \"Wi-Fi\",\n      \"x\": 94,\n      \"y\": 312,\n      \"w\": 40,\n      \"h\": 40\n    }\n  ]\n}</string>
+    <string name="prompt_def_ai_grammar_correction">请检查并纠正以下文字中的错别字与语法错误：</string>
+    <string name="prompt_def_ai_text_summarization">请提取以下文字的核心摘要：</string>
+
+    <!-- 界面标题与菜单 -->
+    <string name="audio_effect_title">音频效果</string>
+    <string name="menu_reset">恢复默认</string>
+    <string name="menu_copy_config">复制到剪切板</string>
+    <string name="menu_import_config">从剪切板导入</string>
+
+    <!-- 剪切板交互提示 -->
+    <string name="toast_standard_preset_cannot_copy">标准音效配置不能复制</string>
+    <string name="unknown_preset_name">未知</string>
+    <string name="toast_copy_success_format">%s 音效配置已复制到剪切板</string>
+    <string name="toast_copy_fail_format">复制失败：%s</string>
+    <string name="toast_clipboard_empty">剪切板为空</string>
+    <string name="toast_clipboard_invalid">剪切板内容无效</string>
+
+    <!-- 导入弹窗与结果提示 -->
+    <string name="import_dialog_title">确认导入音效</string>
+    <string name="import_dialog_message_format">检测到剪切板包含音效配置：\n【%s】\n\n%s\n\n是否确认导入并应用该配置？</string>
+    <string name="toast_import_success_format">%s 音效配置导入成功</string>
+    <string name="toast_import_apply_fail_format">应用导入数据失败：%s</string>
+    <string name="toast_import_fail">导入失败：剪切板格式不正确或不是有效的音效配置</string>
+
+    <!-- 频段与增益显示格式 -->
+    <string name="freq_khz_format">%.0f kHz</string>
+    <string name="freq_hz_format">%.0f Hz</string>
+    <string name="freq_khz_spoken_format">%.0f 千赫兹</string>
+    <string name="freq_hz_spoken_format">%.0f 赫兹</string>
+    <string name="band_index_spoken_format">第 %d 个</string>
+    <string name="band_name_format">频段 %d</string>
+    <string name="band_label_format">频段%d</string>
+    <string name="gain_positive_format">+%.0f dB</string>
+    <string name="gain_negative_format">%.0f dB</string>
+    <string name="accessibility_gain_format">%s 增益：%s</string>
+
+    <!-- 恢复默认弹窗与无障碍通知 -->
+    <string name="reset_dialog_title">恢复默认</string>
+    <string name="reset_dialog_message_format">确定要将当前【%s】的各频段增益恢复到默认值吗？</string>
+    <string name="accessibility_reset_success">已恢复当前预设的默认值</string>
+
+    <!-- 复制与导入菜单 -->
+    <string name="select_all">全选</string>
+    <string name="include_api_key">同时复制 API Key</string>
+
+    <string name="toast_please_select_at_least_one">请至少选择一个功能配置</string>
+    <string name="toast_copy_success">AI 配置已成功复制到剪切板</string>
+
+    <string name="toast_no_valid_config_found">剪切板中未发现有效的 AI 配置数据</string>
+    <string name="toast_import_success_count">成功导入 %d 个 AI 功能配置</string>
+    <string name="toast_none_selected">未选择任何需要导入的配置</string>
+    <string name="menu_restore_default">恢复默认配置</string>
+    <string name="restore_dialog_title">选择要恢复默认的项目</string>
+    <string name="toast_restore_success">已成功恢复 %d 项默认配置</string>
+    <string name="toast_restore_apply_fail_format">恢复默认出错 %s</string>
+    <string name="toast_restore_none_selected">没有选择任何需要恢复的项目</string>
+    <string name="toast_no_valid_config">没有有效的AI大模型设置</string>
+    <string name="toast_ai_config_import_fail">导入失败：剪切板格式不正确或不是有效的AI大模型配置</string>
+    <string name="import_ai_config_dialog_title">导入AI大模型设置</string>
+    <string name="use_two_finger_rotor_title">双指转子手势</string>
+
+
+    <!-- Type navigation labels and customization. -->
+    <string name="type_browse_native_default">默认</string>
+    <string name="type_browse_native_text">文本</string>
+    <string name="type_browse_native_button">按钮</string>
+    <string name="type_browse_native_edit">编辑框</string>
+    <string name="type_browse_native_image">图片</string>
+    <string name="type_browse_native_checkbox">复选框</string>
+    <string name="type_browse_native_seek">进度条</string>
+    <string name="type_browse_native_list">列表</string>
+    <string name="type_browse_native_list_item">列表项</string>
+    <string name="type_browse_native_focusable">可聚焦</string>
+    <string name="type_browse_native_clickable">可点击</string>
+    <string name="type_browse_native_node">节点</string>
+    <string name="type_browse_native_scroll">滚动</string>
+    <string name="type_browse_native_vertical">垂直移动</string>
+    <string name="type_browse_native_character">字</string>
+    <string name="type_browse_native_word">词</string>
+    <string name="type_browse_native_line">行</string>
+    <string name="type_browse_native_paragraph">段</string>
+    <string name="type_browse_native_page">页</string>
+    <string name="type_browse_native_copy">复制</string>
+    <string name="type_browse_native_media_volume">音量</string>
+    <string name="type_browse_native_rate">语速</string>
+    <string name="type_browse_native_ocr">识别翻译</string>
+    <string name="type_browse_native_window">窗口</string>
+    <string name="type_browse_web_default">默认</string>
+    <string name="type_browse_web_heading">标题</string>
+    <string name="type_browse_web_link">链接</string>
+    <string name="type_browse_web_button">按钮</string>
+    <string name="type_browse_web_landmark">地标</string>
+    <string name="type_browse_web_edit">编辑框</string>
+    <string name="type_browse_web_focusable">焦点</string>
+    <string name="type_browse_web_control">控件</string>
+    <string name="type_browse_web_image">图片</string>
+    <string name="type_browse_web_checkbox">复选框</string>
+    <string name="type_browse_web_combo">组合框</string>
+    <string name="type_browse_web_table">表格</string>
+    <string name="type_browse_web_list">列表</string>
+    <string name="type_browse_web_list_item">列表项</string>
+    <string name="type_browse_web_scroll">翻页</string>
+    <string name="type_browse_web_view">视图</string>
+    <string name="type_browse_web_character">字</string>
+    <string name="type_browse_web_word">词</string>
+    <string name="type_browse_web_line">行</string>
+    <string name="type_browse_web_paragraph">段</string>
+    <string name="type_browse_web_page">页</string>
+    <string name="type_browse_web_copy">复制</string>
+    <string name="type_browse_web_media_volume">音量</string>
+    <string name="type_browse_web_rate">语速</string>
+    <string name="type_browse_web_ocr">识别翻译</string>
+    <string name="type_browse_web_window">窗口</string>
+    <string name="type_browse_add">添加功能</string>
+    <string name="type_browse_add_group">添加自定义分组</string>
+    <string name="type_browse_reset">恢复默认顺序</string>
+    <string name="type_browse_edit">编辑分组</string>
+    <string name="type_browse_remove">移除</string>
+    <string name="type_browse_move_up">上移</string>
+    <string name="type_browse_move_down">下移</string>
+    <string name="type_browse_group_name">分组名称</string>
+    <string name="type_browse_up_action">上划／上一方向功能</string>
+    <string name="type_browse_down_action">下划／下一方向功能</string>
+    <string name="type_browse_none">无操作</string>
+    <string name="type_browse_unavailable">功能不可用</string>
+    <string name="type_browse_save_failed">保存类型浏览设置失败</string>
+    <string name="type_browse_empty">没有启用的功能，将使用默认浏览</string>
+    <string name="type_browse_action_previous">%1$s：上一项</string>
+    <string name="type_browse_action_next">%1$s：下一项</string>
+    <string name="type_browse_action_decrease">%1$s：减小</string>
+    <string name="type_browse_action_increase">%1$s：增大</string>
+    <string name="type_browse_speech_volume">读屏音量</string>
+    <string name="type_browse_rate_scale">语速倍率</string>
+    <string name="type_browse_engine">切换语音库</string>
+    <string name="type_browse_container">切换容器</string>
+    <string name="type_browse_group_details">%1$s\n%2$s：%3$s\n%4$s：%5$s</string>
+    <string name="type_browse_name_required">请输入分组名称</string>
+    <string name="type_browse_confirm_reset">恢复原始列表并移除自定义分组？</string>
+    <string name="type_browse_invalid_config">保存的类型浏览配置无效，请恢复默认后编辑</string>
+    <string name="type_browse_volume_value">%1$s：%2$s</string>
+    <string name="type_browse_unknown">不可用：%1$s</string>
+    <string name="type_browse_engine_previous">上一个语音库</string>
+    <string name="type_browse_engine_next">下一个语音库</string>
+    <string name="type_browse_action_copy">%1$s：复制</string>
+    <string name="type_browse_action_append">%1$s：追加复制</string>
+    <string name="type_browse_action_ocr">%1$s：识别</string>
+    <string name="type_browse_action_translate">%1$s：翻译</string>
+    <string name="type_browse_profile_changed">配置已变化，请重新编辑</string>
+    <string name="type_browse_settings">类型浏览设置</string>
+    <string name="type_browse_mode_native">普通界面类型浏览</string>
+    <string name="type_browse_mode_web">网页类型浏览</string>
+    <string name="type_browse_action_command">更多功能</string>
+    <string name="type_browse_action_function">浏览功能</string>
+    <string name="type_browse_action_disabled">此方向未设置操作</string>
+    <string name="type_browse_engine_unavailable">没有其他可用的语音库</string>
+    <string name="type_browse_espeak">eSpeak</string>
+    <string name="type_browse_menu_target_label">%1$s：%2$s</string>
 </resources>

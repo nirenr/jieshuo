@@ -722,28 +722,25 @@ Actions menu: \n
         </item>
     </string-array>
     <string-array name="voice_helper_help_items">
-        <item>Open the given program: Open application name</item>
-        <item>Install the given program: install Application Name</item>
-        <item>Uninstall the given program: uninstall Application Name</item>
-        <item>Read Everything: Read the whole screen</item>
-        <item>Read aloud: read aloud and follow the cursor</item>
-        <item>Current Brightness: read the environment\'s brightness.</item>
-        <item>Click: activate the focused element.</item>
-        <item>Activate specified item: activate item with the specified name</item>
-        <item>Copy currently focused item: Copy the currently focused item to the clipboard</item>
-        <item>Translate: Translate the currently focused text.</item>
-        <item>Translate LanguageName: Translate the currently focused text to a given language</item>
-        <item>Select: Selects the given text</item>
-        <item>Send a message in the qq WeChat chat window: Hello send</item>
-        <item>ENter Text: Enters the spoken text in the text box</item>
-        <item>Long Input: Long dictation mode</item>
-        <item>Check weather: checks the weather</item>
-        <item>Check the ticket: checks the train tickets.</item>
-        <item>Tell the recipe: check the recipe for a given food.</item>
-        <item>Tell a joke: tells a random joke</item>
-        <item>Copy the response: copies the response of a given command.</item>
-        <item>There are more features waiting for being discovered.</item>
-
+        <item>L\'assistant nous permet d\'appeler les commandes vocales intégrées et personnalisées, les fonctions intégrées et personnalisées, les plugins, les outils, les applications, ainsi que certaines sections des paramètres.</item>
+        <item>Il nous permet également de cliquer sur les éléments en prononçant leur nom ou une partie de celui-ci, et d\'utiliser tous les types de dictée vocale. De plus, si aucun élément correspondant n\'est trouvé parmi les précédents, l\'assistant vocal d\'intelligence artificielle est activé, vous permettant ainsi d\'interagir avec l\'assistant d\'IA en l\'interrogeant sur le contenu de l\'écran, le contenu du focus ou tout autre sujet.</item>
+        <item>L\'interaction avec ces éléments se fait soit par la voix, soit par le texte, et cela se choisit dans : Paramètres avancés / Assistant vocal et traduction.</item>
+        <item>Pour les éléments appelés par la voix, leurs noms doivent être identiques à l\'orthographe vocale de Google. Et si nous les appelons par le texte, nous devons écrire le texte en parfaite conformité avec les noms de ces éléments.</item>
+        <item>Nous pouvons utiliser l\'assistant sans connexion Internet, à condition de télécharger le pack de langue français depuis les paramètres de Google. Ici, nous parlons des commandes, tandis que les résultats générés par l\'IA nécessitent une connexion Internet.</item>
+        <item>Pour que l\'interaction vocale fonctionne correctement, nous allons dans : Paramètres avancés / Assistant vocal et traduction / Moteur de reconnaissance. Là, nous choisissons l\'un des deux moteurs de Google : soit la synthèse vocale, soit la reconnaissance vocale, et il est préférable de choisir le premier. Il ne faut pas non plus oublier de vérifier l\'autorisation du microphone.</item>
+        <item>L\'assistant est activé soit par un appui long sur le bouton de réduction du volume, soit par le geste de balayage vers le bas puis vers la gauche.</item>
+        <item>Liste des commandes intégrées :</item>
+        <item>Pour appeler un contact spécifique, dites "Composer" ou "Appeler" suivi du nom du contact, à condition que celui-ci soit conforme à l\'orthographe vocale de Google.</item>
+        <item>Dans n\'importe quelle zone d\'édition, dites "Envoyer" suivi du texte pour qu\'il soit dicté et envoyé directement. Cette fonctionnalité ne prend en charge que certaines applications.</item>
+        <item>Dans n\'importe quelle zone d\'édition, dites "Écrire" pour dicter un texte spécifique. Lorsque cette commande est exécutée, elle efface tout texte précédemment existant dans la zone d\'édition.</item>
+        <item>Dans n\'importe quelle zone d\'édition, dites "Dictée vocale" pour dicter. Ensuite, le microphone se réactivera automatiquement pour vous permettre d\'exécuter une autre commande, comme "Envoyer" ou toute autre fonction.</item>
+        <item>Dans n\'importe quelle zone d\'édition, dites "Dictée continue" pour lancer la dictée continue. Pour l\'arrêter, dites "Quitter l\'assistant".</item>
+        <item>Dites "Chercher" suivi du texte que vous souhaitez rechercher.</item>
+        <item>Dites "Ouvrez" suivi du nom de l\'application que vous souhaitez lancer.</item>
+        <item>Dites "Installer" suivi du nom de l\'application que vous souhaitez rechercher dans le Store.</item>
+        <item>Dites "Désinstaller" suivi du nom de l\'application que vous souhaitez supprimer du téléphone.</item>
+        <item>Dites "Cliquer" suivi du nom de l\'élément ou d\'une partie de celui-ci présent sur l\'écran actuel pour l\'activer.</item>
+        <item>Dites "Créer une commande" pour créer une commande vocale composée d\'une suite d\'ordres et de several étapes de différents types permettant de combiner tous les éléments précédents. Lorsque vous souhaitez terminer, dites "Dernière étape" afin d\'afficher la zone d\'édition pour saisir le nom de la nouvelle commande vocale. Vous pouvez annuler la création de cette nouvelle commande à n\'importe quelle étape en disant "Quitter l\'assistant".</item>
     </string-array>
 
 </resources>

@@ -45,7 +45,7 @@
         <item>@string/favorites_menu_title</item>
         <item>@string/split_edit_title</item>
         <item>@string/command_long_copy</item>
-        <!--item>@string/command_virtual_keyboard</item-->
+        <item>Tastatur anzeigen</item>
 
     </string-array>
     <string-array name="menu_def_items">
@@ -94,8 +94,8 @@
         <item>Anruf beenden</item>
         <item>Auflegen</item>
         <item>Anruf beenden</item>
-        <item>Zurück</item>
-        <item>Vorheriger</item>
+        <item>QQ-Gespräch beenden</item>
+        <item>QQ-Anruf beenden</item>
         <item>Vorheriger Medieninhalt</item>
         <item>Vorheriger Titel</item>
         <item>Zurück</item>
@@ -105,7 +105,7 @@
         <item>*Nach rechts wischen zum Annehmen*</item>
         <item>Frei sprechen</item>
         <item>Lautsprecher</item>
-        <item>Nächstes Video</item>
+        <item>Nächster Medieninhalt</item>
         <item>Nächster Titel</item>
     </string-array>
 
@@ -116,10 +116,10 @@
         <item>2</item>
     </string-array>
     <string-array name="voice_recognizer_entries">
-        <item>System engine</item>
-        <item>Engine 1</item>
-        <item>Engine 2</item>
-        <item>Engine 3</item>
+        <item>Systemmodul</item>
+        <item>Modul 1</item>
+        <item>Modul 2</item>
+        <item>Modul 3</item>
     </string-array>
     <string-array name="tts_values">
         <item>0</item>
@@ -281,31 +281,31 @@
     <string-array name="advanced_menu_items">
         <item>Fokussiertes Element übersetzen</item>
         <item>Szene erkennen</item>
-        <item>Texterkennung des Fokussierten Elementes</item>
+        <item>Text des fokussierten Elements erkennen und übersetzen</item>
         <item>Gesicht erkennen</item>
         <item>CAPTCHA erkennen</item>
         <item>Erkennungsergebnisse anzeigen</item>
         <item>Bild erkennen</item>
         <item>CAPTCHA Puzzle lösen</item>
-        <item>CAPTCHA Rechenaufgabe lösen</item>
+        <item>Prüfungserkennung</item>
     </string-array>
     <string-array name="lang_entries">
-        <item>Automatic</item>
+        <item>Automatisch</item>
         <item>Koreanisch</item>
-        <item>Chinese</item>
+        <item>Klassisches Chinesisch</item>
         <item>Chinesisch traditionell</item>
         <item>Niederländisch</item>
         <item>Thailändisch</item>
         <item>Griechisch</item>
         <item>Italienisch</item>
-        <item>Slovenisch</item>
+        <item>Slowenisch</item>
         <item>Japanisch</item>
         <item>Englisch</item>
         <item>Arabisch</item>
-        <item>Chinesisch Cantonese</item>
+        <item>Chinesisch Kantonesisch</item>
         <item>Ungarisch</item>
         <item>Estnisch</item>
-        <item>Romänisch</item>
+        <item>Rumänisch</item>
         <item>Chinesisch</item>
         <item>Tschechisch</item>
         <item>Deutsch</item>
@@ -320,178 +320,178 @@
         <item>Polnisch</item>
         <item>Vietnamesisch</item>
 
-        <item>爱尔兰语</item>
-        <item>奥克语</item>
-        <item>阿尔巴尼亚语</item>
-        <item>阿肯语</item>
-        <item>阿拉贡语</item>
-        <item>阿姆哈拉语</item>
-        <item>阿萨姆语</item>
-        <item>艾马拉语</item>
-        <item>阿塞拜疆语</item>
-        <item>阿斯图里亚斯语</item>
-        <item>奥塞梯语</item>
-        <item>奥杰布瓦语</item>
-        <item>奥里亚语</item>
-        <item>奥罗莫语</item>
-        <item>波斯语</item>
-        <item>布列塔尼语</item>
-        <item>巴什基尔语</item>
-        <item>巴斯克语</item>
-        <item>巴西葡萄牙语</item>
-        <item>白俄罗斯语</item>
-        <item>柏柏尔语</item>
-        <item>邦板牙语</item>
-        <item>北方萨米语</item>
-        <item>北索托语</item>
-        <item>本巴语</item>
-        <item>比林语</item>
-        <item>比斯拉马语</item>
-        <item>俾路支语</item>
-        <item>冰岛语</item>
-        <item>波斯尼亚语</item>
-        <item>博杰普尔语</item>
-        <item>楚瓦什语</item>
-        <item>聪加语</item>
-        <item>鞑靼语</item>
-        <item>掸语</item>
-        <item>德顿语</item>
-        <item>迪维希语</item>
-        <item>低地德语</item>
-        <item>菲律宾语</item>
-        <item>梵语</item>
-        <item>弗留利语</item>
-        <item>富拉尼语</item>
-        <item>法罗语</item>
-        <item>盖尔语</item>
-        <item>刚果语</item>
-        <item>高地索布语</item>
-        <item>高棉语</item>
-        <item>格陵兰语</item>
-        <item>格鲁吉亚语</item>
-        <item>古吉拉特语</item>
-        <item>古希腊语</item>
-        <item>古英语</item>
-        <item>瓜拉尼语</item>
-        <item>胡帕语</item>
-        <item>哈卡钦语</item>
-        <item>海地语</item>
-        <item>豪萨语</item>
-        <item>黑山语</item>
-        <item>吉尔吉斯语</item>
-        <item>加利西亚语</item>
-        <item>加拿大法语</item>
-        <item>加泰罗尼亚语</item>
-        <item>卡拜尔语</item>
-        <item>卡纳达语</item>
-        <item>卡努里语</item>
-        <item>卡舒比语</item>
-        <item>康瓦尔语</item>
-        <item>科萨语</item>
-        <item>科西嘉语</item>
-        <item>克里克语</item>
-        <item>克里米亚鞑靼语</item>
-        <item>克林贡语</item>
-        <item>克罗地亚语</item>
-        <item>克丘亚语</item>
-        <item>克什米尔语</item>
-        <item>孔卡尼语</item>
-        <item>库尔德语</item>
-        <item>拉丁语</item>
-        <item>老挝语</item>
-        <item>拉特加莱语</item>
-        <item>拉脱维亚语</item>
-        <item>林堡语</item>
-        <item>林加拉语</item>
-        <item>卢干达语</item>
-        <item>卢森堡语</item>
-        <item>卢森尼亚语</item>
-        <item>卢旺达语</item>
-        <item>立陶宛语</item>
-        <item>罗曼什语</item>
-        <item>罗姆语</item>
-        <item>逻辑语</item>
-        <item>马来语</item>
-        <item>缅甸语</item>
-        <item>马拉地语</item>
-        <item>马拉加斯语</item>
-        <item>马拉雅拉姆语</item>
-        <item>马其顿语</item>
-        <item>马绍尔语</item>
-        <item>迈蒂利语</item>
-        <item>曼克斯语</item>
-        <item>毛里求斯克里奥尔语</item>
-        <item>毛利语</item>
-        <item>孟加拉语</item>
-        <item>马耳他语</item>
-        <item>苗语</item>
-        <item>挪威语</item>
-        <item>那不勒斯语</item>
-        <item>南恩德贝莱语</item>
-        <item>南非荷兰语</item>
-        <item>南索托语</item>
-        <item>尼泊尔语</item>
-        <item>旁遮普语</item>
-        <item>帕皮阿门托语</item>
-        <item>普什图语</item>
-        <item>齐切瓦语</item>
-        <item>契维语</item>
-        <item>切罗基语</item>
-        <item>萨丁尼亚语</item>
-        <item>萨摩亚语</item>
-        <item>塞尔维亚-克罗地亚语</item>
-        <item>塞尔维亚语</item>
-        <item>桑海语</item>
-        <item>僧伽罗语</item>
-        <item>世界语</item>
-        <item>书面挪威语</item>
-        <item>斯洛伐克语</item>
-        <item>斯瓦希里语</item>
-        <item>索马里语</item>
-        <item>塞尔维亚语（西里尔）</item>
-        <item>土耳其语</item>
-        <item>塔吉克语</item>
-        <item>泰米尔语</item>
-        <item>他加禄语</item>
-        <item>提格利尼亚语</item>
-        <item>泰卢固语</item>
-        <item>突尼斯阿拉伯语</item>
-        <item>土库曼语</item>
-        <item>乌克兰语</item>
-        <item>瓦隆语</item>
-        <item>威尔士语</item>
-        <item>文达语</item>
-        <item>沃洛夫语</item>
-        <item>乌尔都语</item>
-        <item>希伯来语</item>
-        <item>西弗里斯语</item>
-        <item>西里西亚语</item>
-        <item>希利盖农语</item>
-        <item>下索布语</item>
-        <item>夏威夷语</item>
-        <item>新挪威语</item>
-        <item>西非书面语</item>
-        <item>信德语</item>
-        <item>修纳语</item>
-        <item>宿务语</item>
-        <item>叙利亚语</item>
-        <item>巽他语</item>
-        <item>印地语</item>
-        <item>印尼语</item>
-        <item>意第绪语</item>
-        <item>因特语</item>
-        <item>亚齐语</item>
-        <item>印古什语</item>
-        <item>伊博语</item>
-        <item>伊多语</item>
-        <item>约鲁巴语</item>
-        <item>亚美尼亚语</item>
-        <item>伊努克提图特语</item>
-        <item>伊朗语</item>
-        <item>扎扎其语</item>
-        <item>中古法语</item>
-        <item>祖鲁语</item>
-        <item>爪哇语</item>
+        <item>Irisch</item>
+        <item>Okzitanisch</item>
+        <item>Albanisch</item>
+        <item>Akan</item>
+        <item>Aragonesisch</item>
+        <item>Amharisch</item>
+        <item>Assamesisch</item>
+        <item>Aymara</item>
+        <item>Aserbaidschanisch</item>
+        <item>Asturisch</item>
+        <item>Ossetisch</item>
+        <item>Ojibwe</item>
+        <item>Oriya</item>
+        <item>Oromo</item>
+        <item>Persisch</item>
+        <item>Bretonisch</item>
+        <item>Baschkirisch</item>
+        <item>Baskisch</item>
+        <item>Brasilianisches Portugiesisch</item>
+        <item>Weißrussisch</item>
+        <item>Berberisch</item>
+        <item>Kapampangan</item>
+        <item>Nordsamisch</item>
+        <item>Nord-Sotho</item>
+        <item>Bemba</item>
+        <item>Bilinisch</item>
+        <item>Bislama</item>
+        <item>Belutschisch</item>
+        <item>Isländisch</item>
+        <item>Bosnisch</item>
+        <item>Bhojpuri</item>
+        <item>Tschuwaschisch</item>
+        <item>Tsonga</item>
+        <item>Tatarisch</item>
+        <item>Shan</item>
+        <item>Tetum</item>
+        <item>Dhivehi</item>
+        <item>Niederdeutsch</item>
+        <item>Filipino</item>
+        <item>Sanskrit</item>
+        <item>Friaulisch</item>
+        <item>Fulfulde</item>
+        <item>Färöisch</item>
+        <item>Schottisch-Gälisch</item>
+        <item>Kongo</item>
+        <item>Obersorbisch</item>
+        <item>Khmer</item>
+        <item>Grönländisch</item>
+        <item>Georgisch</item>
+        <item>Gujarati</item>
+        <item>Altgriechisch</item>
+        <item>Altenglisch</item>
+        <item>Guarani</item>
+        <item>Hupa</item>
+        <item>Haka-Chin</item>
+        <item>Haitianisches Kreol</item>
+        <item>Hausa</item>
+        <item>Montenegrinisch</item>
+        <item>Kirgisisch</item>
+        <item>Galicisch</item>
+        <item>Kanadisches Französisch</item>
+        <item>Katalanisch</item>
+        <item>Kabylisch</item>
+        <item>Kannada</item>
+        <item>Kanuri</item>
+        <item>Kaschubisch</item>
+        <item>Kornisch</item>
+        <item>Xhosa</item>
+        <item>Korsisch</item>
+        <item>Muskogee (Creek)</item>
+        <item>Krimtatarisch</item>
+        <item>Klingonisch</item>
+        <item>Kroatisch</item>
+        <item>Quechua</item>
+        <item>Kaschmiri</item>
+        <item>Konkani</item>
+        <item>Kurdisch</item>
+        <item>Latein</item>
+        <item>Laotisch</item>
+        <item>Lettgallisch</item>
+        <item>Lettisch</item>
+        <item>Limburgisch</item>
+        <item>Lingala</item>
+        <item>Ganda</item>
+        <item>Luxemburgisch</item>
+        <item>Russinisch</item>
+        <item>Kinyarwanda</item>
+        <item>Litauisch</item>
+        <item>Rätoromanisch</item>
+        <item>Romani</item>
+        <item>Lojban</item>
+        <item>Malaiisch</item>
+        <item>Birmanisch</item>
+        <item>Marathi</item>
+        <item>Malagasy</item>
+        <item>Malayalam</item>
+        <item>Makedonisch</item>
+        <item>Marshallesisch</item>
+        <item>Maithili</item>
+        <item>Manx</item>
+        <item>Mauritianisches Kreol</item>
+        <item>Maori</item>
+        <item>Bengalisch</item>
+        <item>Maltesisch</item>
+        <item>Hmong</item>
+        <item>Norwegisch</item>
+        <item>Neapolitanisch</item>
+        <item>Süd-Ndebele</item>
+        <item>Afrikaans</item>
+        <item>Süd-Sotho</item>
+        <item>Nepalesisch</item>
+        <item>Punjabi</item>
+        <item>Papiamento</item>
+        <item>Paschtu</item>
+        <item>Chichewa</item>
+        <item>Twi</item>
+        <item>Cherokee</item>
+        <item>Sardisch</item>
+        <item>Samoanisch</item>
+        <item>Serbokroatisch</item>
+        <item>Serbisch</item>
+        <item>Songhai</item>
+        <item>Singhalesisch</item>
+        <item>Esperanto</item>
+        <item>Bokmål (Norwegisch)</item>
+        <item>Slowakisch</item>
+        <item>Swahili</item>
+        <item>Somali</item>
+        <item>Serbisch (Kyrillisch)</item>
+        <item>Türkisch</item>
+        <item>Tadschikisch</item>
+        <item>Tamil</item>
+        <item>Tagalog</item>
+        <item>Tigrinya</item>
+        <item>Telugu</item>
+        <item>Tunesisches Arabisch</item>
+        <item>Turkmenisch</item>
+        <item>Ukrainisch</item>
+        <item>Wallonisch</item>
+        <item>Walisisch</item>
+        <item>Venda</item>
+        <item>Wolof</item>
+        <item>Urdu</item>
+        <item>Hebräisch</item>
+        <item>Westfriesisch</item>
+        <item>Schlesisch</item>
+        <item>Hiligaynon</item>
+        <item>Niedersorbisch</item>
+        <item>Hawaiisch</item>
+        <item>Nynorsk (Neunorwegisch)</item>
+        <item>N\'Ko</item>
+        <item>Sindhi</item>
+        <item>Shona</item>
+        <item>Cebuano</item>
+        <item>Syrisch</item>
+        <item>Sundanesisch</item>
+        <item>Hindi</item>
+        <item>Indonesisch</item>
+        <item>Jiddisch</item>
+        <item>Interlingua</item>
+        <item>Acehnesisch</item>
+        <item>Inguschisch</item>
+        <item>Igbo</item>
+        <item>Ido</item>
+        <item>Yoruba</item>
+        <item>Armenisch</item>
+        <item>Inuktitut</item>
+        <item>Iranisch</item>
+        <item>Zazaisch</item>
+        <item>Mittelfranzösisch</item>
+        <item>Zulu</item>
+        <item>Javanisch</item>
 
         <item>奥利亚语</item>
         <item>弗里西语</item>
@@ -739,7 +739,7 @@
     <string-array name="tts_engine_vip_entries">
         <item>System Sprachausgabe</item>
         <item>IFlytek</item>
-        <item>Uni sound</item>
+        <item>Unisound</item>
         <item>Baidu Cloud TTS</item>
     </string-array>
     <string-array name="alarm_interval_values">
@@ -750,11 +750,11 @@
         <item>60</item>
     </string-array>
     <string-array name="alarm_interval_entries">
-        <item>Nach 5 minuten</item>
-        <item>Nach 10 minuten</item>
-        <item>Nach 15 minuten</item>
-        <item>Nach 30 minuten</item>
-        <item>Nach 1 Stunde</item>
+        <item>Alle 5 Minuten</item>
+        <item>Alle 10 Minuten</item>
+        <item>Alle 15 Minuten</item>
+        <item>Alle 30 Minuten</item>
+        <item>Stündlich</item>
     </string-array>
     <string-array name="timer_interval_values">
         <item>1</item>
@@ -763,10 +763,10 @@
         <item>15</item>
     </string-array>
     <string-array name="timer_interval_entries">
-        <item>1 minute</item>
-        <item>5 minutes</item>
-        <item>10 minutes</item>
-        <item>15 minutes</item>
+        <item>1 Minute</item>
+        <item>5 Minuten</item>
+        <item>10 Minuten</item>
+        <item>15 Minuten</item>
     </string-array>
     <string-array name="alarm_hour_values">
         <item>0</item>
@@ -795,8 +795,8 @@
         <item>23</item>
     </string-array>
     <string-array name="recognizer_lang_entries">
-        <item>Chinesisch einfach</item>
-        <item>Chinesisch cantonese</item>
+        <item>Chinesisch (vereinfacht)</item>
+        <item>Chinesisch (Kantonesisch)</item>
         <item>Englisch</item>
     </string-array>
     <string-array name="recognizer_lang_values">
@@ -819,41 +819,41 @@
         <item>5</item>
     </string-array>
     <string-array name="web_type_title" >
-        <item>Standard</item>
-        <item>Überschriften</item>
-        <item>Links</item>
-        <item>Schaltflächen</item>
+        <item>@string/type_browse_web_default</item>
+        <item>@string/type_browse_web_heading</item>
+        <item>@string/type_browse_web_link</item>
+        <item>@string/type_browse_web_button</item>
 
-        <item>Regionen</item>
-        <item>Textfelder</item>
-        <item>Fokussierbare Elemente</item>
-        <item>Steuerelemente</item>
-        <item>Bilder</item>
-        <item>Kontrollkästchen</item>
-        <item>Kombinationsfelder</item>
-        <item>Formularfelder</item>
-        <item>Listen</item>
-        <item>Listeneinträge</item>
+        <item>@string/type_browse_web_landmark</item>
+        <item>@string/type_browse_web_edit</item>
+        <item>@string/type_browse_web_focusable</item>
+        <item>@string/type_browse_web_control</item>
+        <item>@string/type_browse_web_image</item>
+        <item>@string/type_browse_web_checkbox</item>
+        <item>@string/type_browse_web_combo</item>
+        <item>@string/type_browse_web_table</item>
+        <item>@string/type_browse_web_list</item>
+        <item>@string/type_browse_web_list_item</item>
 
-        <item>Scrollmodus</item>
-        <item>Bildschirmansichten</item>
+        <item>@string/type_browse_web_scroll</item>
+        <item>@string/type_browse_web_view</item>
 
-        <item>Zeichen</item>
-        <item>Wörter</item>
-        <item>Zeilen</item>
-        <item>Absätze</item>
-        <item>Seiten</item>
-        <item>Kopieren/Anhängen</item>
-        <item>Lautstärke</item>
-        <item>Sprechgeschwindigkeit</item>
-        <item>Texterkennung und Übersetzung</item>
-        <item>Fenster</item>
+        <item>@string/type_browse_web_character</item>
+        <item>@string/type_browse_web_word</item>
+        <item>@string/type_browse_web_line</item>
+        <item>@string/type_browse_web_paragraph</item>
+        <item>@string/type_browse_web_page</item>
+        <item>@string/type_browse_web_copy</item>
+        <item>@string/type_browse_web_media_volume</item>
+        <item>@string/type_browse_web_rate</item>
+        <item>@string/type_browse_web_ocr</item>
+        <item>@string/type_browse_web_window</item>
 
     </string-array>
 
     <string-array name="hot_key_help_items" >
         <item>CTRL+DPAD_UP: Vorheriges Element</item>
-        <item>CTRL+DPAD_DOWN: Nächtes Element</item>
+        <item>CTRL+DPAD_DOWN: Nächstes Element</item>
         <item>CTRL+DPAD_LEFT: Linke Kurztaste</item>
         <item>CTRL+DPAD_RIGHT: Rechte Kurztaste</item>
         <item>CTRL+PAGE_UP: Nach oben scrollen</item>
@@ -861,7 +861,7 @@
         <item>CTRL+H: Startbildschirm</item>
         <item>CTRL+N: Benachrichtigungsleiste</item>
         <item>CTRL+P: Zuletzt geöffnete Apps</item>
-        <item>CTRL+SPACE: Click</item>
+        <item>CTRL+SPACE: Klicken</item>
         <item>CTRL+L: Langer Druck</item>
         <item>CTRL+Q: Schnelleinstellungen</item>
 
@@ -875,35 +875,34 @@
 
     </string-array>
       <string-array name="view_type_title" >
-        <item>Standard</item>
-        <item>Beschriftungen</item>
-        <item>Schaltflächen</item>
-        <item>Textfelder</item>
+        <item>@string/type_browse_native_default</item>
+        <item>@string/type_browse_native_text</item>
+        <item>@string/type_browse_native_button</item>
+        <item>@string/type_browse_native_edit</item>
 
-        <item>Bilder</item>
-        <item>Kontrollkästchen</item>
-        <item>Fortschrittsanzeigen</item>
-        <item>Listen</item>
-        <item>Listenelemente</item>
-        <item>Fokusierbare Elemente</item>
-        <item>Aktivierbare Elemente</item>
-        <item>Objekte</item>
-        <item>Scrollmodus</item>
-        <item>Vertikale Navigation</item>
+        <item>@string/type_browse_native_image</item>
+        <item>@string/type_browse_native_checkbox</item>
+        <item>@string/type_browse_native_seek</item>
+        <item>@string/type_browse_native_list</item>
+        <item>@string/type_browse_native_list_item</item>
+        <item>@string/type_browse_native_focusable</item>
+        <item>@string/type_browse_native_clickable</item>
+        <item>@string/type_browse_native_node</item>
+        <item>@string/type_browse_native_scroll</item>
+        <item>@string/type_browse_native_vertical</item>
 
-        <item>Zeichen</item>
-        <item>Wörter</item>
-        <item>Zeilen</item>
-        <item>Überschriften</item>
-        <item>Seiten</item>
-        <item>Kopieren</item>
-        <item>Lautstärke</item>
-        <item>Sprechgeschwindigkeit</item>
-        <item>Texterkennung und Übersetzung</item>
-        <item>Fenster</item>
+        <item>@string/type_browse_native_character</item>
+        <item>@string/type_browse_native_word</item>
+        <item>@string/type_browse_native_line</item>
+        <item>@string/type_browse_native_paragraph</item>
+        <item>@string/type_browse_native_page</item>
+        <item>@string/type_browse_native_copy</item>
+        <item>@string/type_browse_native_media_volume</item>
+        <item>@string/type_browse_native_rate</item>
+        <item>@string/type_browse_native_ocr</item>
+        <item>@string/type_browse_native_window</item>
 
     </string-array>
-
 
 
 </resources>

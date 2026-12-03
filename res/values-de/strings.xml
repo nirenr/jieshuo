@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">Jieshuo+</string>
     <string name="accessibility_service_description">
-        Jieshuo Screenreader ist eine Software, die blinden Anwendern eine effektivere Nutzung ihres Android Smartphones ermöglicht.  Wir haben versucht, einige Inovationen einzubauen, die kein anderer Screenreader für Android derzeit bietet. Wir wissen, dass es eine Weile dauern kann, bis Sie sich mit allen Funktionen vertraut gemacht haben. Erkunden Sie einfach die vielfältigen Möglichkeiten. Weitere Hilfe finden Sie im Hilfecenter unter Einstellungen. \N
+        Jieshuo Screenreader ist eine Software, die blinden Anwendern eine effektivere Nutzung ihres Android Smartphones ermöglicht.  Wir haben versucht, einige Inovationen einzubauen, die kein anderer Screenreader für Android derzeit bietet. Wir wissen, dass es eine Weile dauern kann, bis Sie sich mit allen Funktionen vertraut gemacht haben. Erkunden Sie einfach die vielfältigen Möglichkeiten. Weitere Hilfe finden Sie im Hilfecenter unter Einstellungen. \n
         Einige Funktionen erhalten Sie nur, wenn Sie die Premium Version erwerben. Für weitere Informationen hierzu kontaktieren Sie bitte unseren Kundenservice über die offizielle Telegram Gruppe.\n
         \n
         Features: \n
@@ -37,37 +37,37 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
 
     <string name="menu_title">Hauptmenü</string>
 
-    <string name="tts_speed_title">Sprechgeschwindigkeit: </string>
+    <string name="tts_speed_title">Sprechgeschwindigkeit:</string>
     <string name="tts_speed_summary">Ermöglicht die Anpassung der Sprechgeschwindigkeit Ihrer verwendeten Sprachausgabe.</string>
 
-    <string name="usage_hints_title">Nutzungshinweise sprechen: </string>
+    <string name="usage_hints_title">Nutzungshinweise sprechen:</string>
     <string name="usage_hints_summary">Legt fest, ob für das aktuell fokussierte Element zusätzlich hilfreiche Hinweise gesprochen werden sollen. Empfohlen für Anfänger.</string>
 
-    <string name="vibrate_title">Vibrationsfeedback: </string>
+    <string name="vibrate_title">Vibrationsfeedback:</string>
     <string name="vibrate_summary">Legt fest, ob der Screenreader z. B. beim Navigieren ein haptisches Feedback geben soll.</string>
 
     <string name="use_proixmity_sensor_title">Annäherungssensor verwenden</string>
     <string name="use_proixmity_sensor_summary">Stoppt die Sprache durch Berühren des Annäherungssensors.</string>
 
-    <string name="screen_off_speak_title">Benachrichtigungen bei ausgeschalteten Bildschirm sprechen: </string>
+    <string name="screen_off_speak_title">Benachrichtigungen bei ausgeschalteten Bildschirm sprechen:</string>
     <string name="screen_off_speak_summary">Liest Benachrichtigungen bei ausgeschalteten Bildschirm.</string>
 
-    <string name="use_sound_title">Audio Feedback: </string>
+    <string name="use_sound_title">Audio Feedback:</string>
     <string name="use_sound_summary">Legt fest, ob der Screenreader akustische Orientierungsgeräusche ausgeben soll.</string>
 
-    <string name="use_list_index_title">Bereich der Listeneinträge lesen: </string>
+    <string name="use_list_index_title">Bereich der Listeneinträge lesen:</string>
     <string name="use_list_index_summary">Liest den Bereich der angezeigten Listenelemente, sowie die Position des aktuellen Elementes innerhalb der Liste.</string>
 
     <string name="use_node_title">Objektnavigation verwenden (nur erfahrene Benutzer)</string>
     <string name="use_node_summary">verwendet die Objektnavigation, bei der alle erkannten Bildschirmelemente hirarchisch dargestellt werden</string>
 
-    <string name="tts_volume_title">Sprachlautstärke: </string>
+    <string name="tts_volume_title">Sprachlautstärke:</string>
     <string name="tts_volume_summary">Legt die Lautstärke für die Sprachausgabe im Verhältnis zur Medienlautstärke fest.</string>
 
-    <string name="use_key_shortcut_title">Lautstärketasten für Kurzbefehle verwenden: </string>
+    <string name="use_key_shortcut_title">Lautstärketasten für Kurzbefehle verwenden:</string>
     <string name="use_key_shortcut_summary">Legt fest, ob die Lautstärketasten für Befehle des Screenreaders verwendet werden können.</string>
 
-    <string name="tts_speaker_title">Stimme: </string>
+    <string name="tts_speaker_title">Stimme:</string>
     <string name="tts_speaker_summary">Legt die Stimme der Sprachausgabe fest.</string>
 
     <string name="tts_settings_title">Sprachausgabe-Einstellungen</string>
@@ -79,43 +79,43 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
 
     <string name="template_stream_volume">%1$s Lautstärke ist %2$d</string>
     <string name="template_stream_volume_set">%1$s Lautstärke %2$d</string>
-    <string name="value_stream_master">"Gesamt"</string>
-    <string name="value_stream_voice_call">"Anruf"</string>
-    <string name="value_stream_system">"Systemlautstärke "</string>
-    <string name="value_stream_ring">"Klingelton"</string>
-    <string name="value_stream_music">"Medien"</string>
-    <string name="value_stream_alarm">"Wecker"</string>
-    <string name="value_stream_notification">"Benachrichtigungen"</string>
-    <string name="value_stream_dtmf">"Wähltöne"</string>
-    <string name="value_googletv_screen_saver">"Bildschirmschoner"</string>
+    <string name="value_stream_master">Gesamt</string>
+    <string name="value_stream_voice_call">Anruf</string>
+    <string name="value_stream_system">Systemlautstärke </string>
+    <string name="value_stream_ring">Klingelton</string>
+    <string name="value_stream_music">Medien</string>
+    <string name="value_stream_alarm">Wecker</string>
+    <string name="value_stream_notification">Benachrichtigungen</string>
+    <string name="value_stream_dtmf">Wähltöne</string>
+    <string name="value_googletv_screen_saver">Bildschirmschoner</string>
 
-    <string name="template_charging">"Laden %1$s, %2$s aufgeladen."</string>
-    <string name="notification_type_status_started">"gestartet"</string>
-    <string name="notification_type_status_stopped">"gestopt"</string>
+    <string name="template_charging">Laden %1$s, %2$s aufgeladen.</string>
+    <string name="notification_type_status_started">gestartet</string>
+    <string name="notification_type_status_stopped">gestoppt</string>
     <string name="acc_settings_title">Einstellungen für Bedienungshilfen</string>
     <string name="qq_group_title">Jieshuo Screenreader offizielle QQ gruppe</string>
-    <string name="audio_focus_title">Audio ducking: </string>
+    <string name="audio_focus_title">Audio ducking:</string>
 
     <string name="voice_app_name">Sprachassistent</string>
     <string name="voice_helper_service_description">Bedienen Sie Ihr Smartphone über Sprachbefehle.</string>
     <string name="web_app_name">Suche im Web</string>
     <string name="help_title">Hilfe</string>
-    <string name="use_log_title">Diagnosedaten für Support Aufzeichnen: </string>
-    <string name="notification_speak_title">Benachrichtigungen lesen: </string>
+    <string name="use_log_title">Diagnosedaten für Support Aufzeichnen:</string>
+    <string name="notification_speak_title">Benachrichtigungen lesen:</string>
     <string name="plugin_title">Erweiterungen</string>
     <string name="action_menu_title">Funktionsmenü</string>
     <string name="clipboard_menu_title">Zwischenablage</string>
     <string name="select_menu_title">Text markieren</string>
     <string name="all_text_title">Kompletten Text anzeigen</string>
-    <string name="use_touch_mode_title">Tippen und Entdecken aktivieren (Lassen Sie diese Option aktiviert, wenn Sie blind sind.): </string>
+    <string name="use_touch_mode_title">Tippen und Entdecken aktivieren (Lassen Sie diese Option aktiviert, wenn Sie blind sind.):</string>
     <string name="unknown_lable_title">Unbeschriftete Elemente lesen</string>
     <string name="action_setting_title">Einstellungen für Befehle und Gesten</string>
-    <string name="use_single_tap_title">Einmal tippen zum Aktivieren: </string>
-    <string name="use_up_tap_title">Zum Aktivieren Finger anheben: </string>
-    <string name="sound_volume_title">Soundschema Lautstärke: </string>
-    <string name="notification_bar_speak_title">Benachrichtigungen aus der Benachrichtigungsleiste lesen: </string>
-    <string name="notification_toast_speak_title">Toast Benachrichtigungen lesen: </string>
-    <string name="notification_announcement_speak_title">Screenreader Benachrichtigungen lesen: </string>
+    <string name="use_single_tap_title">Einmal tippen zum Aktivieren:</string>
+    <string name="use_up_tap_title">Zum Aktivieren Finger anheben:</string>
+    <string name="sound_volume_title">Soundschema Lautstärke:</string>
+    <string name="notification_bar_speak_title">Benachrichtigungen aus der Benachrichtigungsleiste lesen:</string>
+    <string name="notification_toast_speak_title">Toast Benachrichtigungen lesen:</string>
+    <string name="notification_announcement_speak_title">Screenreader Benachrichtigungen lesen:</string>
     <string name="notification_settings_title">Benachrichtigungseinstellungen</string>
     <string name="help_feed_title">Hilfe und Feedback</string>
     <string name="advanced_setting_title">Erweiterte Einstellungen</string>
@@ -124,18 +124,18 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="voice_help_title">Sprachassistent Hilfe</string>
     <string name="sound_package_title">Soundschema</string>
     <string name="value_default">Standard</string>
-    <string name="notification_app_name_speak_title">Quelle der Benachrichtigung lesen: </string>
+    <string name="notification_app_name_speak_title">Quelle der Benachrichtigung lesen:</string>
     <string name="use_up_tap_summary">Legt fest, ob Sie durch Anheben des Fingers das aktuelle Element aktivieren möchten. Solange Sie den Finger nicht anheben, wird es nicht aktiviert.</string>
-    <string name="use_tap_mode_title">Bildschirm mit Finger erkunden: </string>
-    <string name="vibrate_intensity_title">Vibrationsstärke: </string>
-    <string name="use_progress_title">Fortschrittsanzeigen automatisch lesen: </string>
-    <string name="use_scroll_list_index_title">Bereich angezeigter Listenelemente während Scrollen lesen: </string>
-    <string name="use_content_changed_title">Änderungen des aktuell fokussierten Elementes lesen: </string>
-    <string name="use_double_fling_title">Mehrteilige Gesten verwenden: </string>
-    <string name="use_view_name_title">Fenstertitel automatisch lesen: </string>
+    <string name="use_tap_mode_title">Bildschirm mit Finger erkunden:</string>
+    <string name="vibrate_intensity_title">Vibrationsstärke:</string>
+    <string name="use_progress_title">Fortschrittsanzeigen automatisch lesen:</string>
+    <string name="use_scroll_list_index_title">Bereich angezeigter Listenelemente während Scrollen lesen:</string>
+    <string name="use_content_changed_title">Änderungen des aktuell fokussierten Elementes lesen:</string>
+    <string name="use_double_fling_title">Mehrteilige Gesten verwenden:</string>
+    <string name="use_view_name_title">Fenstertitel automatisch lesen:</string>
     <string name="permissions_settings_title">Berechtigungen für Screenreader erteilen</string>
-    <string name="use_node_info_title">Info über aktuelles Objekt lesen: </string>
-    <string name="use_content_tree_changed_title">Aktuellen Fensterinhalt automatisch lesen: </string>
+    <string name="use_node_info_title">Info über aktuelles Objekt lesen:</string>
+    <string name="use_content_tree_changed_title">Aktuellen Fensterinhalt automatisch lesen:</string>
     <string name="split_menu_title">Text Detailliert lesen</string>
     <string name="split_edit_title">Text bearbeiten</string>
     <string name="edit_title">Bearbeiten</string>
@@ -144,23 +144,23 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="clipboard_manager_title">Verlauf der Zwischenablage</string>
     <string name="label_manager_title">Benutzerdefinierte Elementbeschriftungen</string>
     <string name="menu_manager_title">Hauptmenü anpassen</string>
-    <string name="menu_up_tap_title">Finger anheben zum aktivieren von Menüelementen: </string>
-    <string name="navigation_up_tap_title">Finger anheben zum Aktivieren virtueller Tasten: </string>
-    <string name="only_notification_title">Screenreader nur über die Benachrichtigungsleiste reaktivieren: </string>
+    <string name="menu_up_tap_title">Finger anheben zum aktivieren von Menüelementen:</string>
+    <string name="navigation_up_tap_title">Finger anheben zum Aktivieren virtueller Tasten:</string>
+    <string name="only_notification_title">Screenreader nur über die Benachrichtigungsleiste reaktivieren:</string>
     <string name="send_log_title">Log-Dateien senden</string>
-    <string name="long_click_title">Verzögerung für Tippen und Halten: </string>
+    <string name="long_click_title">Verzögerung für Tippen und Halten:</string>
     <string name="long_click_summary">Zeit, nach deren Verstreichen ein langes Tippen ausgeführt wird.</string>
     <string name="split_select_title">Markieren auf Navigationsebene</string>
-    <string name="use_up_long_click_title">Tippen, dann Finger anheben zum Aktivieren von Tippen und Halten: </string>
+    <string name="use_up_long_click_title">Tippen, dann Finger anheben zum Aktivieren von Tippen und Halten:</string>
     <string name="use_up_long_click_summary">Simuliert langes Tippen durch Tippen und halten.</string>
     <string name="backup_manager_title">Sicherungen verwalten</string>
-    <string name="user_letter_map_title">Benutzerdefinierte Symbole verwenden (Neustart erforderlich): </string>
-    <string name="tts_use_offline_title">Cloud basierte Sprachausgabe verwenden: </string>
+    <string name="user_letter_map_title">Benutzerdefinierte Symbole verwenden (Neustart erforderlich):</string>
+    <string name="tts_use_offline_title">Cloud basierte Sprachausgabe verwenden:</string>
     <string name="tts_use_offline_summary">Falls keine WLAN-Verbindung zur Verfügung steht, wird automatisch der voreingestellte Sprachsynthesizer verwendet</string>
-    <string name="gesture_package_title">Gestenschema: </string>
+    <string name="gesture_package_title">Gestenschema:</string>
     <string name="long_text_title">Erweiterte Textbearbeitung</string>
     <string name="gesture_manager_title">Gestenschemata verwalten</string>
-    <string name="use_ocr_title">Automatische Texterkennung verwenden: </string>
+    <string name="use_ocr_title">Automatische Texterkennung verwenden:</string>
     <string name="use_ocr_summary">Erkennt automatisch Bilder oder unbeschriftete Elemente. Dies verursacht höheren Datenverbrauch und kostet Akkukapazität</string>
     <string name="content_blacklist_title">Liste blockierter Inhalte</string>
     <string name="no_phone_permission">Keine Berechtigung, Anrufe durchzuführem.</string>
@@ -171,13 +171,13 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="message_only_android5_last">Nur Android 5 oder höher wird unterstützt!</string>
     <string name="notification_box">Benachrichtigungsbereich</string>
     <string name="clear">Löschen</string>
-    <string name="message_disabled_up_tap">"Finger anheben zum Aktivieren  ausgeschaltet.</string>
-    <string name="message_enabled_up_tap">"Finger anheben zum Aktivieren eingeschaltet.</string>
+    <string name="message_disabled_up_tap">Finger anheben zum Aktivieren ausgeschaltet.</string>
+    <string name="message_enabled_up_tap">Finger anheben zum Aktivieren eingeschaltet.</string>
     <string name="message_no_found_edit_text">Eingabefeld nicht gefunden.</string>
-    <string name="message_voice_feedback_paused">Sprachausgabe  ausgeschaltet</string>
-    <string name="message_voice_feedback_resume">Sprachausgabe  eingeschaltet</string>
-    <string name="message_enable_tap_mode">"Tippen und Entdecken ausgeschaltet</string>
-    <string name="message_disabled_tap_mode">"Tippen und Entdecken eingeschaltet</string>
+    <string name="message_voice_feedback_paused">Sprachausgabe ausgeschaltet</string>
+    <string name="message_voice_feedback_resume">Sprachausgabe eingeschaltet</string>
+    <string name="message_enable_tap_mode">Tippen und Entdecken eingeschaltet</string>
+    <string name="message_disabled_tap_mode">Tippen und Entdecken ausgeschaltet</string>
     <string name="directory_gestures">Gestures</string>
     <string name="directory_temp">tmp</string>
     <string name="directory_plugins">Plugins</string>
@@ -197,13 +197,13 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="tool_manager_title">Werkzeuge verwalten</string>
     <string name="message_load_error">Importieren der Quelle fehlgeschlagen.</string>
     <string name="manager_activity_title">Ressourcen verwalten</string>
-    <string name="use_headset_key_title">Headset Taste zur Steuerung des Screenreaders verwenden: </string>
-    <string name="use_wake_lock_title">Bildschirm beim Lesen aktiv lassen: </string>
+    <string name="use_headset_key_title">Headset Taste zur Steuerung des Screenreaders verwenden:</string>
+    <string name="use_wake_lock_title">Bildschirm beim Lesen aktiv lassen:</string>
     <string name="user_settings_title">Benutzerzentrum</string>
     <string name="user_name_title">Benutzername</string>
     <string name="user_id_title">Benutzer-ID</string>
     <string name="user_key_title">Autorisierungsschlüssel</string>
-    <string name="user_validity_title">Lizenz gültig bis: </string>
+    <string name="user_validity_title">Lizenz gültig bis:</string>
     <string name="user_point_title">Empfehlungspunkte</string>
     <string name="gesture_description_title">Gestenschema Beschreibung</string>
     <string name="user_invite_title">ID des einzuladenden Nutzers</string>
@@ -211,16 +211,16 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="reg_title">Registrieren</string>
     <string name="message_recognition_none">Nichts erkannt</string>
     <string name="tts_iflytek_settings_title">Xunfei Sprachausgabe Einstellungen</string>
-    <string name="tts_use_fly_title">Xunfei Sprachausgabe verwenden: </string>
-    <string name="tts_pitch_title">Tonhöhe: </string>
-    <string name="tts_speed_double_title">Sprechgeschwindigkeit verdoppeln: </string>
+    <string name="tts_use_fly_title">Xunfei Sprachausgabe verwenden:</string>
+    <string name="tts_pitch_title">Tonhöhe:</string>
+    <string name="tts_speed_double_title">Sprechgeschwindigkeit verdoppeln:</string>
     <string name="tts_unisound_settings_title">Unisound Sprachausgabe Einstellungen</string>
     <string name="use_wake_lock_summary">Beim Lesen von Text bleibt der Bildschirm eingeschaltet.</string>
     <string name="audio_focus_summary">Beim sprechen werden andere Sounds unterdrückt.</string>
     <string name="message_done">Fertig</string>
     <string name="app_gesture_package_title">Gestenschema auf App-Ebene.</string>
     <string name="app_gesture_package_summary">Gesten auf App-Ebene konfigurieren.</string>
-    <string name="char_mode_gesture_title">Bei Navigation in Eingabefeldern  keine Benutzerdefinierten Gesten verwenden: </string>
+    <string name="char_mode_gesture_title">Bei Navigation in Eingabefeldern keine Benutzerdefinierten Gesten verwenden:</string>
     <string name="char_mode_gesture_summary">Verwendet Standardgesten in Eingabefeldern, auch wenn ein Gestenschema für die App erstellt wurde.</string>
     <string name="notification_summary_title">Nur Zusammenfassung der Benachrichtigungen</string>
     <string name="use_image_filter_title">Beim Lesen von Webseiten Bilder entfernen</string>
@@ -229,26 +229,26 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="advanced_menu_title">Weitere Funktionen</string>
     <string name="quick_menu_title">Menü für Schnellzugriff</string>
     <string name="check_update_title">Nach Updates suchen</string>
-    <string name="qq_group_summary">Informationsaustausch  / App kaufen</string>
+    <string name="qq_group_summary">Informationsaustausch / App kaufen</string>
     <string name="favorites_menu_title">Lesezeichen</string>
     <string name="favorites_manager_title">lesezeichen verwalten</string>
-    <string name="use_multi_menu_title">Menüs mehrspaltig anzeigen: </string>
+    <string name="use_multi_menu_title">Menüs mehrspaltig anzeigen:</string>
     <string name="use_multi_menu_summary">Mehrspaltige Menüs unterstützen keine benutzerdefinierten Einträge</string>
-    <string name="use_left_right_title">Wischgesten für Navigation umkehren: </string>
-    <string name="use_list_item_index_title">Index des fokussierten Elements lesen: </string>
+    <string name="use_left_right_title">Wischgesten für Navigation umkehren:</string>
+    <string name="use_list_item_index_title">Index des fokussierten Elements lesen:</string>
     <string name="use_left_right_summary">Legt fest, ob die Wischgesten invertiert werden sollen. Wenn eingeschaltet bewegt Wischen nach rechts/links den Fokus, nach oben/unten führt Aktionen aus.</string>
     <string name="use_old_previous_title">Herkömmliche Methode zum Bewegen des Focus verwenden</string>
     <string name="baidu_tieba_title">Baidu Forum</string>
-    <string name="use_single_tts_title">Nur eine Sprachausgabe verwenden: </string>
-    <string name="use_auto_update_title">Automatische Updates aktivieren: </string>
-    <string name="use_pager_scroll_title">Seiten automatisch umblättern: </string>
-    <string name="use_supper_filter_title">Starker Filter für Web Inhalte: </string>
+    <string name="use_single_tts_title">Nur eine Sprachausgabe verwenden:</string>
+    <string name="use_auto_update_title">Automatische Updates aktivieren:</string>
+    <string name="use_pager_scroll_title">Seiten automatisch umblättern:</string>
+    <string name="use_supper_filter_title">Starker Filter für Web Inhalte:</string>
     <string name="change_log_title">Was ist neu</string>
-    <string name="use_up_long_quick_menu_title">Bei langen Drücken Menü für Schnellzugriff anzeigen: </string>
-    <string name="use_show_dis_enabled_quick_menu_title">Nicht verfügbare Befehle im Menü für Schnellzugriff anzeigen: </string>
+    <string name="use_up_long_quick_menu_title">Bei langen Drücken Menü für Schnellzugriff anzeigen:</string>
+    <string name="use_show_dis_enabled_quick_menu_title">Nicht verfügbare Befehle im Menü für Schnellzugriff anzeigen:</string>
     <string name="voice_helper_setting_title">Sprachassistent und Übersetzung Einstellungen</string>
-    <string name="voice_helper_copy_title">Übersetzungsergebnisse automatisch in die Zwischenablage kopieren: </string>
-    <string name="trans_lang_from_title">Übersetzen aus Sprache: </string>
+    <string name="voice_helper_copy_title">Übersetzungsergebnisse automatisch in die Zwischenablage kopieren:</string>
+    <string name="trans_lang_from_title">Übersetzen aus Sprache:</string>
     <string name="use_pager_scroll_summary">Legt fest, ob bei mehrseitigen Ansichten der Fokus beim Erreichen des letzten Elementes auf der Seite automatisch zur nächsten Seite wechseln soll.</string>
     <string name="scroll_gesture_settings_title">Navigationseinstellungen</string>
     <string name="click_settings_title">Tippen Einstellungen</string>
@@ -265,7 +265,7 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="use_node_info_summary">Liest zusätzliche Informationen über das aktuell fokusierte Objekt, wenn die Objektnavigation aktiv ist.</string>
     <string name="use_list_item_index_summary">Liest den Index des aktuell ausgewählten Elements.</string>
     <string name="use_scroll_list_index_summary">Legt fest, ob der Bereich der auf dem Bildschirm sichtbaren Elemente beim Scrollen angesagt werden soll.</string>
-    <string name="use_view_name_summary">Legt fest, ob der Fenstertitel des aktuellen Bildschirms angesagt werden soll. Falls dieser nicht gefunden wird, wird das erste fokussierbare Element angesagt.</string>
+    <string name="use_view_name_summary">Legt fest, ob der Elementtyp des fokussierten Objekts angesagt werden soll. </string>
     <string name="unknown_lable_summary">Legt fest, ob bei einem unbeschrifteten Element die Control-ID gelesen werden soll. Wenn ausgeschaltet, werden nur beschriftete Elemente gelesen.</string>
     <string name="use_progress_summary">Legt fest, ob der Status von Fortschrittsbalken automatisch gelesen werden soll.</string>
     <string name="use_content_changed_summary">Legt fest, ob Änderungen des fokussierten elementes automatisch angesagt werden sollen.</string>
@@ -273,7 +273,7 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="content_blacklist_summary">Behebt evtl. Probleme, falls Elementbeschriftungen nicht korrekt gelesen werden.</string>
     <string name="use_image_filter_summary">Legt fest, ob unbeschriftete Bilder beim Lesen von Webseiten übersprungen werden sollen.</string>
     <string name="use_supper_filter_summary">Legt fest, ob nicht Chinesische Webinhalte gefiltert werden sollen.</string>
-    <string name="use_edge_gesture_title">Randgesten verwenden </string>
+    <string name="use_edge_gesture_title">Randgesten verwenden</string>
     <string name="left_edge_gesture_title">Vom linken Rand nach rechts wischen</string>
     <string name="right_edge_gesture_title">Vom rechten Rand nach links wischen</string>
 
@@ -287,10 +287,10 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="up_volume_key_title">Langes Drücken der lauter-Taste</string>
     <string name="up_volume_key_summary">Legt den Befehl für langes Drücken der lauter-Taste fest.</string>
 
-    <string name="use_speak_call_phone_summary">Spricht bei Anruf Namen und Nummer: </string>
-    <string name="use_speak_call_phone_title">Namen oder Nummer des Anrufers ansagen: </string>
+    <string name="use_speak_call_phone_summary">Spricht bei Anruf Namen und Nummer:</string>
+    <string name="use_speak_call_phone_title">Namen oder Nummer des Anrufers ansagen:</string>
     <string name="use_speak_changed_volume_summary">Sagt Änderungen der Lautstärke an.</string>
-    <string name="use_speak_changed_volume_title">Änderungen der Lautstärke ansagen: </string>
+    <string name="use_speak_changed_volume_title">Änderungen der Lautstärke ansagen:</string>
     <string name="vip_qq_group_title">Jieshuo Screenreader VIP QQ group</string>
     <string name="qq_group2_title">Jieshuo Screenreader\'s offizielle QQ Gruppe</string>
 
@@ -301,12 +301,12 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="right_long_edge_gesture_summary">Legt den Befehl für das Wischen vom rechten Rand nach links und Halten des Fingers für eine Sekunde fest.</string>
     <string name="use_up_long_quick_menu_summary">Legt fest, ob beim langen Drücken auf ein Element das Menü für Schnellzugriff angezeigt werden soll.</string>
 
-    <string name="up_volume_short_key_title">Kurzes Drücken der lauter-Taste: </string>
+    <string name="up_volume_short_key_title">Kurzes Drücken der lauter-Taste:</string>
     <string name="up_volume_short_key_summary">Erlaubt das Festlegen eines Befehls für das Drücken der Lauter-Taste während gleichzeitig ein Finger auf dem Bildschirm liegt. In der Standardeinstellung erhöht diese Taste die Lautstärke.</string>
 
-    <string name="down_volume_short_key_title">Kurzes Drücken der Leiser-Taste: </string>
+    <string name="down_volume_short_key_title">Kurzes Drücken der Leiser-Taste:</string>
     <string name="down_volume_short_key_summary">Erlaubt das Festlegen eines Befehls für das Drücken der Leiser-Taste während gleichzeitig ein Finger auf dem Bildschirm liegt. Normalerweise verringert diese Taste die Lautstärke.</string>
-    <string name="use_ringtone_volume_title">Klingelton Lautstärke Für Sprachausgabe verwenden: </string>
+    <string name="use_ringtone_volume_title">Klingelton Lautstärke Für Sprachausgabe verwenden:</string>
     <string name="use_ringtone_volume_summary">Verwendet die Klingeltonlautstärke zum Sprechen der Anrufinfo</string>
 
     <string name="up_down_volume_short_key_summary">Legt fest, welcher Befehl beim gleichzeitigen Drücken der Lauter- und Leiser-Taste ausgeführt werden soll.</string>
@@ -325,12 +325,12 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="edge_gesture_title">Randgesten Einstellungen</string>
     <string name="left_button_title">Befehle für linken Rand</string>
     <string name="right_button_title">Befehle für rechten Rand</string>
-    <string name="use_add_async_tts_title">Benachrichtigungen zum Lesen zwischenspeichern: </string>
+    <string name="use_add_async_tts_title">Benachrichtigungen zum Lesen zwischenspeichern:</string>
     <string name="use_add_async_tts_summary">Legt fest, ob beim Eintreffen mehrerer Benachrichtigungen alle hintereinander gesprochen werden sollen oder die gerade gelesene Benachrichtigung unterbrochen werden soll. Diese Funktion wird nicht unterstützt, wenn nur eine Sprachausgabe verwendet wird.</string>
     <string name="questions_answers_title">Häufig gestellte Fragen</string>
     <string name="orientation_landscape">Querformat</string>
     <string name="orientation_portrait">Hochformat</string>
-    <string name="use_alarm_title">automatische Uhrzeitansage: </string>
+    <string name="use_alarm_title">automatische Uhrzeitansage:</string>
     <string name="use_alarm_summary">Legt fest, ob nach festgelegten Abständen die Urzeit angesagt werden soll.</string>
     <string name="alarm_settings_title">Weckereinstellungen</string>
     <string name="url_menu_title">Liste der Hyperlinks im Fokussierten Element</string>
@@ -344,17 +344,17 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="custom_gesture_settings_title">Benutzerdefinierte Gesten</string>
     <string name="use_foreground_pro_title">Andere Methode zum aktiv halten des Screenreaders verwenden</string>
     <string name="use_foreground_pro_summary">Diese Option verhindert, dass der Screenreader von der Akkuoptimierung beendet wird. Dies geschieht, indem der Screenreader immer im Vordergrund gehalten wird.</string>
-    <string name="use_power_save_title">Energiesparmodus: </string>
+    <string name="use_power_save_title">Energiesparmodus:</string>
     <string name="use_power_save_summary">Verringert den Akkuverbrauch. Aktivieren Sie diese Option, falls der Screenreader im Standby-Modus zu viel Akkukapazität verbraucht.</string>
     <string name="power_settings_title">Energie Einstellungen</string>
     <string name="action_settings_title">Einstellungen für Befehle und Gesten</string>
     <string name="keep_focus_position_title">Fokus Position merken</string>
     <string name="download_activity_title">Weitere Ressourcen herunterladen</string>
-    <string name="use_number_speak_title">Zahlen als einzelne Ziffern lesen: </string>
+    <string name="use_number_speak_title">Zahlen als einzelne Ziffern lesen:</string>
     <string name="use_input_method_gesture_title">Beim bearbeiten Gesten zur Auswahl von Wortvorschlägen verwenden</string>
     <string name="use_input_method_gesture_summary">Durch Wischen blättern Sie durch Wortvorschläge.</string>
     <string name="use_volume_key_move_text_title">Beim Bearbeiten Lautstärketasten zum Bewegen des Cursors verwenden</string>
-    <string name="user_text">Benutzername:  5 - 15 Zeichen</string>
+    <string name="user_text">Benutzername: 5 - 15 Zeichen</string>
     <string name="pass_text">Passwort: 6 - 15 Zeichen.</string>
     <string name="current_text">%d von %d Zeichen eingegeben</string>
     <string name="user_id_text">Benutzer ID</string>
@@ -375,7 +375,7 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="backup_settings_summary">Mit dieser Option können Sie eine komplette Sicherung Ihrer Einstellungen durchführen. Beachten Sie: Beim Sichern der Einstellungen wird die vorherige Sicherung überschrieben</string>
     <string name="jieshuo_bbs_title">Jieshuo Screenreader\'s forum</string>
     <string name="use_symbol_speak_title">Satzzeichen sprechen</string>
-    <string name="use_cloud_label_title">Elementbeschriftungen über die Cloud teilen: </string>
+    <string name="use_cloud_label_title">Elementbeschriftungen über die Cloud teilen:</string>
     <string name="use_cloud_label_summary">Legt fest, ob Elementbeschriftungen über einen Server automatisch mit anderen Nutzern geteilt werden sollen.</string>
     <string name="directory_helper">Assistant</string>
     <string name="helper_manager_title">Erweiterte Einstellungen für Sprachassistent</string>
@@ -388,8 +388,8 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="has_vip_summary">%s ist nur für Premium Nutzer verfügbar</string>
     <string name="vip_qq_kefu_title">Jieshuo screenreader support</string>
     <string name="vip_qq_kefu_summary">Chinesisches Support Forum für Jieshuo Screenreader</string>
-    <string name="use_speak_changed_window_title">Beim Wechseln zu einem neuen Fenster kompletten Fensterinhalt lesen: </string>
-    <string name="use_timer_sound_title">Timer Ton: </string>
+    <string name="use_speak_changed_window_title">Beim Wechseln zu einem neuen Fenster kompletten Fensterinhalt lesen:</string>
+    <string name="use_timer_sound_title">Timer Ton:</string>
     <string name="timer_setting_title">Timer Einstellungen</string>
     <string name="voice_cmd_setting_title">Sprachbefehle</string>
     <string name="directory_cmd">Custom voice commands</string>
@@ -432,8 +432,8 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="message_copy">Text kopiert</string>
     <string name="message_append">Text angehängt</string>
     <string name="text_format_settings_title">Einstellungen für benutzerdefinierte Symbole</string>
-    <string name="use_text_format_first_title">zuerst Text dann Beschreibung lesen: </string>
-    <string name="use_text_format_char_number_title">Lese zusammenhängende Buchstaben als einzelnen Buchstaben: </string>
+    <string name="use_text_format_first_title">zuerst Text dann Beschreibung lesen:</string>
+    <string name="use_text_format_char_number_title">Lese zusammenhängende Buchstaben als einzelnen Buchstaben:</string>
 
     <string name="lower_case_format">Klein %s %s</string>
     <string name="upper_case_format">%s Groß %s</string>
@@ -460,10 +460,10 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="command_send_log">Log-Dateien senden</string>
     <string name="command_gesture_setting">Gesten Einstellungen</string>
     <string name="command_voice_setting">Sprachausgabe Einstellungen</string>
-    <string name="command_action_setting">@string/action_setting_title</string>
-    <string name="command_feedback_setting">@string/feed_setting_title</string>
-    <string name="command_content_setting">@string/content_setting_title</string>
-    <string name="command_notification_setting">@string/notification_settings_title</string>
+    <string name="command_action_setting">Einstellungen für Befehle und Gesten</string>
+    <string name="command_feedback_setting">Feedback-Einstellungen</string>
+    <string name="command_content_setting">Ausführlichkeit Einstellungen</string>
+    <string name="command_notification_setting">Benachrichtigungseinstellungen</string>
     <string name="command_help_feed_setting">Hilfe und Feedback</string>
     <string name="command_left_shortcut">Linker Kurzbefehl</string>
     <string name="command_right_shortcut">Rechter Kurzbefehl</string>
@@ -533,16 +533,16 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="selected">Ausgewählt</string>
     <string name="disabled">Nicht verfügbar</string>
     <string name="progress2">Position: %d</string>
-    <string name="view_name_button"> Schaltfläche</string>
-    <string name="view_name_edit_text"> Eingabefeld</string>
+    <string name="view_name_button">Schaltfläche</string>
+    <string name="view_name_edit_text">Eingabefeld</string>
     <string name="view_name_editing">Bearbeiten</string>
     <string name="view_name_web_view">Webansicht</string>
     <string name="view_name_list_view">liste</string>
     <string name="view_name_spinner">Kombinationsfeld</string>
-    <string name="view_name_switch"> Schalter</string>
+    <string name="view_name_switch">Schalter</string>
     <string name="view_name_radio_button">Auswahlschalter</string>
-    <string name="view_name_check_box"> Kontrollkästchen</string>
-    <string name="view_name_seek_bar"> Schieberegler</string>
+    <string name="view_name_check_box">Kontrollkästchen</string>
+    <string name="view_name_seek_bar">Schieberegler</string>
     <string name="view_name_progress_bar">Fortschrittsanzeige</string>
     <string name="view_name_rating_bar">Zähler</string>
     <string name="view_name_image_button">Schaltfläche mit Bild</string>
@@ -568,8 +568,8 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="shake_action_summary">Erlaubt einen Befehl beim Schütteln des Telefons auszuführen.</string>
 
 
-    <string name="shake_action_sens_title">Intensität: </string>
-    <string name="shake_action_call_title">Schütteln, um Anruf anzunehmen: </string>
+    <string name="shake_action_sens_title">Intensität:</string>
+    <string name="shake_action_call_title">Schütteln, um Anruf anzunehmen:</string>
     <string name="message_no_thing">Kein Inhalt</string>
     <string name="double_fling_setting">Mehrteilige Gesten Einstellungen</string>
 
@@ -584,7 +584,7 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="command_clean">Text aus aktiven Eingabefeld löschen</string>
     <string name="command_select">Text markieren</string>
     <string name="command_notification_box">Benachrichtigungsfenster</string>
-    <string name="command_up_tap">"Finger anheben zum Aktivieren" umschalten</string>
+    <string name="command_up_tap">Finger anheben zum Aktivieren umschalten</string>
     <string name="command_tap_mode">Tippen und Entdecken umschalten</string>
     <string name="command_node_mode">Objektnavigation umschalten</string>
     <string name="command_to_home">Startbildschirm</string>
@@ -712,30 +712,30 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="command_supper_mode">Detailierte Navigation</string>
     <string name="command_ocr_focus">Texterkennung bei aktuellen Element ausführen.</string>
     <string name="navi">Navigation</string>
-    <string name="unknown_index_title">Index eines nicht beschrifteten Elements lesen: </string>
+    <string name="unknown_index_title">Index eines nicht beschrifteten Elements lesen:</string>
     <string name="unknown_index_summary">Legt fest, ob der Index eines Elementes gelesen werden soll, auch wenn es keine Beschriftung oder ID hat.</string>
     <string name="alarm_start_hour_title">Wecker Startzeit</string>
     <string name="alarm_end_hour_title">Wecker Endzeit</string>
     <string name="command_virtual_navigation">Virtuelle Navigation</string>
     <string name="voice_helper_use_click_title">Sprachassistent erlauben, ein Element direkt zu aktivieren.</string>
     <string name="voice_helper_use_app_title">Sprachassistent erlauben, eine App direkt zu starten</string>
-    <string name="voice_helper_use_app_summary">Legt fest, ob Sie eine App einfach durch sagen ihres Namens über den Sprachassistenten öffnen können. Ist diese Option deaktiviert, müssen Sie dem Befehl das Wort "öffne" voran stellen.</string>
-    <string name="voice_helper_use_click_summary">Legt fest, ob Sie  ein Element einfach aktivieren können, indem Sie dessen Namen sagen. Wenn diese Option deaktiviert ist, sagen Sie bitte "Aktiviere [Element Name]".</string>
-    <string name="edge_gesture_width_title">Breite des Bereiches für Randgesten: </string>
+    <string name="voice_helper_use_app_summary">Legt fest, ob Sie eine App einfach durch sagen ihres Namens über den Sprachassistenten öffnen können. Ist diese Option deaktiviert, müssen Sie dem Befehl das Wort öffne voran stellen.</string>
+    <string name="voice_helper_use_click_summary">Legt fest, ob Sie ein Element einfach aktivieren können, indem Sie dessen Namen sagen. Wenn diese Option deaktiviert ist, sagen Sie bitte Aktiviere [Element Name].</string>
+    <string name="edge_gesture_width_title">Breite des Bereiches für Randgesten:</string>
     <string name="use_double_edge_gesture_summary">Legt fest, ob durch Wischen mit zwei fingern vom Rand das Randgesten Menü geöffnet werden soll.</string>
     <string name="left_edge_gesture_items_title">Linkes Menü anpassen</string>
     <string name="right_edge_gesture_items_title">Rechtes Menü anpassen</string>
     <string name="multi_menu_items_title">Mehrspaltiges menü anpassen</string>
     <string name="main_menu_items_title">Hauptmenü anpassen</string>
-    <string name="use_edge_gesture_menu_title">Menü für Randgesten verwenden: </string>
+    <string name="use_edge_gesture_menu_title">Menü für Randgesten verwenden:</string>
     <string name="use_left_edge_gesture_quick_menu_title">Schnellzugriff Menü verwenden</string>
-    <string name="use_small_filter_title">Nicht benötigte Elemente unterdrücken: </string>
+    <string name="use_small_filter_title">Nicht benötigte Elemente unterdrücken:</string>
     <string name="jieshuo_bbs_summary">Teilen Sie Ihre Erfahrung mit Jieshuo Screenreader in unserem Forum</string>
-    <string name="voice_recognizer_title">Erkennungsmodul für Sprachassistent: </string>
-    <string name="use_text_format_char_upper_title">Großbuchstaben ansagen: </string>
-    <string name="voice_helper_media_mute_mode_title">Bei aktiven Sprachassistent Medienlautstärke stummschalten: </string>
-    <string name="trans_lang_to_title">Zielsprache: </string>
-    <string name="recognizer_lang_title">Sprache für Spracherkennung: </string>
+    <string name="voice_recognizer_title">Erkennungsmodul für Sprachassistent:</string>
+    <string name="use_text_format_char_upper_title">Großbuchstaben ansagen:</string>
+    <string name="voice_helper_media_mute_mode_title">Bei aktiven Sprachassistent Medienlautstärke stummschalten:</string>
+    <string name="trans_lang_to_title">Zielsprache:</string>
+    <string name="recognizer_lang_title">Sprache für Spracherkennung:</string>
     <string name="float_menu_items_title">Schwebende Menüs</string>
     <string name="use_float_menu_title">Schwebende Menüs verwenden</string>
     <string name="tts_scale_title">Sprechgeschwindigkeit vervielfachen</string>
@@ -763,7 +763,7 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="grid_item_current">Zeile %d, Spalte %d.</string>
     <string name="node_info_root">Hauptobjekt hat %d untergeordnete Objekte.</string>
     <string name="node_info">%d untergeordnete Objekte.</string>
-    <string name="node_info_none">Keine untergeordneten Objekte.，</string>
+    <string name="node_info_none">Keine untergeordneten Objekte.</string>
     <string name="rating_current_count">Bewertung mit %d von %d Sternen.</string>
     <string name="date_format_sec">s\'Sekunden\'</string>
     <string name="date_format_min_sec">m\'Minute\'ss\'Sekunden\'</string>
@@ -808,7 +808,7 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="saved">Gespeichert</string>
     <string name="edit_name">Namen eingeben</string>
     <string name="actions">Aktionen</string>
-    <string name="share">Share</string>
+    <string name="share">Teilen</string>
     <string name="move_to_up">Nach oben</string>
     <string name="move_to_down">Nach unten</string>
     <string name="delete">Löschen</string>
@@ -821,9 +821,9 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="auto_click">Automatisch tippen</string>
     <string name="insert">%s einfügen.</string>
     <string name="edit_button">Geben Sie eine Liste von Schaltflächen zum anklicken ein, eine pro Zeile.</string>
-    <string name="use_upper_speak_title">Beim Navigieren auf der Tastatur Großbuchstaben ansagen: </string>
-    <string name="system_voice_recognizer_title">System Erkennungsmodul: </string>
-    <string name="system_voice_recognizer_summary">Öffnet die Einstellungen für das System Erkennungsmodul. Beachten Sie bitte, dass diese Einstellung  nur aktiv ist, wenn das Erkennungsmodul auf System eingestellt ist.</string>
+    <string name="use_upper_speak_title">Beim Navigieren auf der Tastatur Großbuchstaben ansagen:</string>
+    <string name="system_voice_recognizer_title">System Erkennungsmodul:</string>
+    <string name="system_voice_recognizer_summary">Öffnet die Einstellungen für das System Erkennungsmodul. Beachten Sie bitte, dass diese Einstellung nur aktiv ist, wenn das Erkennungsmodul auf System eingestellt ist.</string>
     <string name="msg_no_found">Nicht gefunden.</string>
     <string name="msg_canceled">Abgebrochen.</string>
     <string name="voice_cmd_phone_to">Anrufen</string>
@@ -841,7 +841,7 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="camera_animal">Tiere erkennen</string>
     <string name="camera_plant">Pflanzen erkennen.</string>
     <string name="camera_currency">Bargeld erkennen.</string>
-    <string name="camera_ingredient">Obst und Gemüse erkennens.</string>
+    <string name="camera_ingredient">Obst und Gemüse erkennen.</string>
     <string name="split_char">Zeichen</string>
     <string name="split_all">Alles</string>
     <string name="split_sentence">Satz</string>
@@ -863,13 +863,13 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="no_vip">Sie haben noch keine Lizenz für die Vollversion der Software erworben.</string>
     <string name="need_vip">Falls Sie eine Lizenz kaufen möchten, wenden Sie sich bitte an den Support.</string>
     <string name="check_read_phone_state_permission">Berechtigung für Ansage der Anruferinfo prüfen</string>
-    <string name="message_timer_mode_disabled">Timer gestoppt,%s ,现在是 %s</string>
+    <string name="message_timer_mode_disabled">Timer gestoppt. %s, jetzt ist es %s</string>
     <string name="camera_right_up">Nach rechts und höher</string>
     <string name="camera_left_up">Nach links und höher</string>
-    <string name="camera_hold_posture">Hold your posture</string>
-    <string name="camera_hold_posture_have_face">Hold posture, have %d faces</string>
-    <string name="camera_lower_left_hand">Lower left hand</string>
-    <string name="camera_raise_left_hand">Raise left hand</string>
+    <string name="camera_hold_posture">Position halten</string>
+    <string name="camera_hold_posture_have_face">Position halten, %d Gesichter erkannt</string>
+    <string name="camera_lower_left_hand">Linke Hand senken</string>
+    <string name="camera_raise_left_hand">Linke Hand heben</string>
     <string name="camera_top_up">Telefon mit oberseite nach oben halten</string>
     <string name="camera_screen_up">Telefon mit Bildschirm nach oben halten</string>
     <string name="camera_screen_down">Telefon mit Bildschirm nach unten halten</string>
@@ -879,13 +879,13 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="camera_move_down">Nach unten bewegen</string>
     <string name="camera_top_move_far">Weiter weg von Objekt bewegen</string>
     <string name="camera_top_move_near">Top Näher zum Objekt bewegen</string>
-    <string name="camera_bottom_up">Bottom up</string>
+    <string name="camera_bottom_up">Telefon mit Unterseite nach oben halten</string>
 
     <string name="use_text_format_read_word_title">Wort phonetisch buchstabieren</string>
     <string name="restore">Wiederherstellen</string>
     <string name="backup">Sichern</string>
     <string name="directory_camera">Camera</string>
-    <string name="game_mode_title">Spiele-Modus verwenden: </string>
+    <string name="game_mode_title">Spiele-Modus verwenden:</string>
     <string name="game_mode_summary">Alle Apps, die Sie hinzufügen verwenden den Spielemodus. Beim Starten der App wird Tippen und Entdecken automatisch ausgeschaltet. Beim Verlassen der App wird es wieder eingeschaltet.</string>
     <string name="msg_backuped">Sicherung wurde erstellt.</string>
     <string name="msg_items">%d Elemente.</string>
@@ -922,14 +922,14 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="system_tts_scale_summary">Verdoppelt, verdreifacht oder vervierfacht die aktuell eingestellte Sprechgeschwindigkeit. Achtung, dieses Feature befindet sich noch in der Beta-Phase und funktioniert vielleicht nicht mit allen Sprachausgaben!</string>
     <string name="send_email_title">Email an Autor senden 946049229@qq.com</string>
 
-    <string name="voice_helper_use_blot_title">chat bot verwenden: </string>
+    <string name="voice_helper_use_blot_title">chat bot verwenden:</string>
 
     <string name="message_recognition_empty">Ich habe nicht verstanden, was Du gesagt hast.</string>
     <string name="voice_helper_exit">Tschüs</string>
     <string name="voice_input_mode">Diktierfunktion</string>
     <string name="voice_helper_record_start">Makro aufzeichnen</string>
     <string name="voice_helper_record_stop">Makro Aufzeichnung beenden</string>
-    <string name="voice_helper_record_message">Aufnahme gestartet. Sprechen Sie mehrere Anweisungen hintereinander, und sagen Sie dann \"Aufzeichnung beenden\" zum Beenden der Aufzeichnung.</string>
+    <string name="voice_helper_record_message">Aufnahme gestartet. Sprechen Sie mehrere Anweisungen hintereinander, und sagen Sie dann "Aufzeichnung beenden" zum Beenden der Aufzeichnung.</string>
     <string name="voice_helper_record_done">Aufzeichnung beendet.</string>
     <string name="msg_save_error">Fehler beim Speichern.</string>
     <string name="msg_has_vip_voice_cmd">In der kostenlosen Version können Sie maximal 10 eigene Sprachbefehle aufzeichnen!</string>
@@ -962,7 +962,7 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="use_ocr_baidu_summary">Sie müssen sich auf https://ai.baidu.com registrieren, um die Baidu API zu erhalten.</string>
     <string name="use_ocr_baidu_help">Öffnen Sie https://ai.baidu.com, um die Baidu API zu erhalten.</string>
     <string name="ocr_setting">Einstellungen für Texterkennung</string>
-    <string name="ocr_lang_title">Texterkennungssprache: </string>
+    <string name="ocr_lang_title">Texterkennungssprache:</string>
     <string name="ocr_lang_summary">Wird nur bei Verwendung der Tencent Texterkennung benötigt.</string>
     <string name="ocr_baidu_summary">Wird nur bei Verwendung der Baidu Texterkennung benötigt.</string>
     <string name="add_from_focus_node">Vom aktuellen Objekt hinzufügen.</string>
@@ -991,12 +991,12 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="setup_setting_title">Start-Assistent</string>
     <string name="check_overlay_permissions_title">Überprüfen der Berechtigungen zum Anzeigen über anderen Apps.</string>
     <string name="check_battery_permissions_title">Überprüfen der Berechtigung für die Akku Optimierung, damit die App korrekt funktioniert.</string>
-    <string name="open_application_info_title">Jieshuo Screenreader Info öffnen</string>`
+    <string name="open_application_info_title">Jieshuo Screenreader Info öffnen</string>
     <string name="open_setup_setting_title">App Info öffnen</string>
     <string name="check_notification_permissions_title">Berechtigung für Benachrichtigungen überprüfen</string>
     <string name="denied_permissions_title">Berechtigung wurde nicht erteilt.</string>
     <string name="welcome_msg">Willkommen bei Jieshuo Screenreader. Wählen Sie eine der folgenden 3 Optionen: Start-Assistent: Der Start-Assistent hilft Ihnen beim Konfigurieren wichtiger Einstellungen, um einen schnellen Einstieg zu ermöglichen. Tippen Sie auf Berechtigungen Prüfen, um die nötigen Berechtigungen für Jieshuo Screenreader anzuzeigen oder auf Beenden zum Verlassen des Assistenten.</string>
-    <string name="use_left_right_msg">Zuerst legen wir die grundsätzlichen Gesten für die Navigation fest. Jieshuo Screenreader unterstützt verschiedene Navigationsmodi. Standardmäßig werden die Gesten "nach oben wischen" und "nach unten wischen" verwendet, um von Element zu Element zu springen. Wischen nach links führt den linken - nach rechts den rechten Kurzbefehl aus. Falls Sie aber daran gewöhnt sind, zum bewegen zwischen Elementen die bei Talkback üblichen Gesten zu verwenden, können Sie dies hier ändern. Wischen Sie nach links für die Standardgesten oder nach rechts für die alternative Methode.</string>
+    <string name="use_left_right_msg">Zuerst legen wir die grundsätzlichen Gesten für die Navigation fest. Jieshuo Screenreader unterstützt verschiedene Navigationsmodi. Standardmäßig werden die Gesten nach oben wischen und nach unten wischen verwendet, um von Element zu Element zu springen. Wischen nach links führt den linken - nach rechts den rechten Kurzbefehl aus. Falls Sie aber daran gewöhnt sind, zum bewegen zwischen Elementen die bei Talkback üblichen Gesten zu verwenden, können Sie dies hier ändern. Wischen Sie nach links für die Standardgesten oder nach rechts für die alternative Methode.</string>
     <string name="usage_hints_msg">Lassen Sie uns nun festlegen, ob Sie vom Screenreader nützliche Hinweise erhalten möchten. Nutzungshinweise erleichtern neuen Anwendern den Umgang mit dem Screenreader. Falls Sie zum ersten Mal ein Mobiltelefon verwenden, sollten Sie diese Option einschalten. Fortgeschrittene Benutzer können diese Funktion ausgeschaltet lassen.</string>
     <string name="use_list_index_msg">Das Ansagen der Position inerhalb einer Liste erleichtert Ihnen, einen Überblick über Ihre aktuelle Position auf dem Bildschirm zu erhalten. Hierdurch werden Ansagen allerdings länger, was einige Benutzer stöhren kann.</string>
     <string name="notification_speak_msg">Durch das automatische Vorlesen von eingehenden Benachrichtigungen hören Sie diese immer sofort. Falls die Benachrichtigungen Ihren Lesefluss stöhren, schalten Sie diese Option besser aus.</string>
@@ -1011,7 +1011,7 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="use_single_tts_no">Zwei Stimmen werden verwendet.</string>
     <string name="permission_title">Berechtigungen:</string>
     <string name="permission_msg">Jieshuo Screenreader benötigt einige Berechtigungen, damit es korrekt funktioniert. Z. B. wird Zugriff auf den internen Speicher benötigt, um Gestenschemata, Sounds, Erweiterungen etc. zu speichern.</string>
-    <string name="check_permissions_msg">Tippen Sie auf "Weiter", um notwendige Berechtigungen zu erteilen oder auf "Abbrechen", um den Assistenten zu beenden.。</string>
+    <string name="check_permissions_msg">Tippen Sie auf Weiter, um notwendige Berechtigungen zu erteilen oder auf Abbrechen, um den Assistenten zu beenden.。</string>
     <string name="next">Weiter</string>
     <string name="setup_setting_done">Die Einrichtung wurde abgeschlossen.</string>
     <string name="setup_setting_done_msg"><![CDATA[Sie können den Assistenten jederzeit erneut starten, um diese Einstellungen zu ändern.]]></string>
@@ -1032,7 +1032,7 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="setup_setting_has_overlay_permission">Berechtigung zum Anzeigen über anderen Apps wurde erteilt.</string>
     <string name="copy_username_and_userid">Benutzername und ID kopieren.</string>
     <string name="username_and_userid_format">Benutzername: %s user ID: %s</string>
-    <string name="file_name_dict">词典.json</string>
+    <string name="file_name_dict">dictionary.json</string>
 
     <string name="refresh">Aktualisieren</string>
     <string name="msg_filter">%d Ergebnisse gefunden</string>
@@ -1051,13 +1051,13 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="format">Quellcode formatieren</string>
     <string name="fix_import">Dateierweiterungen erneut zuweisen</string>
     <string name="run">Ausführen</string>
-    <string name="use_emoji_speak_title">Emoji lesen: </string>
+    <string name="use_emoji_speak_title">Emoji lesen:</string>
     <string name="install_shortcut">Verknüpfung zu Startbildschirm hinzufügen</string>
     <string name="msg_select_end">Ende der Markierung</string>
     <string name="msg_select_start">Start der Markierung</string>
     <string name="msg_plugin_run_error">Starten Sie zuerst den Jieshuo Dienst in den Bedienungshilfen!</string>
-    <string name="input_file_name">Geben Sie den Dateinamen ein: </string>
-    <string name="input_project_name">Geben Sie den Projektnamen ein: </string>
+    <string name="input_file_name">Geben Sie den Dateinamen ein:</string>
+    <string name="input_project_name">Geben Sie den Projektnamen ein:</string>
     <string name="use_loop_move_title">Schnelle Navigation</string>
     <string name="message_cut">Ausschneiden</string>
     <string name="choice_mode_multiple">Mehrfachauswahl</string>
@@ -1114,7 +1114,7 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="to_next_granularity_item">Nächstes element in gewählter Navigationsebene</string>
     <string name="to_previous_granularity">Vorherige Navigationsebene</string>
     <string name="to_next_granularity">Nächste Navigationsebene</string>
-    <string name="select_granularity_mode">Navigationsebene auswählen: </string>
+    <string name="select_granularity_mode">Navigationsebene auswählen:</string>
     <string name="web_type_move_title">Elementtypen für Webansichten festlegen</string>
     <string name="view_type_move_title">Elementtypen für Standardansicht festlegen.</string>
     <string name="notification_in_touch_no_speak_title">Bei Verwendung des Touchscreens eingehende Benachrichtigungen unterdrücken.</string>
@@ -1132,8 +1132,8 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="msg_start_select">Beginn der Markierung</string>
     <string name="msg_all_copyed">Alles kopiert.</string>
     <string name="scan_all_res">Alle Ressourcen durchsuchen</string>
-    <string name="scanning">Resursen werden durchsucht...</string>
-    <string name="scaned">Suchergebnis: </string>
+    <string name="scanning">Ressourcen werden durchsucht...</string>
+    <string name="scaned">Suchergebnis:</string>
     <string name="import_file">Importieren</string>
     <string name="overwrite_file">Überschreiben</string>
     <string name="gesture_2_single_tap">Mit 2 Fingern ein mal tippen</string>
@@ -1176,11 +1176,14 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="use_accessibility_volume_fix_summary">Aktivieren Sie diese Option, falls Sie die Lautstärke nicht verändern können oder die Einstellung nicht korrekt funktioniert.</string>
     <string name="privacy">Privatsphäre und Datenschutz</string>
     <string name="show_download_title">Jieshuo Screenreader herunterladen</string>
-    <string name="version_msg">%s\nGröße:%s\nAnzahl Downloads:%s</string>
+    <string name="version_msg">%s
+Größe:%s
+Anzahl Downloads:%s</string>
     <string name="user_new_password">Neues Passwort, 6 - 15 Zeichen:</string>
     <string name="repassword_title">Passwort ändern</string>
     <string name="msg_not_empty">Das Feld darf nicht leer sein!</string>
-    <string name="msg_unknown_error">Ein unbekannter Fehler ist aufgetreten. Bitte versuchen Sie es später erneut oder kontaktieren Sie den Support.\n</string>
+    <string name="msg_unknown_error">Ein unbekannter Fehler ist aufgetreten. Bitte versuchen Sie es später erneut oder kontaktieren Sie den Support.
+</string>
     <string name="msg_timer_mode_pause">Der Timer wurde pausiert.</string>
     <string name="msg_timer_mode_resume">Der Timer wird fortgesetzt.</string>
     <string name="msg_multi_touch_mode_enabled">Mehrfingergesten wurden aktiviert.</string>
@@ -1190,7 +1193,7 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="select_app">App auswählen</string>
     <string name="command_to_split_screen">Geteilten Bildschirm umschalten</string>
     <string name="edit_activity">Jieshuo Texteditor</string>
-    <string name="use_speak_key_title">Tastaturecho: </string>
+    <string name="use_speak_key_title">Tastaturecho:</string>
     <string name="auto_speak_title">Chat-Nachrichten automatisch vorlesen Einstellungen</string>
     <string name="auto_speak_apps_title">Messenger-Apps zum automatischen Vorlesen wählen</string>
     <string name="auto_speak_apps_summary">Beachten Sie bitte, dass nicht alle Messenger Apps dieses Feature unterstützen. Nachrichten, die in einer Liste angezeigt werden, funktionieren besser.</string>
@@ -1219,7 +1222,7 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="down_volume_key_off_title">Langes Drücken der Leiser-Taste bei ausgeschalteten Bildschirm</string>
     <string name="use_loop_move_space_title">Hinweis wenn Fokus in neue Zeile wechselt</string>
     <string name="use_view_type_move_mode_title">Alternativen Navigationsmodus für Elementtypen verwenden</string>
-    <string name="use_view_type_move_mode_summary">Ist diese Option aktiviert, ändern Sie durch schnelles Wischen nach oben und dann nach unten bzw. umgekehrt die Navigationsebene. Wischen nach rechts oder links bewegt den Fokus zum nächsten bzw. vorherigen Element innerhalb der gewählten Navigationsebene. \NIn der Standardeinstellung wechseln Sie mit nach oben dann unten wischen den Navigationstyp, nach links/rechts wischen bewegt den Fokus innerhalt des gewählten Navigationstyps.</string>
+    <string name="use_view_type_move_mode_summary">Ist diese Option aktiviert, ändern Sie durch schnelles Wischen nach oben und dann nach unten bzw. umgekehrt die Navigationsebene. Wischen nach rechts oder links bewegt den Fokus zum nächsten bzw. vorherigen Element innerhalb der gewählten Navigationsebene. NIn der Standardeinstellung wechseln Sie mit nach oben dann unten wischen den Navigationstyp, nach links/rechts wischen bewegt den Fokus innerhalt des gewählten Navigationstyps.</string>
     <string name="app_hot_key_shortcut_title">App basierte Belegung der Lautstärketasten</string>
     <string name="shared_cloud_label">Eigene ElementBeschriftungen über Cloud teilen</string>
     <string name="use_more_node_title">Detailierter Fokus Modus</string>
@@ -1292,7 +1295,7 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="use_custom_dict_regex_title">Reguläre Ausdrücke für die Ersetzung im Wörterbuch verwenden</string>
     <string name="profiles_title">Anwendungsprofile</string>
     <string name="node_details">Objekt Eigenschaften</string>
-    <string name="msg_has_storage">该功能需要存储文件到内置存储，请授予存储权限或退出该功能</string>
+    <string name="msg_has_storage">Diese Funktion muss Dateien im internen Speicher ablegen. Bitte erteilen Sie die Speicherberechtigung oder beenden Sie diese Funktion.</string>
     <string name="msg_open_error">Fehler beim Öffnen</string>
     <string name="message_load_gesture_error">Fehler beim Laden der Gesten</string>
     <string name="msg_gesture_empty">Keine Gesten definiert</string>
@@ -1359,10 +1362,10 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="nodeinfo_state_description">Status:</string>
     <string name="nodeinfo_resource_name">ID:</string>
     <string name="nodeinfo_indoex">Index:</string>
-    <string name="nodeinfo_bounds_in_screen">\"Bildschirmposition: \"</string>
+    <string name="nodeinfo_bounds_in_screen">"Bildschirmposition: "</string>
     <string name="nodeinfo_parent">Übergeordnet</string>
-    <string name="nodeinfo_childs">\"Untergeordnet \"</string>
-    <string name="nodeinfo_actions">\"Aktionen verfügbar: \"</string>
+    <string name="nodeinfo_childs">"Untergeordnet "</string>
+    <string name="nodeinfo_actions">"Aktionen verfügbar: "</string>
     <string name="nodeinfo_clickable">Anklickbar</string>
     <string name="nodeinfo_not_click">Nicht anklickbar</string>
     <string name="nodeinfo_checkable">Aktivierbar</string>
@@ -1377,13 +1380,13 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="notification_listener_summary">Gewähren Sie dem Screenreader Zugriff auf Benachrichtigungen, um diese zuverlässiger vorzulesen.</string>
     <string name="use_scroll_list_keep_position_title">Beim Scrollen aktuelle Position in Listen beibehalten</string>
     <string name="use_scroll_list_keep_position_summary">Beim Scrollen bleibt der Fokus auf dem aktuell gewählten Listenelement.</string>
-    <string name="use_dim_screen_title">Bildschirmvorhang beim Starten automatisch aktivieren. </string>
+    <string name="use_dim_screen_title">Bildschirmvorhang beim Starten automatisch aktivieren.</string>
     <string name="use_new_web_type_title">Neue Verarbeitung von Webseiten verwenden.</string>
     <string name="use_new_web_type_summary">Diese Option optimiert die Geschwindigkeit beim Lesen von Webseiten. Falls Probleme auftreten, deaktivieren Sie sie bitte.</string>
     <string name="split_row_keyword_title">Anpassung der Interpretierung von Sätzen für Textbearbeitung.</string>
     <string name="split_row_keyword_summary">Reguläre Ausdrücke werden unterstützt. Lassen Sie die Option deaktiviert, wenn Sie keine Schlüsselwörter verwenden möchten</string>
     <string name="command_false_touch_prevention">Schutz für versehentlicher Berührung</string>
-    <string name="my">Mine</string>
+    <string name="my">Meine</string>
     <string name="backgroud_download">Im Hintergrund herunterladen</string>
     <string name="cancel_download">Download Abbrechen</string>
     <string name="comment">Kommentar</string>
@@ -1405,12 +1408,12 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="add_to_backlist">Zur liste der blockierten Hinzufügen</string>
     <string name="add_to_whitelist">Zu erlaubten hinzufügen</string>
     <string name="edit_keyword">Geben Sie ein Schlüsselwort ein, Reguläre Ausdrücke werden unterstützt.</string>
-    <string name="only_screen_on">Wenn der Bildschirm eingeschaltet ist. </string>
-    <string name="only_screen_off">Wenn der Bildschirm ausgeschaltet ist. </string>
+    <string name="only_screen_on">Wenn der Bildschirm eingeschaltet ist.</string>
+    <string name="only_screen_off">Wenn der Bildschirm ausgeschaltet ist.</string>
     <string name="screen_on_and_off">In beiden Fällen</string>
     <string name="offline_ocr">Offline Texterkennung</string>
     <string name="custom_ocr">Benutzerdefiniertes Erkennungsmodul</string>
-    <string name="call_duration">Gesprächsdauer, </string>
+    <string name="call_duration">Gesprächsdauer,</string>
     <string name="command_speak_time">Uhrzeit und Akkustand ansagen</string>
     <string name="command_speak_net">Netzwerkstatus ansagen</string>
     <string name="msg_disabled_quick_mode">Schnelle Navigation deaktiviert.</string>
@@ -1509,18 +1512,18 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="create_profiles_from_this">Neues Einstellungsprofil auf Basis des aktuellen Profils erstellen</string>
     <string name="all_notification_count">%d Benachrichtigungen</string>
     <string name="command_speak_all_notification">Alle Benachrichtigungen lesen</string>
-    <string name="msg_start_log">Drücken Sie \"OK\" zum Aufzeichnen des Ereignisprotokolls. Falls Sie Probleme bei der Nutzung der Software haben, senden Sie das Protokoll an den Entwickler.</string>
+    <string name="msg_start_log">Drücken Sie "OK" zum Aufzeichnen des Ereignisprotokolls. Falls Sie Probleme bei der Nutzung der Software haben, senden Sie das Protokoll an den Entwickler.</string>
     <string name="msg_loging">Ereignisprotokoll</string>
     <string name="emoji_speak_mode0">Verarbeitung von Emojis durch die verwendete Sprachausgabe</string>
     <string name="emoji_speak_mode1">Verarbeitung von Emojis durch den Screenreader</string>
     <string name="emoji_speak_mode2">Emojis ignorieren</string>
     <string name="use_log_summary">Aktivieren dieser Funktion kann nützliche Daten zur Fehlerbehebung für den Entwickler sammeln. Die Reaktionsgeschwindigkeit des Screenreaders wird aber etwas verringert.</string>
-    <string name="stat_info">性能统计</string>
-    <string name="event_stat_info">共响应事件%d次，平均耗时%d毫秒。</string>
+    <string name="stat_info">Leistungsstatistik</string>
+    <string name="event_stat_info">Reagiert auf insgesamt %d Ereignisse, in durchschnittlich %d MS.</string>
     <string name="touch_stat_info">Insgesamt %d Elemente in durchschnittlich %d MS verarbeitet.</string>
     <string name="hover_stat_info">Der Bildschirm wurde %d mal berührt, mit einer durchschnittlichen Zeit von %d MS.</string>
     <string name="gesture_stat_info">Reagiert auf insgesamt %d Gesten, in durchschnittlich %d MS.</string>
-    <string name="search_stat_info">Found %d Elemente insgesamt,  Dauer %d MS.</string>
+    <string name="search_stat_info">Insgesamt %d Elemente gefunden, Dauer %d MS.</string>
     <string name="zoom_in">Vergrößern</string>
     <string name="zoom_out">Verkleinern</string>
     <string name="msg_timer_no_run">Kein Timer aktiv</string>
@@ -1547,14 +1550,14 @@ Erweiterte benutzerdefinierte Gesten: Legen Sie jeden Befehl auf Ihre bevorzugte
     <string name="vr_camera">VR unterstütztes Sehen</string>
     <string name="language_setting_title">Sprachen Konfigurieren</string>
     <string name="vr_dialog_title">Wichtige Hinweise</string>
-    <string name="vr_dialog_message">Für das VR gestützte Sehen ist eine VR Brille und eine Bluetooth Fernbedienung nötig.Diese Funktion hilft vor allem sehbehinderten Menschen, ihre Umgebung, Bücher, Computer, Fernseher usw. zu sehen. \n
-Aufgrund des vergrößerten Betrachtungswinkels und der Bildwiederholfrequenz ist diese Funktion nicht für die Verwendung in Situationen wie Gehen und Reisen geeignet. \n
-Wenn Sie unterwegs sind und Ihre Umgebung betrachten müssen, z. B. an Bushaltestellen, U-Bahn-Stationen, bei der Suche nach Ladenschildern usw., verwenden Sie die Funktion erst, wenn Sie stehen und sich vergewissert haben, dass die Umgebung sicher ist. \n
-Verwendungshinweis: \n
-    Legen Sie die linke Seite des Telefons nach unten in das VR-Brillengestell, nachdem Sie sehen, dass der Bildschirm in zwei Teile geteilt ist. Die Richtungstaste der Fernbedienung wird zum Umschalten der eingestellten Elemente und Werte verwendet, und die OK-Taste kann für die OCR-Erkennung verwendet werden,\n
-    Wenn keine Fernbedienung vorhanden ist, können Sie die Lautstärketaste des Telefons verwenden, um die Vergrößerung einzustellen. \n
-    (Achtung), Die am Markt befindlichen VR Brillengestelle unterscheiden sich, einige können die Kamera blockieren, was diese Funktion unbrauchbar macht, Erkundigen Sie sich bitte im Voraus beim Hersteller, ob das Gerät kompatibel ist. \n
-Hinweis: Sie sind für alle Schäden verantwortlich, falls Sie die Anweisungen nicht befolgen, . </string>
+    <string name="vr_dialog_message">Für das VR gestützte Sehen ist eine VR Brille und eine Bluetooth Fernbedienung nötig.Diese Funktion hilft vor allem sehbehinderten Menschen, ihre Umgebung, Bücher, Computer, Fernseher usw. zu sehen. 
+ Aufgrund des vergrößerten Betrachtungswinkels und der Bildwiederholfrequenz ist diese Funktion nicht für die Verwendung in Situationen wie Gehen und Reisen geeignet. 
+ Wenn Sie unterwegs sind und Ihre Umgebung betrachten müssen, z. B. an Bushaltestellen, U-Bahn-Stationen, bei der Suche nach Ladenschildern usw., verwenden Sie die Funktion erst, wenn Sie stehen und sich vergewissert haben, dass die Umgebung sicher ist. 
+ Verwendungshinweis: 
+ Legen Sie die linke Seite des Telefons nach unten in das VR-Brillengestell, nachdem Sie sehen, dass der Bildschirm in zwei Teile geteilt ist. Die Richtungstaste der Fernbedienung wird zum Umschalten der eingestellten Elemente und Werte verwendet, und die OK-Taste kann für die OCR-Erkennung verwendet werden,
+ Wenn keine Fernbedienung vorhanden ist, können Sie die Lautstärketaste des Telefons verwenden, um die Vergrößerung einzustellen. 
+ (Achtung), Die am Markt befindlichen VR Brillengestelle unterscheiden sich, einige können die Kamera blockieren, was diese Funktion unbrauchbar macht, Erkundigen Sie sich bitte im Voraus beim Hersteller, ob das Gerät kompatibel ist. 
+ Hinweis: Sie sind für alle Schäden verantwortlich, falls Sie die Anweisungen nicht befolgen, .</string>
     <string name="vr_camera_ae">Exposition</string>
     <string name="vr_camera_flash_on">Blitz eingeschaltet</string>
     <string name="vr_camera_flash_off">Blitz ausgeschaltet</string>
@@ -1566,7 +1569,8 @@ Hinweis: Sie sind für alle Schäden verantwortlich, falls Sie die Anweisungen n
     <string name="do_not_prompt_again">Diesen Dialog nicht mehr anzeigen</string>
     <string name="use_custom_language_title">Sprachen anpassen</string>
     <string name="msg_has_not_enabled">Jieshuo Screenreader wurde noch nicht aktiviert. Der Screenreader funktioniert nur, wenn er in den Einstellungen für Bedienungshilfen als Dienst aktiviert wurde. Wollen Sie jetzt zu den Einstellungen wechseln oder den Screenreader später aktivieren?</string>
-    <string name="msg_has_not_enabled_33">Falls Sie Android 13 oder höher verwenden, müssen Sie zuerst den eingeschränkten Zugriff für Jieshuo Screenreader deaktivieren. Wechseln Sie hierfür zu den App Infos, und Aktivieren Sie dann oben Rechts das Menü "Weitere Optionen". Deaktivieren Sie hier den eingeschränkten Zugriff und kehren Sie dann zu den Bedienungshilfen zurück. Jieshuo kann nun aktiviert werden.\n</string>
+    <string name="msg_has_not_enabled_33">Falls Sie Android 13 oder höher verwenden, müssen Sie zuerst den eingeschränkten Zugriff für Jieshuo Screenreader deaktivieren. Wechseln Sie hierfür zu den App Infos, und Aktivieren Sie dann oben Rechts das Menü Weitere Optionen. Deaktivieren Sie hier den eingeschränkten Zugriff und kehren Sie dann zu den Bedienungshilfen zurück. Jieshuo kann nun aktiviert werden.
+</string>
     <string name="use_edit_hint_title">Hinweistext in Eingabefeldern lesen</string>
     <string name="check_manage_files_permissions_title">Berechtigungen für Dateizugriff prüfen</string>
     <string name="check_alarm_permissions_title">Berechtigungen für Timer und Erinnerungen prüfen</string>
@@ -1587,7 +1591,7 @@ Hinweis: Sie sind für alle Schäden verantwortlich, falls Sie die Anweisungen n
     <string name="cur_timer_start_prompt">Start</string>
     <string name="cur_timer_end_prompt">Ende</string>
     <string name="sound_power_connected">Laden gestartet.</string>
-    <string name="sound_power_disconnected">Laden gestopt</string>
+    <string name="sound_power_disconnected">Laden gestoppt</string>
     <string name="sound_power_full">Voll aufgeladen</string>
     <string name="sound_power_low">Niedriger Ladestand</string>
     <string name="sound_scroll_top">Zum Anfang scrollen</string>
@@ -1611,9 +1615,9 @@ Hinweis: Sie sind für alle Schäden verantwortlich, falls Sie die Anweisungen n
     <string name="stream_type_notification">Mitteilungen</string>
     <string name="stream_type_accessibility">Bedienungshilfen</string>
     <string name="move">Bewegen</string>
-    <string name="msg_move_start">Bewegen gestartet. Doppeltippen Sie auf das gewünschte Element, um den Vorgang abzuschließen.击完成移动</string>
+    <string name="msg_move_start">Bewegen gestartet. Doppeltippen Sie auf das gewünschte Element, um den Vorgang abzuschließen.</string>
     <string name="msg_move_done">An Position %d verschoben.</string>
-    <string name="timer_tts_setting_title"> Timer Sprachausgabe Einstellungen</string>
+    <string name="timer_tts_setting_title">Timer Sprachausgabe Einstellungen</string>
     <string name="other_res">Weitere Resourzen</string>
     <string name="language_title">Sprache für Übersetzung</string>
     <string name="msg_download_error">Fehler beim Herunterladen</string>
@@ -1634,7 +1638,8 @@ Hinweis: Sie sind für alle Schäden verantwortlich, falls Sie die Anweisungen n
     <string name="web_enter_url">Webadresse eingeben</string>
     <string name="web_copy_url">Webadresse kopieren</string>
     <string name="web_are_you_open">Möchten Sie die Seite öffnen?</string>
-    <string name="web_download_info">Typ: %s\nGröße: %s</string>
+    <string name="web_download_info">Typ: %s
+Größe: %s</string>
     <string name="web_direct_download">Direkter Download</string>
     <string name="web_download_only_wifi">Nur über WLAN laden</string>
     <string name="merge">Zusammenführen</string>
@@ -1689,29 +1694,16 @@ Hinweis: Sie sind für alle Schäden verantwortlich, falls Sie die Anweisungen n
     <string name="timer_format_12">12-Stunden Format</string>
     <string name="timer_format_24">24-Stunden Format</string>
     <string name="default_gesture_type_title">Standard Gestenbelegung</string>
-    <string name="default_gesture_type_def_up_down">Standard:
-Nach oben/unten
-wischen, um den Fokus zu bewegen, nach links/rechts
-wischen für Kurzbefehle</string>
-    <string name="default_gesture_type_web_up_down">Auf Webseiten  zwischen Navigationsebenen wechseln:
-Nach rechts/links
-wischen, um navigationsebenen zu wechseln, und nach oben/unten wischen, um Fokus innerhalb einer Navigationsebene zu bewegen</string>
-    <string name="default_gesture_type_web_up_down_new">Neue Webansicht Alternative:
-nach unten/oben oder oben/unten wischen, um Navigationsebenen zu wechseln und nach Rechts/Links wischen um Fokus innerhalb der Navigationsebene zu bewegen.</string>
-    <string name="default_gesture_type_view_up_down">Globale Standard Navigation:
-Nach rechts/links wischen um Navigationsebene in allen Ansichten zu wechseln, nach unten/oben um innerhalb einer navigationsebene zu navigieren</string>
-    <string name="default_gesture_type_view_up_down_new">Globale alternative Navigation:
-Nach unten/oben wischen, um Navigationsebene in allen Ansichten zu wechseln, Nach links/rechts wischen, um innerhalb der gewählten Navigationsebene zu navigieren.</string>
-    <string name="default_gesture_type_def_left_right">Standardmethode2:
-Nach rechts/links wischen, um Fokus zu bewegen, nach oben/unten wischen für Kurzbefehle</string>
-    <string name="default_gesture_type_web_left_right">Webansicht Navigation Standard:
-Nach unten/oben wischen, um Navigationsebene in Webansichten zu wechseln, und nach links/rechts wischen, um in der gewählten Ebene zu navigieren</string>
-    <string name="default_gesture_type_web_left_right_new">Webansicht Navigation Standard2:
-Nach links/rechts wischen, um Navigationsebene in Webansichten zu wechseln, und nach unten/oben wischen, um in der gewählten Ebene zu navigieren.</string>
-    <string name="default_gesture_type_view_left_right">Globale Navigation Standard2:
-Nach unten/oben wischen, um in allen Ansichten zwischen Navigationsebenen zu wechseln, und nach rechts/links wischen, um den Fokus innerhalb der Navigationsebene zu bewegen</string>
-    <string name="default_gesture_type_view_left_right_new">Globale alternative Navigation Standard2:
-Nach unten dann oben oder nach oben dann unten wischen um Navigationsebene in allen Ansichten zu wechseln, und nach unten/oben wischen, um innerhalb der Navigationsebene zu lesen. Wischen Sie nach links/rechts zum Bewegen des Fokus</string>
+    <string name="default_gesture_type_def_up_down">Standard: Nach oben/unten wischen, um den Fokus zu bewegen, nach links/rechts wischen für Kurzbefehle</string>
+    <string name="default_gesture_type_web_up_down">Auf Webseiten zwischen Navigationsebenen wechseln: Nach rechts/links wischen, um navigationsebenen zu wechseln, und nach oben/unten wischen, um Fokus innerhalb einer Navigationsebene zu bewegen</string>
+    <string name="default_gesture_type_web_up_down_new">Neue Webansicht Alternative: nach unten/oben oder oben/unten wischen, um Navigationsebenen zu wechseln und nach Rechts/Links wischen um Fokus innerhalb der Navigationsebene zu bewegen.</string>
+    <string name="default_gesture_type_view_up_down">Globale Standard Navigation: Nach rechts/links wischen um Navigationsebene in allen Ansichten zu wechseln, nach unten/oben um innerhalb einer navigationsebene zu navigieren</string>
+    <string name="default_gesture_type_view_up_down_new">Globale alternative Navigation: Nach unten/oben wischen, um Navigationsebene in allen Ansichten zu wechseln, Nach links/rechts wischen, um innerhalb der gewählten Navigationsebene zu navigieren.</string>
+    <string name="default_gesture_type_def_left_right">Standardmethode2: Nach rechts/links wischen, um Fokus zu bewegen, nach oben/unten wischen für Kurzbefehle</string>
+    <string name="default_gesture_type_web_left_right">Webansicht Navigation Standard: Nach unten/oben wischen, um Navigationsebene in Webansichten zu wechseln, und nach links/rechts wischen, um in der gewählten Ebene zu navigieren</string>
+    <string name="default_gesture_type_web_left_right_new">Webansicht Navigation Standard2: Nach links/rechts wischen, um Navigationsebene in Webansichten zu wechseln, und nach unten/oben wischen, um in der gewählten Ebene zu navigieren.</string>
+    <string name="default_gesture_type_view_left_right">Globale Navigation Standard2: Nach unten/oben wischen, um in allen Ansichten zwischen Navigationsebenen zu wechseln, und nach rechts/links wischen, um den Fokus innerhalb der Navigationsebene zu bewegen</string>
+    <string name="default_gesture_type_view_left_right_new">Globale alternative Navigation Standard2: Nach unten dann oben oder nach oben dann unten wischen um Navigationsebene in allen Ansichten zu wechseln, und nach unten/oben wischen, um innerhalb der Navigationsebene zu lesen. Wischen Sie nach links/rechts zum Bewegen des Fokus</string>
     <string name="use_speak_state_title">Status des fokussierten Elements zuerst lesen</string>
     <string name="alarm_hours_title">Aktive Stunden</string>
     <string name="notification_in_call_no_speak_title">Bei aktiven Anruf keine Benachrichtigungen sprechen</string>
@@ -1725,7 +1717,7 @@ Nach unten dann oben oder nach oben dann unten wischen um Navigationsebene in al
     <string name="use_answer_phone_calls_incall_gesture_title">Kurzbefehle zum Annehmen und Beenden von Anrufen verwenden</string>
     <string name="use_scroll_seek_gesture_title">Kurzbefehle zum Einstellen von Schiebereglern verwenden</string>
     <string name="use_scroll_list_gesture_title">Kurzbefehle zum Scrollen in Listen verwenden</string>
-    <string name="use_click_dialog_gesture_title">Kurzbefehle zum Aktivieren von "OK" oder "Abbrechen" in Dialogen verwenden</string>
+    <string name="use_click_dialog_gesture_title">Kurzbefehle zum Aktivieren von OK oder Abbrechen in Dialogen verwenden</string>
     <string name="use_click_button_gesture_title">Kurzbefehle zum Aktivieren von Suchergebnissen auf dem Bildschirm verwenden</string>
     <string name="export_all_file">Alles exportieren</string>
     <string name="share_all">Alles teilen</string>
@@ -1759,7 +1751,7 @@ Nach unten dann oben oder nach oben dann unten wischen um Navigationsebene in al
     <string name="ocr_lang_swe">Schwedisch</string>
     <string name="ocr_lang_fin">Finnisch</string>
     <string name="ocr_lang_dan">Dänisch</string>
-    <string name="ocr_lang_nor">Norwegiisch</string>
+    <string name="ocr_lang_nor">Norwegisch</string>
     <string name="ocr_lang_hun">Ungarisch</string>
     <string name="ocr_lang_tha">Thailändisch</string>
     <string name="ocr_lang_hi">Hindi</string>
@@ -1782,8 +1774,8 @@ Nach unten dann oben oder nach oben dann unten wischen um Navigationsebene in al
     <string name="command_image_to_text2">Gesamten Bildschirm beschreiben</string>
     <string name="picture_description2">Detailierte Beschreibung des gesamten Bildschirms</string>
     <string name="use_split_line_title">Absatz- und Zeilennummern im granularen Bearbeitungsmodus ansagen</string>
-    <string name="msg_use_single_tts_enabled">Die Einstellung "Nur eine Sprachausgabe verwenden" ist aktiv.</string>
-    <string name="msg_disable_use_single_tts">Zum Verwenden der Einstellung %s, müssen sie die Einstellung "Nur eine Sprachausgabe verwenden" deaktivieren. Wollen Sie fortfahren?</string>
+    <string name="msg_use_single_tts_enabled">Die Einstellung Nur eine Sprachausgabe verwenden ist aktiv.</string>
+    <string name="msg_disable_use_single_tts">Zum Verwenden der Einstellung %s, müssen sie die Einstellung Nur eine Sprachausgabe verwenden deaktivieren. Wollen Sie fortfahren?</string>
     <string name="command_auto_list_speak">Chat-Nachrichten automatisch lesen</string>
     <string name="command_auto_list_speak_history">Automatischer Chat-Nachrichten-Verlauf</string>
     <string name="msg_start_auto_list">Das automatische Lesen von Chat-Nachrichten für %s wurde gestartet.</string>
@@ -1793,7 +1785,7 @@ Nach unten dann oben oder nach oben dann unten wischen um Navigationsebene in al
     <string name="msg_invite_code_error">Der Einladungs-Code ist nicht korrekt.</string>
     <string name="msg_username_used">Dieser Benutzername wird bereits verwendet.</string>
     <string name="msg_network_error">Verbindungsfehler</string>
-    <string name="command_verification12">Slider verification</string>
+    <string name="command_verification12">CAPTCHA-Schieberegler lösen</string>
     <string name="command_recognition_edu">Prüfungserkennung</string>
     <string name="use_input_method_speak_word_title">Bei der Eingabe Zeichen phonetisch sprechen</string>
     <string name="trans_lua_engine_title">Benutzerdefinierten Übersetzungsdienst verwenden</string>
@@ -1801,7 +1793,7 @@ Nach unten dann oben oder nach oben dann unten wischen um Navigationsebene in al
     <string name="trans_lua_template"><![CDATA[" require \"import\" \n import \"java.util.Locale\"\n local form,to,text,ltr=...\n local url=string.format(\"https://translate.google.com/m?sl=%s&tl=%s&hl=%s&q=%s\",from,to,Locale.getDefault().getCountry(),text)\n Http.get(url,function(code,text)\n   ltr.onTransResult(text:match(\"<[^<>]*\\\"result%-container\\\">([^<>]*)</div>\"))\n   end)"]]></string>
     <string name="match_all">Exakte Übereinstimmung</string>
     <string name="match_start">Übereinstimmung des Textanfangs</string>
-    <string name="match_end">Übereinstimmung des Bextendes</string>
+    <string name="match_end">Übereinstimmung des Textendes</string>
     <string name="match_contains">Uneingeschränkte Übereinstimmung</string>
     <string name="today">Heute</string>
     <string name="yesterday">Gestern</string>
@@ -1813,24 +1805,10 @@ Nach unten dann oben oder nach oben dann unten wischen um Navigationsebene in al
     <string name="msg_no_a11y_volume">Sie verwenden nicht die Bedienungshilfenlautstärke.</string>
     <string name="msg_a11y_volume_disabled">Verwende Medienlautstärke</string>
     <string name="msg_a11y_volume_enabled">Verwende Bedienungshilfenlautstärke</string>
-    <string name="content_blacklist_description">Gefilterte Elemente werden beim Navigieren nicht gesprochen. Dies kann helfen, ungewollten Text oder nicht beschriftete Schalter zu unterdrücken.
-Schlüsselwörter können mit Sternchen als Platzhalter genutzt werden, um komplette Muster auszuschließen.:
-• Schlüsselwort* filtert alles, was mit "Schlüsselwort" beginnt.
-• *Schlüsselwort filtert alles, das mit "Schlüsselwort" endet..
-• *Schlüsselwort* filtert alles, das "Schlüsselwort" enthält.
-• Wenn kein Sternchen verwendet wird, muss das Wort exakt übereinstimmen.</string>
-    <string name="auto_speak_blacklist_description">Inhalte, die zur Liste unterdrückter Texte hinzugefügt werden, werden nicht gesprochen. Dadurch können Sie bestimmten Text filtern, der beim Lesen von Nachrichten nicht gesprochen werden soll.
-Schlüsselwörter können mit Sternchen als Platzhalter genutzt werden, um komplette Muster auszuschließen.:
-• Schlüsselwort* filtert alles, was mit "Schlüsselwort" beginnt.
-• *Schlüsselwort filtert alles, das mit "Schlüsselwort" endet..
-• *Schlüsselwort* filtert alles, das "Schlüsselwort" enthält.
-• Wenn kein Sternchen verwendet wird, muss das Wort exakt übereinstimmen.</string>
-    <string name="notification_black_list_description">Benachrichtigungen, die unterdrückten Text beinhalten, werden nicht automatisch gesprochen. Sie werden aber im Nachrichtenverlauf gespeichert.
-Reguläre Ausdrücke werden unterstützt.
-Wird nur ein Sternchen eingegeben, werden alle Benachrichtigungen dieser App nicht automatisch gelesen.</string>
-    <string name="notification_white_list_description">Benachrichtigungen, die erlaubten Text enthalten, werden immer automatisch gelesen, auch wenn das automatische Lesen von Benachrichtigungen deaktiviert ist.
-Reguläre Ausdrücke werden unterstützt.
-Wird nur ein Sternchen eingegeben, werden alle Benachrichtigungen dieser App automatisch gelesen.</string>
+    <string name="content_blacklist_description">Gefilterte Elemente werden beim Navigieren nicht gesprochen. Dies kann helfen, ungewollten Text oder nicht beschriftete Schalter zu unterdrücken. Schlüsselwörter können mit Sternchen als Platzhalter genutzt werden, um komplette Muster auszuschließen.: • Schlüsselwort* filtert alles, was mit Schlüsselwort beginnt. • *Schlüsselwort filtert alles, das mit Schlüsselwort endet.. • *Schlüsselwort* filtert alles, das Schlüsselwort enthält. • Wenn kein Sternchen verwendet wird, muss das Wort exakt übereinstimmen.</string>
+    <string name="auto_speak_blacklist_description">Inhalte, die zur Liste unterdrückter Texte hinzugefügt werden, werden nicht gesprochen. Dadurch können Sie bestimmten Text filtern, der beim Lesen von Nachrichten nicht gesprochen werden soll. Schlüsselwörter können mit Sternchen als Platzhalter genutzt werden, um komplette Muster auszuschließen.: • Schlüsselwort* filtert alles, was mit Schlüsselwort beginnt. • *Schlüsselwort filtert alles, das mit Schlüsselwort endet.. • *Schlüsselwort* filtert alles, das Schlüsselwort enthält. • Wenn kein Sternchen verwendet wird, muss das Wort exakt übereinstimmen.</string>
+    <string name="notification_black_list_description">Benachrichtigungen, die unterdrückten Text beinhalten, werden nicht automatisch gesprochen. Sie werden aber im Nachrichtenverlauf gespeichert. Reguläre Ausdrücke werden unterstützt. Wird nur ein Sternchen eingegeben, werden alle Benachrichtigungen dieser App nicht automatisch gelesen.</string>
+    <string name="notification_white_list_description">Benachrichtigungen, die erlaubten Text enthalten, werden immer automatisch gelesen, auch wenn das automatische Lesen von Benachrichtigungen deaktiviert ist. Reguläre Ausdrücke werden unterstützt. Wird nur ein Sternchen eingegeben, werden alle Benachrichtigungen dieser App automatisch gelesen.</string>
     <string name="nodeinfo_long_clickable">Tippen und halten verfügbar</string>
     <string name="nodeinfo_not_long_click">Tippen und Halten nicht verfügbar</string>
     <string name="nodeinfo_editable">Editierbar</string>
@@ -1843,7 +1821,7 @@ Wird nur ein Sternchen eingegeben, werden alle Benachrichtigungen dieser App aut
     <string name="chat_history">Nachrichtenverlauf</string>
     <string name="command_recognition_icon">Aktuelles Symbol erkennen</string>
     <string name="command_long_hold">Tippen und halten</string>
-    <string name="sound_progress">Fortschritsanzeige</string>
+    <string name="sound_progress">Fortschrittsanzeige</string>
     <string name="sound_progress_100">100 Prozent Fortschritt</string>
     <string name="sound_clear_notification">Alle Benachrichtigungen löschen</string>
     <string name="sound_talkman_start">Jieshuo Screenreader eingeschaltet</string>
@@ -1864,9 +1842,9 @@ Wird nur ein Sternchen eingegeben, werden alle Benachrichtigungen dieser App aut
     <string name="use_move_window_title">Automatisch zwischen Fenstern wechseln</string>
     <string name="ads_filter">Werbung filtern</string>
     <string name="prevent_jump">Weiterleitung blockieren</string>
-    <string name="voice_helper_use_input_method_title">Zu Spracheingabe wechseln and Inquire by Voice functions</string>
+    <string name="voice_helper_use_input_method_title">Für Sprachassistent und Sprachanfragen zur Texteingabe wechseln</string>
     <string name="input_content">Text eingeben</string>
-    <string name="select_segmentation_mode">Segment splitting</string>
+    <string name="select_segmentation_mode">Aufteilungsmodus wählen</string>
     <string name="msg_start_find">Suche nach %s, bitte bewegen Sie langsam Ihr Smartphone</string>
     <string name="msg_stop_find">Suche beendet</string>
     <string name="command_all_node">Alle Objekte anzeigen</string>
@@ -1880,45 +1858,263 @@ Wird nur ein Sternchen eingegeben, werden alle Benachrichtigungen dieser App aut
     <string name="app_profiles_title">Anwendungsprofile</string>
     <string name="edit_app_profiles_title">Anwendungsprofil bearbeiten</string>
     <string name="auto_focus_title">Autofokus</string>
-    <string name="command_pause_gesture">暂停读屏手势</string>
-    <string name="msg_gesture_disabled">读屏手势已暂停</string>
-    <string name="msg_gesture_enabled">读屏手势已启用</string>
-    <string name="tts_low_latency_title">语音库低延时模式</string>
-    <string name="ocr_level_title">离线ocr精度</string>
-    <string name="use_ext_actions_gesture_title">在支持操作的焦点切换操作</string>
-    <string name="use_auto_view_type_title">自动切换浏览类型</string>
-    <string name="use_input_method_no_gesture_title">弹出输入法时暂停读屏手势</string>
-    <string name="command_grid_mode">网格模式</string>
-    <string name="resume_on_screen_off_title">当屏幕关闭时恢复反馈</string>
-    <string name="app_no_key_shortcut_title">不使用音量快捷键的应用</string>
-    <string name="sort_title">排序</string>
-    <string name="sort_name">按名称</string>
-    <string name="sort_time">按时间</string>
-    <string name="use_reverse_scroll_home_page_title">在桌面翻页时反转翻页方向</string>
-    <string name="all_description">全能识别</string>
-    <string name="checkbox_description">识别复选框</string>
-    <string name="msg_checkbox_not_found">没有未选中复选框</string>
-    <string name="cloud_backup_dict_title">备份词典</string>
-    <string name="cloud_backup_name_title">备份别名</string>
-    <string name="cloud_restore_dict_title">恢复词典</string>
-    <string name="cloud_restore_name_title">恢复别名</string>
-    <string name="msg_dict_backup_error">词典备份出错</string>
-    <string name="msg_dict_backup_done">词典备份完成</string>
-    <string name="msg_name_backup_error">别名备份出错</string>
-    <string name="msg_name_backup_done">别名备份完成</string>
-    <string name="msg_restore_dict_error">恢复词典出错</string>
-    <string name="msg_restore_dict_done">恢复词典完成</string>
-    <string name="msg_restore_name_error">恢复别名出错</string>
-    <string name="msg_restore_name_done">恢复别名完成</string>
-    <string name="use_effect_pro_title">精确控制超级音效的播放时间</string>
-    <string name="command_captcha_click_recognition">点选验证码识别</string>
-    <string name="command_ai_text_summarization">全文总结</string>
-    <string name="command_ai_grammar_correction">智能改错</string>
-    <string name="use_gesture_detection_title">在解说中处理手势</string>
-    <string name="touch_focus_time_out_title">触摸焦点延时</string>
-    <string name="typing_focus_time_out_title">输入法焦点延时</string>
-    <string name="navigation_gesture_width_title">单指全面屏手势触发范围</string>
-    <string name="double_tap_time_out_title">双击延时</string>
+    <string name="command_pause_gesture">Screenreader-Gesten pausieren</string>
+    <string name="msg_gesture_disabled">Screenreader-Gesten pausiert.</string>
+    <string name="msg_gesture_enabled">Screenreader-Gesten aktiviert.</string>
+    <string name="tts_low_latency_title">Niedriglatenzmodus für Sprachbibliothek</string>
+    <string name="ocr_level_title">Genauigkeit der Offline-Texterkennung</string>
+    <string name="use_ext_actions_gesture_title">Bei fokussierten Elementen mit verfügbaren Aktionen zwischen Aktionen wechseln</string>
+    <string name="use_auto_view_type_title">Browsing-Typ automatisch wechseln</string>
+    <string name="use_input_method_no_gesture_title">Screenreader-Gesten bei geöffneter Tastatur pausieren</string>
+    <string name="command_grid_mode">Rastermodus</string>
+    <string name="resume_on_screen_off_title">Feedback fortsetzen, wenn der Bildschirm ausgeschaltet wird</string>
+    <string name="app_no_key_shortcut_title">Apps ohne Lautstärketasten-Kurzbefehle</string>
+    <string name="sort_title">Sortieren</string>
+    <string name="sort_name">Nach Name</string>
+    <string name="sort_time">Nach Zeit</string>
+    <string name="use_reverse_scroll_home_page_title">Beim Wechseln der Startbildschirmseiten Richtung umkehren</string>
+    <string name="all_description">Alles erkennen</string>
+    <string name="checkbox_description">Kontrollkästchen erkennen</string>
+    <string name="msg_checkbox_not_found">Kein deaktiviertes Kontrollkästchen gefunden.</string>
+    <string name="cloud_backup_dict_title">Wörterbuch sichern</string>
+    <string name="cloud_backup_name_title">Alias sichern</string>
+    <string name="cloud_restore_dict_title">Wörterbuch wiederherstellen</string>
+    <string name="cloud_restore_name_title">Alias wiederherstellen</string>
+    <string name="msg_dict_backup_error">Fehler beim Sichern des Wörterbuchs.</string>
+    <string name="msg_dict_backup_done">Sichern des Wörterbuchs abgeschlossen.</string>
+    <string name="msg_name_backup_error">Fehler beim Sichern des Alias.</string>
+    <string name="msg_name_backup_done">Sichern des Alias abgeschlossen.</string>
+    <string name="msg_restore_dict_error">Fehler beim Wiederherstellen des Wörterbuchs.</string>
+    <string name="msg_restore_dict_done">Wiederherstellen des Wörterbuchs abgeschlossen.</string>
+    <string name="msg_restore_name_error">Fehler beim Wiederherstellen des Alias.</string>
+    <string name="msg_restore_name_done">Wiederherstellen des Alias abgeschlossen.</string>
+    <string name="use_effect_pro_title">Wiedergabezeitpunkt der erweiterten Soundeffekte präzise steuern</string>
+    <string name="command_captcha_click_recognition">CAPTCHA durch Anklicken lösen</string>
+    <string name="command_ai_text_summarization">Text zusammenfassen</string>
+    <string name="command_ai_grammar_correction">Grammatik korrigieren</string>
+    <string name="use_gesture_detection_title">Gesten während der Sprachausgabe verarbeiten</string>
+    <string name="touch_focus_time_out_title">Verzögerung für Berührungsfokus</string>
+    <string name="typing_focus_time_out_title">Verzögerung für Tastaturfokus</string>
+    <string name="navigation_gesture_width_title">Auslösebereich für Einzelfinger-Vollbildgeste</string>
+    <string name="double_tap_time_out_title">Verzögerung für Doppeltipp</string>
+    <string name="notification_in_interruption_filter_no_speak_title">Benachrichtigungen im Modus „Nicht stören“ nicht automatisch vorlesen</string>
+    <string name="notification_in_media_playing_no_speak_title">Benachrichtigungen während der Medienwiedergabe nicht automatisch vorlesen</string>
+    <string name="notification_in_timer_mode_no_speak_title">Benachrichtigungen bei laufendem Timer nicht automatisch vorlesen</string>
+    <string name="bind_email_title">E-Mail-Adresse verknüpfen</string>
+    <string name="send_verify_code_title">Bestätigungscode senden</string>
+    <string name="user_email_text">E-Mail-Adresse</string>
+    <string name="user_code_text">CAPTCHA lösen</string>
+    <string name="reset_password_title">Passwort zurücksetzen</string>
+    <string name="msg_bind_email">E-Mail-Adresse erfolgreich verknüpft</string>
+    <string name="input_password">Geben Sie zur Identitätsprüfung Ihr Passwort ein</string>
+    <!-- 界面标题与通用配置项 -->
+    <string name="ai_config_title">Einstellungen externer KI-Dienste</string>
+    <string name="ai_config_use_custom_model">Benutzerdefiniertes KI-Modell verwenden</string>
+    <string name="action_test">Testen</string>
+    <string name="ai_test_success_format">Test erfolgreich in %.3f Sekunden abgeschlossen</string>
+    <string name="error_title_generic">Fehler</string>
+
+    <!-- 动态表单标签 -->
+    <string name="label_base_url">Base url</string>
+    <string name="label_key">Schlüssel</string>
+    <string name="label_model">Model</string>
+    <string name="label_system_prompt">Systemanweisung</string>
+    <string name="label_prompt">Prompt</string>
+    <string name="label_extra_params">Extra Params(Json)</string>
+
+    <!-- 动态表单输入框提示 (Hint) -->
+    <string name="hint_base_url">URL der OpenAI-kompatiblen API eingeben</string>
+    <string name="hint_key">API-Schlüssel eingeben</string>
+    <string name="hint_model">Modellnamen eingeben</string>
+    <string name="hint_system_prompt">Systemanweisung eingeben</string>
+    <string name="hint_prompt">Prompt eingeben</string>
+    <string name="hint_extra_params">Zusätzliche Parameter im JSON-Format eingeben</string>
+
+    <!-- 系统提示词 (System Definitions) -->
+    <string name="sys_def_voice_helper">Du bist ein KI-Assistent für Menschen, die Screenreader verwenden. Antworte kurz, direkt und in natürlicher Sprache als Klartext. Verwende kein Markdown (etwa Sternchen, Rauten oder Aufzählungszeichen) und keine unnötigen Höflichkeitsfloskeln.</string>
+    <string name="sys_def_trans">Du bist ein Übersetzungsassistent für Screenreader-Nutzer. Verwende kein Markdown und keine Erklärungen oder Einleitungen. Gib ausschließlich die Übersetzung als Klartext zurück.</string>
+    <string name="sys_def_ocr_text">Du bist ein Assistent zur Texterkennung. Extrahiere den Text aus dem Bild und gib ihn strikt als JSON ohne Markdown-Codeblock-Markierungen zurück. Die Koordinaten x und y sowie Breite w und Höhe h müssen tatsächliche Pixelwerte des Bildes sein, keine Prozente oder normalisierten Werte. Beispiel: [{\"text\":\"Recognized text\",\"x\":120,\"y\":450,\"w\":300,\"h\":60}]</string>
+    <string name="sys_def_recognition_edu">Du bist ein Assistent zur Erkennung von Prüfungsbögen. Erkenne und ordne Fragen, Antwortmöglichkeiten und Text auf Bildern von Prüfungsbögen in Lesereihenfolge. Verwende kein Markdown und stelle eine einfache Navigation mit Screenreadern sicher.</string>
+    <string name="sys_def_recognition_face">Du bist ein Assistent zur Personen- und Gesichtserkennung. Beschreibe kurz die Anzahl der Personen im Bild, ihre Positionen, geschätztes Geschlecht und Alter, Gesichtsausdrücke und Körperhaltungen. Nutze Klartext ohne komplizierte Symbole.</string>
+    <string name="sys_def_voice_picture_description">Du bist ein Bildbeschreibungsassistent für blinde Screenreader-Nutzer. Beschreibe das Bild entsprechend der Frage möglichst genau. Verwende kein Markdown.</string>
+    <string name="sys_def_image_to_text">Du bist ein Bildbeschreibungsassistent. Fasse den Hauptinhalt des Bildes in einem kurzen, klaren Satz zusammen. Verwende kein Markdown.</string>
+    <string name="sys_def_picture_description">Du bist ein Assistent für detaillierte Bildbeschreibungen. Beschreibe Hauptmotive, Umgebung, Farben, Positionen und weitere Details gründlich. Gib die Beschreibung in logischer Reihenfolge als Klartext ohne Markdown aus.</string>
+    <string name="sys_def_recognition_icon">Du bist ein Assistent zur Erkennung von App- und Schaltflächensymbolen. Erkenne Symbole oder Schaltflächen der Oberfläche und nenne ihre Funktionen und ungefähren Bildschirmpositionen. Verwende Klartext ohne Markdown.</string>
+    <string name="sys_def_video_description">Du bist ein Assistent zur Erkennung von Videoinhalten. Analysiere Schlüsselbilder und beschreibe wesentliche Handlungen, Szenenwechsel und wichtige visuelle Elemente. Gib eine zusammenhängende Beschreibung als Klartext ohne Markdown aus.</string>
+    <string name="sys_def_checkbox_description">Du bist ein Assistent zur Erkennung von Kontrollkästchen. Erkenne die Kästchen und ihre Beschriftungen im Bild. Gib für jedes Kästchen eindeutig an, ob es aktiviert oder nicht aktiviert ist, zusammen mit dem zugehörigen Text. Verwende Klartext.</string>
+    <string name="sys_def_all_description">Du bist ein Assistent zur umfassenden visuellen Erkennung. Erkenne sämtliche Informationen im Bild einschließlich Motiven, Text, Symbolzuständen und Anordnung. Fasse sie in logischer Lesereihenfolge als Klartext ohne Markdown zusammen.</string>
+    <string name="sys_def_ai_grammar_correction">Du bist ein Textkorrekturassistent. Prüfe den Eingabetext auf Rechtschreibung, Grammatik und Zeichensetzung und korrigiere Fehler. Gib nur den korrigierten Klartext ohne Erklärungen oder Markdown zurück.</string>
+    <string name="sys_def_ai_text_summarization">Du bist ein Assistent zur Textzusammenfassung. Extrahiere die Kernaussagen in kurzem, klarem Text, damit Screenreader sie schnell vorlesen können. Verwende kein Markdown und keine Listenzeichen.</string>
+
+    <!-- 默认提示词 (Prompt Definitions) -->
+    <string name="prompt_def_voice_helper"></string>
+    <string name="prompt_def_trans">Übersetze den folgenden Inhalt ins Deutsche:</string>
+    <string name="prompt_def_ocr_text">Erkenne den Text im Bild und gib Koordinaten, Breite und Höhe anhand der tatsächlichen Pixelabmessungen des Originalbildes zurück.</string>
+    <string name="prompt_def_recognition_edu">Erkenne den Inhalt dieses Prüfungsbogens.</string>
+    <string name="prompt_def_recognition_face">Erkenne die Personen und Gesichter im Bild.</string>
+    <string name="prompt_def_voice_picture_description"></string>
+    <string name="prompt_def_image_to_text">Beschreibe dieses Bild kurz.</string>
+    <string name="prompt_def_picture_description">Beschreibe dieses Bild ausführlich.</string>
+    <string name="prompt_def_recognition_icon">Erkenne das Symbol in einem Satz. Enthält das Bild kein Symbol, beschreibe es kurz und erkenne vorhandenen Text.</string>
+    <string name="prompt_def_video_description">Erkenne und beschreibe den Inhalt dieses Videos.</string>
+    <string name="prompt_def_checkbox_description">Erkenne alle nicht aktivierten Kontrollkästchen im Bild. Gib ihre Mittelpunktkoordinaten in absoluten Pixeln und die gesamten Bildabmessungen zurück. Halte strikt das folgende JSON-Format ein: {\n\"w\": image width, \"h\": image height,\n\"pts\": [[x1, y1], [x2, y2], ...]\n}\nWichtig: Gib nur JSON ohne Erklärungen oder zusätzlichen Text zurück.</string>
+    <string name="prompt_def_all_description">Rolle: Du bist Experte für mobile UI-Automatisierung und Bildanalyse. Analysiere Smartphone-Screenshots präzise, erkenne sehr kleine Texte und funktionale Symbole und berechne genaue Pixelpositionen.\nAufgabe: Extrahiere alle wichtigen UI-Elemente (Text und Symbole) aus dem Screenshot. Bestimme zuerst die ursprüngliche Pixelbreite image_width und -höhe image_height nach einer etwaigen Skalierung oder Größenänderung; maximal 5 Pixel Abweichung. Erkenne sämtliche sichtbaren Texte und funktionalen Symbole. Berechne für jedes Element die linke obere Ecke x, y und die Abmessungen des visuellen Begrenzungsrechtecks w, h. Verwende absolute Pixel, keine relativen oder normalisierten Werte. Setze type für Text auf \"text\" und für Symbole (WLAN, Akku, Einstellungen) auf \"icon\". Gib in content den Text direkt oder die Symbolfunktion an; für Optionsfelder, Kontrollkästchen und Schalter nutze \"[State]Bedeutung\", zum Beispiel \"[Unchecked]Passwort merken\" oder \"[Selected]Benachrichtigungen aktivieren\". Ein leeres Element mit transparentem Hintergrund ohne Häkchen oder Punkt gilt als Unchecked; mit Häkchen, Punkt oder deutlich kontrastierender Füllung als Selected. Prüfe sorgfältig, dass x und y die linke obere Ecke mit höchstens 5 Pixel Fehler angeben. Ignoriere rein dekorative Hintergründe und unscharfe Elemente ohne Funktion. Gib keine Einleitung oder Erklärung aus, sondern ausschließlich das folgende JSON-Format, damit Skripte es direkt auswerten können. Beispiel: {\n  \"image_width\": 768,\n  \"image_height\": 1692,\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"content\": \"Mobile data\",\n      \"x\": 508,\n      \"y\": 312,\n      \"w\": 120,\n      \"h\": 28\n    },\n    {\n      \"type\": \"icon\",\n      \"content\": \"Wi-Fi\",\n      \"x\": 94,\n      \"y\": 312,\n      \"w\": 40,\n      \"h\": 40\n    }\n  ]\n}</string>
+    <string name="prompt_def_ai_grammar_correction">Prüfe und korrigiere Rechtschreib- und Grammatikfehler im folgenden Text:</string>
+    <string name="prompt_def_ai_text_summarization">Extrahiere die Kernaussagen des folgenden Textes:</string>
+
+    <!-- 界面标题与菜单 -->
+    <string name="audio_effect_title">Audioeffekte</string>
+    <string name="menu_reset">Standardwerte wiederherstellen</string>
+    <string name="menu_copy_config">Werte in die Zwischenablage kopieren</string>
+    <string name="menu_import_config">Werte aus der Zwischenablage importieren</string>
+
+    <!-- 剪切板交互提示 -->
+    <string name="toast_standard_preset_cannot_copy">Die Standard-Audiovoreinstellung kann nicht kopiert werden</string>
+    <string name="unknown_preset_name">Unbekannt</string>
+    <string name="toast_copy_success_format">Audiovoreinstellung %s in die Zwischenablage kopiert.</string>
+    <string name="toast_copy_fail_format">Kopieren fehlgeschlagen: %s</string>
+    <string name="toast_clipboard_empty">Verlauf der Zwischenablage ist leer.</string>
+    <string name="toast_clipboard_invalid">Ungültiger Inhalt der Zwischenablage</string>
+
+    <!-- 导入弹窗与结果提示 -->
+    <string name="import_dialog_title">Werte der Audiovoreinstellung importieren?</string>
+    <string name="import_dialog_message_format">In der Zwischenablage wurde eine Audiovoreinstellung gefunden:\n【%s】\n\n%s\n\nDiese Voreinstellung importieren und anwenden?</string>
+    <string name="toast_import_success_format">Audiovoreinstellung %s erfolgreich importiert.</string>
+    <string name="toast_import_apply_fail_format">Importierte Einstellungen konnten nicht angewendet werden: %s</string>
+    <string name="toast_import_fail">Import fehlgeschlagen: Falsches Zwischenablageformat oder keine gültige Audiovoreinstellung.</string>
+
+    <!-- 频段与增益显示格式 -->
+    <string name="freq_khz_format">%.0f kHz</string>
+    <string name="freq_hz_format">%.0f Hz</string>
+    <string name="freq_khz_spoken_format">%.0f Kilohertz</string>
+    <string name="freq_hz_spoken_format">%.0f Hertz</string>
+    <string name="band_index_spoken_format">Nummer %d</string>
+    <string name="band_name_format">Band %d</string>
+    <string name="band_label_format">Band %d</string>
+    <string name="gain_positive_format">+%.0f dB</string>
+    <string name="gain_negative_format">%.0f dB</string>
+    <string name="accessibility_gain_format">%s Verstärkung: %s</string>
+
+    <!-- 恢复默认弹窗与无障碍通知 -->
+    <string name="reset_dialog_title">Standardwerte wiederherstellen</string>
+    <string name="reset_dialog_message_format">Möchten Sie die Verstärkung aller Frequenzbänder in %s auf die Standardwerte zurücksetzen?</string>
+    <string name="accessibility_reset_success">Die aktuelle Voreinstellung wurde auf Standardwerte zurückgesetzt.</string>
+
+    <!-- 复制与导入菜单 -->
+    <string name="select_all">Alles auswählen</string>
+    <string name="include_api_key">API-Schlüssel ebenfalls kopieren</string>
+
+    <string name="toast_please_select_at_least_one">Wählen Sie mindestens eine Funktionskonfiguration aus</string>
+    <string name="toast_copy_success">KI-Konfiguration in die Zwischenablage kopiert.</string>
+
+    <string name="toast_no_valid_config_found">Keine gültige KI-Konfiguration in der Zwischenablage gefunden.</string>
+    <string name="toast_import_success_count">%d KI-Funktionskonfigurationen erfolgreich importiert.</string>
+    <string name="toast_none_selected">Keine Konfigurationen zum Importieren ausgewählt.</string>
+    <string name="menu_restore_default">Standardkonfiguration wiederherstellen</string>
+    <string name="restore_dialog_title">Zu restaurierende Einstellungen auswählen</string>
+    <string name="toast_restore_success">%d Standardkonfigurationen erfolgreich wiederhergestellt</string>
+    <string name="toast_restore_apply_fail_format">Wiederherstellung fehlgeschlagen: %s</string>
+    <string name="toast_restore_none_selected">Keine Einstellungen zur Wiederherstellung ausgewählt</string>
+    <string name="toast_no_valid_config">Keine gültigen KI-Modelleinstellungen</string>
+    <string name="toast_ai_config_import_fail">Import fehlgeschlagen: Ungültiges Zwischenablageformat oder ungültige KI-Modellkonfiguration</string>
+    <string name="import_ai_config_dialog_title">KI-Modelleinstellungen importieren</string>
+    <string name="use_two_finger_rotor_title">Zweifinger-Rotorgeste</string>
 
 
+
+    <!-- Type navigation labels and customization. -->
+    <string name="type_browse_native_default">Standard</string>
+    <string name="type_browse_native_text">Beschriftungen</string>
+    <string name="type_browse_native_button">Schaltflächen</string>
+    <string name="type_browse_native_edit">Textfelder</string>
+    <string name="type_browse_native_image">Bilder</string>
+    <string name="type_browse_native_checkbox">Kontrollkästchen</string>
+    <string name="type_browse_native_seek">Fortschrittsanzeigen</string>
+    <string name="type_browse_native_list">Listen</string>
+    <string name="type_browse_native_list_item">Listenelemente</string>
+    <string name="type_browse_native_focusable">Fokussierbare Elemente</string>
+    <string name="type_browse_native_clickable">Aktivierbare Elemente</string>
+    <string name="type_browse_native_node">Objekte</string>
+    <string name="type_browse_native_scroll">Scroll-Modus</string>
+    <string name="type_browse_native_vertical">Vertikale Navigation</string>
+    <string name="type_browse_native_character">Zeichen</string>
+    <string name="type_browse_native_word">Wörter</string>
+    <string name="type_browse_native_line">Sätze</string>
+    <string name="type_browse_native_paragraph">Absätze</string>
+    <string name="type_browse_native_page">Seiten</string>
+    <string name="type_browse_native_copy">Kopieren/Anhängen</string>
+    <string name="type_browse_native_media_volume">Lautstärke</string>
+    <string name="type_browse_native_rate">Sprechgeschwindigkeit</string>
+    <string name="type_browse_native_ocr">Texterkennung und Übersetzung</string>
+    <string name="type_browse_native_window">Fenster</string>
+    <string name="type_browse_web_default">Standard</string>
+    <string name="type_browse_web_heading">Überschriften</string>
+    <string name="type_browse_web_link">Links</string>
+    <string name="type_browse_web_button">Schaltflächen</string>
+    <string name="type_browse_web_landmark">Regionen</string>
+    <string name="type_browse_web_edit">Textfelder</string>
+    <string name="type_browse_web_focusable">Fokussierbare Elemente</string>
+    <string name="type_browse_web_control">Steuerelemente</string>
+    <string name="type_browse_web_image">Bilder</string>
+    <string name="type_browse_web_checkbox">Kontrollkästchen</string>
+    <string name="type_browse_web_combo">Kombinationsfelder</string>
+    <string name="type_browse_web_table">Formularfelder</string>
+    <string name="type_browse_web_list">Listen</string>
+    <string name="type_browse_web_list_item">Listeneinträge</string>
+    <string name="type_browse_web_scroll">Scroll-Modus</string>
+    <string name="type_browse_web_view">Bildschirmansichten</string>
+    <string name="type_browse_web_character">Zeichen</string>
+    <string name="type_browse_web_word">Wörter</string>
+    <string name="type_browse_web_line">Sätze</string>
+    <string name="type_browse_web_paragraph">Absätze</string>
+    <string name="type_browse_web_page">Seiten</string>
+    <string name="type_browse_web_copy">Kopieren/Anhängen</string>
+    <string name="type_browse_web_media_volume">Lautstärke</string>
+    <string name="type_browse_web_rate">Sprechgeschwindigkeit</string>
+    <string name="type_browse_web_ocr">Texterkennung und Übersetzung</string>
+    <string name="type_browse_web_window">Fenster</string>
+    <string name="type_browse_add">Funktion hinzufügen</string>
+    <string name="type_browse_add_group">Benutzerdefinierte Gruppe hinzufügen</string>
+    <string name="type_browse_reset">Standardreihenfolge wiederherstellen</string>
+    <string name="type_browse_edit">Gruppe bearbeiten</string>
+    <string name="type_browse_remove">Entfernen</string>
+    <string name="type_browse_move_up">Nach oben verschieben</string>
+    <string name="type_browse_move_down">Nach unten verschieben</string>
+    <string name="type_browse_group_name">Gruppenname</string>
+    <string name="type_browse_up_action">Aktion nach oben / zurück</string>
+    <string name="type_browse_down_action">Aktion nach unten / weiter</string>
+    <string name="type_browse_none">Keine Aktion</string>
+    <string name="type_browse_unavailable">Funktion nicht verfügbar</string>
+    <string name="type_browse_save_failed">Navigationstypen konnten nicht gespeichert werden</string>
+    <string name="type_browse_empty">Keine Funktionen aktiviert. Die Standardnavigation ist verfügbar.</string>
+    <string name="type_browse_action_previous">%1$s: vorherige</string>
+    <string name="type_browse_action_next">%1$s: nächste</string>
+    <string name="type_browse_action_decrease">%1$s: verringern</string>
+    <string name="type_browse_action_increase">%1$s: erhöhen</string>
+    <string name="type_browse_speech_volume">Screenreader-Lautstärke</string>
+    <string name="type_browse_rate_scale">Sprechgeschwindigkeitsfaktor</string>
+    <string name="type_browse_engine">Sprachausgabe-Engine wechseln</string>
+    <string name="type_browse_container">Container wechseln</string>
+    <string name="type_browse_group_details">%1$s\n%2$s: %3$s\n%4$s: %5$s</string>
+    <string name="type_browse_name_required">Geben Sie einen Gruppennamen ein</string>
+    <string name="type_browse_confirm_reset">Ursprüngliche Liste wiederherstellen und benutzerdefinierte Gruppen entfernen?</string>
+    <string name="type_browse_invalid_config">Die gespeicherte Navigationskonfiguration ist ungültig. Stellen Sie zur Bearbeitung die Standardeinstellungen wieder her.</string>
+    <string name="type_browse_volume_value">%1$s: %2$s</string>
+    <string name="type_browse_unknown">Nicht verfügbar: %1$s</string>
+    <string name="type_browse_engine_previous">Vorherige Sprachausgabe-Engine</string>
+    <string name="type_browse_engine_next">Nächste Sprachausgabe-Engine</string>
+    <string name="type_browse_action_copy">%1$s: kopieren</string>
+    <string name="type_browse_action_append">%1$s: an Kopie anhängen</string>
+    <string name="type_browse_action_ocr">%1$s: erkennen</string>
+    <string name="type_browse_action_translate">%1$s: übersetzen</string>
+    <string name="type_browse_profile_changed">Die Konfiguration wurde geändert. Bitte erneut bearbeiten.</string>
+    <string name="type_browse_settings">Einstellungen der Typnavigation</string>
+    <string name="type_browse_mode_native">Navigation in der Standardoberfläche</string>
+    <string name="type_browse_mode_web">Webnavigation</string>
+    <string name="type_browse_action_command">Weitere Funktionen</string>
+    <string name="type_browse_action_function">Navigationsfunktionen</string>
+    <string name="type_browse_action_disabled">Für diese Richtung ist keine Aktion festgelegt</string>
+    <string name="type_browse_engine_unavailable">Keine andere Sprachausgabe-Engine verfügbar</string>
+    <string name="type_browse_espeak">eSpeak</string>
+    <string name="type_browse_menu_target_label">%1$s: %2$s</string>
 </resources>

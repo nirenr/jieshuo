@@ -304,7 +304,7 @@
     <string name="use_speak_qq_changed_title">lire les messages automatiquement: </string>
     <string name="use_speak_qq_changed_summary">lire les messages entrants et sortants du manière automatique</string>
     <string name="left_button_default_value">*Refuser*|Fin*|Raccrocher|Terminer*|Fermer*|Abandonner*|Effacer*|Refuser|RAM totale*|Revenir en arrière de*|Retour arrière*|Supprimer toutes*</string>
-    <string name="right_button_default_value">Autoriser|RÉPONDRE|Accepter*|Envoyer*|*haut-parleur*|Avance*|Avancer*|Wi-Fi*|Lorsque vous utilisez l\'application</string>
+    <string name="right_button_default_value">Autoriser|RÉPONDRE|Accepter*|Envoyer*|*haut-parleur*|*HP, Touche|Avance*|Wi-Fi*|Lorsque vous utilisez l\'application</string>
     <string name="edge_gesture_title">paramètres des gestes du bords</string>
     <string name="left_button_title">raccourcis de balayage vers le haut</string>
     <string name="right_button_title">raccourcis de balayage vers le bas</string>
@@ -490,10 +490,14 @@
     <string name="node_mode">Parcourir par noeud</string>
     <string name="ignore_battery">S\'il vous plaît permettre à l\'application pour ignorer les paramètres d\'optimisation de la batterie</string>
     <string name="overlay_window">Autoriser cette application à se superposer aux autres applications</string>
-    <string name="opened"> activée:</string>
-    <string name="closed"> désactivée:</string>
-    <string name="checked"> cocher:</string>
-    <string name="unchecked">​non coché:</string>
+    <string name="opened">
+activée:</string>
+    <string name="closed">
+désactivée:</string>
+    <string name="checked">
+cocher:</string>
+    <string name="unchecked">
+non coché:</string>
     <string name="page_from_to">Page %d de %d</string>
     <string name="done">Opération terminée</string>
     <string name="error_try_again">Une erreur est survenue. Veuillez réessayer</string>
@@ -505,8 +509,10 @@
     <string name="item_current_count">%d de %d</string>
     <string name="item_from_to_count">affichage des éléments: %d à %d. de %d</string>
     <string name="point">point</string>
-    <string name="selected">sélectionné: </string>
-    <string name="disabled">Indisponible</string>
+    <string name="selected">
+sélectionné:</string>
+    <string name="disabled">
+Indisponible</string>
     <string name="progress2"> %d Pourcent</string>
     <string name="view_name_button">bouton</string>
     <string name="view_name_edit_text">zone de texte</string>
@@ -1694,7 +1700,7 @@
     <string name="use_virtual_screen_dim_background_title">Afficher les résultats de l\'écran virtuel sur un fond noir: </string>
     <string name="edit_ocr_lua_title">paramètres du moteur personnalisé</string>
     <string name="ocr_lua_template">require \"import\"\nimport \"com.nirenr.talkman.ai.*\"\n--例子代码是帮助理解代码的伪代码，不能直接运行\nbs,listener=...--获取参数\ntask(function(bs)\n  function 识别函数(bs)\n    --虚拟构成识别结果\n    return {\n      length=2,\n      {\n        t=\"例子代码是帮助理解代码的伪代码\",\n        x=0,\n        y=300,\n        w=1000,\n        h=100,\n        s=50\n      },\n      {\n        t=\"不能直接运行\",\n        x=0,\n        y=600,\n        w=800,\n        h=100,\n        s=50\n      }\n    }\n  end\n\n  local ret=识别函数(bs)\n  local rets=OcrResult.OcrItem[ret.length]--构建返回值数组\n  for n=1,ret.length do\n    --注意java与lua数组开始索引不同\n    rets[n-1]=OcrResult.OcrItem(\n    ret[n].t,--文字内容\n    ret[n].x,--文字x坐标，距离屏幕左侧距离\n    ret[n].y,--文字y坐标，距离屏幕顶部距离\n    ret[n].w,--文字区域宽度\n    ret[n].h,--文字区域高度\n    ret[n].s--文字高度\n    )\n  end\n  return OcrResult(rets)--返回结果到主线程\nend,\nbs,--将图片的byte数组传入线程\nfunction(rets)\n  listener.onDone(rets)--在回调函数调用onDone通知读屏识别完成\nend)</string>
-    <string name="accessibility_service_description2">解说辅助服务和主服务功能完全相同，主要用于部分会检测读屏服务名的场景，两个服务不需要同时开启。</string>
+    <string name="accessibility_service_description2">Ce raccourci permet de lancer le lecteur d\'écran dans l\'une de ses deux versions : Jieshuo max ou Jieshuo plus.\nCe service est nécessaire dans certains scénarios où certains éléments ne peuvent pas être activés, par exemple sur les appareils Oppo ou Realme.\nAttention : ce raccourci ne peut pas être exécuté en même temps que Jieshuo max ou Jieshuo plus.</string>
     <string name="resume_on_screen_on_title">reprendre la parole et les gestes  lors de l\'alummage de l\'écran:</string>
     <string name="resume_on_notification_show_title">reprendre la parole et les gestes lorsque vous faites glisser le panneau de notification vers le bas:</string>
     <string name="resume_on_ringing_title">reprendre la parole et les gestes lorsqu\'il y a un appel entrant:</string>
@@ -1855,5 +1861,271 @@ Ou balayer vers la gauche puis vers la droite Pour épeler  le texte saisi.</str
     <string name="typing_focus_time_out_title">​Délai du focus dans la saisie:</string>
     <string name="navigation_gesture_width_title">​Plage de déclenchement des gestes avec un doigt en plein écran:</string>
     <string name="double_tap_time_out_title">​Temps d\'attente du second clic:</string>
+    <string name="notification_in_interruption_filter_no_speak_title">Ne pas lire les notifications en mode Ne pas déranger:</string>
+    <string name="notification_in_media_playing_no_speak_title">ne pas lire les notifications pendant la lecture de musique ou de vidéos:</string>
+    <string name="notification_in_timer_mode_no_speak_title">​Ne pas lire les notifications lorsqu\'un minuteur est en cours:</string>
+    <string name="bind_email_title">Associer une adresse e-mail</string>
+    <string name="send_verify_code_title">Envoyer le code de validation</string>
+    <string name="user_email_text">Email</string>
+    <string name="user_code_text">Code de validation</string>
+    <string name="reset_password_title">changer le mot de passe</string>
+    <string name="msg_bind_email">Adresse e-mail associée</string>
+    <string name="input_password">Entrez le mot de passe pour vérifier votre identité</string>
+    <!-- 界面标题与通用配置项 -->
+    <string name="ai_config_title">Paramètres du modèle d\'IA</string>
+    <string name="ai_config_use_custom_model">​Utiliser ce modèle:</string>
+    <string name="action_test">Tester</string>
+    <string name="ai_test_success_format">Test réussi en une durée de %.3f s</string>
+    <string name="error_title_generic">Erreur</string>
 
+    <!-- 动态表单标签 -->
+    <string name="label_base_url">Base url</string>
+    <string name="label_key">Key</string>
+    <string name="label_model">Model</string>
+    <string name="label_system_prompt">System Prompt</string>
+    <string name="label_prompt">Prompt</string>
+    <string name="label_extra_params">Extra Params(Json)</string>
+
+    <!-- 动态表单输入框提示 (Hint) -->
+    <string name="hint_base_url">​Saisir l\'adresse URL de l\'API pour le service d\'IA (OpenAI, Gemini, Claude, DeepSeek...)</string>
+    <string name="hint_key">Saisir la clé d\'A P I</string>
+    <string name="hint_model">Saisir le nom du modèle</string>
+    <string name="hint_system_prompt">Saisir l\'invite système (System Prompt)</string>
+    <string name="hint_prompt">Saisir l\'invite (Prompt)</string>
+    <string name="hint_extra_params">Saisir les paramètres supplémentaires au format JSON</string>
+
+    <!-- 系统提示词 (System Definitions) -->
+    <string name="sys_def_voice_helper">Vous êtes un assistant IA spécialisé dans les services d\'accessibilité de lecture d\'écran. Répondez de manière concise, directe et en texte brut familier. L\'utilisation du format Markdown (tels que les astérisques, les dièses, les puces, etc.) est strictement interdite, et aucune formule de politesse superflue n\'est requise.</string>
+    <string name="sys_def_trans">Vous êtes un assistant de traduction spécialisé dans les services d\'accessibilité de lecture d\'écran. L\'utilisation du format Markdown est strictement interdite. Il est strictement interdit d\'inclure des explications ou des préfaces. Renvoyez uniquement et directement le résultat de la traduction en texte brut dans la langue cible.</string>
+    <string name="sys_def_ocr_text">Vous êtes un assistant de reconnaissance de texte. Veuillez identifier le texte dans l\'image et le renvoyer strictement au format JSON, sans inclure de balises de bloc de code Markdown. Les coordonnées x, y ainsi que la largeur w et la hauteur h doivent être des 【valeurs de pixels réelles】 de l\'image, et non des pourcentages ou des valeurs normalisées. Exemple de format : [{"text":"texte identifié","x":120,"y":450,"w":300,"h":60}].</string>
+    <string name="sys_def_recognition_edu">Vous êtes un assistant de reconnaissance de copies d\'examen. Veuillez identifier et organiser les questions, les options et le contenu textuel des images de copies d\'examen. La mise en page doit suivre l\'ordre de lecture. L\'utilisation de symboles Markdown est strictement interdite afin de garantir une lecture d\'écran fluide.</string>
+    <string name="sys_def_recognition_face">Vous êtes un assistant de reconnaissance de personnes et de visages. Veuillez décrire brièvement le nombre de personnes dans l\'image, la distribution de leurs positions, l\'estimation de leur âge et de leur genre, leurs expressions ainsi que leurs postures. Fournissez le résultat en texte brut en évitant les symboles complexes.</string>
+    <string name="sys_def_voice_picture_description">Vous êtes un assistant de description d\'images dédié à la lecture d\'écran pour les personnes malvoyantes. Décrivez l\'image avec le contenu le plus précis en fonction de la question posée, sans utiliser de symboles Markdown.</string>
+    <string name="sys_def_image_to_text">Vous êtes un assistant de description d\'images. Veuillez résumer le contenu principal de l\'image en une seule phrase, avec un langage concis et clair, sans utiliser le format Markdown.</string>
+    <string name="sys_def_picture_description">Vous êtes un assistant de description détaillée d\'images. Veuillez décrire complètement l\'image en abordant le sujet, l\'environnement, les couleurs, la position et les détails. Rédigez le texte brut selon l\'ordre de lecture naturel, l\'utilisation du format Markdown étant strictement interdite.</string>
+    <string name="sys_def_recognition_icon">Vous êtes un assistant de reconnaissance d\'icônes d\'applications et de boutons. Veuillez identifier les icônes ou les boutons de l\'interface, et sortir le nom de leur fonction ainsi que leur position approximative à l\'écran, en utilisant du texte brut et sans Markdown.</string>
+    <string name="sys_def_video_description">Vous êtes un assistant de reconnaissance de contenu vidéo. Veuillez analyser les images clés de la vidéo, décrire les actions principales, les changements de scène et l\'image centrale qui s\'y produisent, et sortir un texte brut cohérent sans Markdown.</string>
+    <string name="sys_def_checkbox_description">Vous êtes un assistant de reconnaissance de cases à cocher d\'interface. Veuillez trouver les cases à cocher et leurs étiquettes correspondantes dans l\'image, en expliquant clairement leur état de sélection (par exemple : non coché / coché) ainsi que le contenu textuel, en utilisant du texte brut.</string>
+    <string name="sys_def_all_description">Vous êtes un assistant de reconnaissance visuelle globale. Veuillez identifier complètement toutes les informations contenues dans l\'image (y compris le sujet, le texte, l\'état des icônes et la disposition), et résumez-les en texte brut dans un ordre de lecture fluide. L\'utilisation de Markdown est strictement interdite.</string>
+    <string name="sys_def_ai_grammar_correction">Vous êtes un assistant de correction de texte. Veuillez vérifier et corriger les fautes de frappe, de grammaire et de ponctuation dans le texte d\'entrée, et sortir directement le texte brut correct modifié, sans aucune explication ni format Markdown.</string>
+    <string name="sys_def_ai_text_summarization">Vous êtes un assistant de résumé de texte. Veuillez extraire les points clés du contenu d\'entrée à l\'aide d\'un texte brut concis pour faciliter une lecture vocale rapide par le lecteur d\'écran. L\'utilisation de symboles Markdown ou de puces de liste est strictement interdite.</string>
+
+    <!-- 默认提示词 (Prompt Definitions) -->
+    <string name="prompt_def_voice_helper"></string>
+    <string name="prompt_def_trans">Veuillez traduire le contenu suivant en </string>
+    <string name="prompt_def_ocr_text">Veuillez identifier le texte dans l\'image et renvoyer les coordonnées ainsi que les données de largeur et de hauteur basées sur les pixels réels de l\'image d\'origine.</string>
+    <string name="prompt_def_recognition_edu">Veuillez identifier le contenu de cette feuille d\'examen.</string>
+    <string name="prompt_def_recognition_face">Veuillez identifier les informations relatives aux personnes et aux visages présentés dans l\'image.</string>
+    <string name="prompt_def_voice_picture_description"></string>
+    <string name="prompt_def_image_to_text">Veuillez décrire brièvement cette image.</string>
+    <string name="prompt_def_picture_description">Veuillez décrire en détail le contenu de cette image.</string>
+    <string name="prompt_def_recognition_icon">Identifiez en une phrase de quel icône il s\'agit ; s\'il ne s\'agit pas d\'un icône, décrivez l\'image en une phrase et identifiez le texte.</string>
+    <string name="prompt_def_video_description">Veuillez identifier et décrire les séquences de cette vidéo.</string>
+    <string name="prompt_def_checkbox_description">Veuillez identifier toutes les cases non cochées dans l\'image et renvoyer leurs coordonnées absolues en pixels (point central) ainsi que les dimensions globales de l\'image. Le résultat doit être strictement au format JSON suivant :
+{
+"w": largeur_de_l_image, "h": hauteur_de_l_image,
+"pts": [[x1, y1], [x2, y2], ...]
+}
+Attention : Sortez uniquement le JSON, sans aucune explication ni texte supplémentaire.</string>
+    <string name="prompt_def_all_description">Définition du rôle : Vous êtes un expert de premier plan en automatisation d\'interface utilisateur (UI) mobile et en analyse d\'images. Vous excellez dans l\'analyse précise des captures d\'écran de smartphones, êtes capable de reconnaître de très petits textes ainsi que divers types d\'icônes fonctionnelles, et de calculer leur position exacte dans un système de coordonnées au niveau des pixels.
+​Description de la tâche : Veuillez analyser la capture d\'écran mobile fournie et extraire tous les éléments clés de l\'interface utilisateur (textes et icônes).
+​Obtention des dimensions : Déterminez d\'abord la largeur en pixels d\'origine (image_width) et la hauteur (image_height) de l\'image après votre traitement de mise à l\'échelle, avec une marge d\'erreur contrôlée à moins de 5 pixels.
+​Extraction des éléments : Scannez l\'image pour identifier tout le contenu textuel visible et les icônes fonctionnelles.
+​Positionnement précis : Calculez pour chaque élément ses coordonnées du coin supérieur gauche (x, y) ainsi que les dimensions de sa limite visuelle (w, h). Toutes les valeurs doivent être basées sur les coordonnées en pixels absolus de l\'image (et non sur des proportions normalisées).
+​Classification des attributs : type : marquer le texte par "text" ; marquer les icônes par "icon" (telles que Wi-Fi, batterie, paramètres, etc.).
+​content (Exigence essentielle) : - Pour le texte ordinaire : indiquez directement le contenu textuel.
+​Pour les icônes : indiquez leur signification fonctionnelle (telle que "Wi-Fi").
+​Pour les boutons radio / cases à cocher / interrupteurs : le format doit être "[État]Signification du composant". Par exemple, "[Non sélectionné]Se souvenir du mot de passe" ou "[Sélectionné]Activer les notifications push".
+​Détermination de l\'état : Si l\'intérieur de la case est vide, que l\'arrière-plan est transparent et qu\'il n\'y a pas de coche ni de point, considérez-le comme "Non sélectionné" ; s\'il y a une coche, un point ou une couleur de remplissage avec un contraste évident, considérez-le comme "Sélectionné".
+​Contraintes obligatoires :
+​Précision des coordonnées : Veuillez vérifier plusieurs fois les coordonnées pour vous assurer que x et y se trouvent dans le coin supérieur gauche de l\'élément, avec une marge d\'erreur contrôlée à moins de 5 pixels.
+​Éléments à exclure : Ignorez les motifs d\'arrière-plan purement décoratifs, sans fonction réelle, ou les éléments flous.
+​Format de sortie : Interdiction absolue de tout prologue ou texte d\'explication. Le contenu de la réponse doit être strictement conforme au format JSON suivant, garantissant qu\'il peut être directement analysé par un script.
+​Exemple de format de réponse :
+​JSON
+{
+"image_width": 768,
+"image_height": 1692,
+"elements": [
+{
+"type": "text",
+"content": "移动数据",
+"x": 508,
+"y": 312,
+"w": 120,
+"h": 28
+},
+{
+"type": "icon",
+"content": "Wi-Fi",
+"x": 94,
+"y": 312,
+"w": 40,
+"h": 40
+}
+]
+}</string>
+    <string name="prompt_def_ai_grammar_correction">Veuillez vérifier et corriger les fautes de frappe et les erreurs grammaticales dans le texte suivant :</string>
+    <string name="prompt_def_ai_text_summarization">Veuillez extraire le résumé principal du texte suivant :</string>
+
+    <!-- 界面标题与菜单 -->
+    <string name="audio_effect_title">Effets vocaux</string>
+    <string name="menu_reset">Réinitialiser</string>
+    <string name="menu_copy_config">Exporter vers le presse-papier</string>
+    <string name="menu_import_config">Importé depuis le presse-papier</string>
+
+    <!-- 剪切板交互提示 -->
+    <string name="toast_standard_preset_cannot_copy">Impossible de copier la configuration du mode normal.</string>
+    <string name="unknown_preset_name">inconnu</string>
+    <string name="toast_copy_success_format">La configuration du mod vocal %s a été copiée dans le presse-papiers</string>
+    <string name="toast_copy_fail_format">Échec de la copie : %s</string>
+    <string name="toast_clipboard_empty">Le presse-papiers est vide</string>
+    <string name="toast_clipboard_invalid">Le contenu du presse-papiers n\'est pas valide</string>
+
+    <!-- 导入弹窗与结果提示 -->
+    <string name="import_dialog_title">Confirmer l\'importation.</string>
+    <string name="import_dialog_message_format">Détection d\'une configuration d\'effets vocaux dans le presse-papiers:
+【%s】
+
+%s
+
+Souhaitez-vous confirmer l\'importation et l\'application de cette configuration ?</string>
+    <string name="toast_import_success_format">Importation de la configuration du mode vocal %s réussie</string>
+    <string name="toast_import_apply_fail_format">Échec d\'application de la configuration importée : %s</string>
+    <string name="toast_import_fail">Échec de l\'importation : format du presse-papiers incorrect ou configuration des effets vocaux invalide</string>
+
+    <!-- 频段与增益显示格式 -->
+    <string name="freq_khz_format">%.0f kHz</string>
+    <string name="freq_hz_format">%.0f Hz</string>
+    <string name="freq_khz_spoken_format">%.0f kHz,</string>
+    <string name="freq_hz_spoken_format">%.0f Hz,</string>
+    <string name="band_index_spoken_format">Bande %d</string>
+    <string name="band_name_format">Bande %d</string>
+    <string name="band_label_format">频段%d</string>
+    <string name="gain_positive_format">+%.0f dB</string>
+    <string name="gain_negative_format">%.0f dB</string>
+    <string name="accessibility_gain_format">%s gain : %s</string>
+
+    <!-- 恢复默认弹窗与无障碍通知 -->
+    <string name="reset_dialog_title">Restaurer les valeurs par défaut.</string>
+    <string name="reset_dialog_message_format">Êtes-vous sûr de vouloir réinitialiser les gains de toutes les bandes du mode %s à leurs valeurs par défaut ?</string>
+    <string name="accessibility_reset_success">La configuration par défaut du mode vocal actuel ont été restaurées</string>
+
+    <!-- 复制与导入菜单 -->
+    <string name="select_all">Sélectionner tout</string>
+    <string name="include_api_key">Copier également la clé API</string>
+
+    <string name="toast_please_select_at_least_one">Veuillez sélectionner au moins une configuration de fonctionnalité.</string>
+    <string name="toast_copy_success">La configuration IA a été copiée avec succès dans le presse-papiers.</string>
+
+    <string name="toast_no_valid_config_found">Aucune donnée de configuration IA valide n\'a été trouvée dans le presse-papiers.</string>
+    <string name="toast_import_success_count">%d configuration(s) de fonctionnalités IA importée(s) avec succès.</string>
+    <string name="toast_none_selected">Aucune configuration à importer n\'a été sélectionnée.</string>
+    <string name="menu_restore_default">rÉinitialiser</string>
+    <string name="restore_dialog_title">Sélectionnez les modèles à réinitialiser.</string>
+    <string name="toast_restore_success">%d modèles réinitialisés.</string>
+    <string name="toast_restore_apply_fail_format">Échec de la réinitialisation du modèle %s.</string>
+    <string name="toast_restore_none_selected">Vous n\'avez sélectionné aucun modèle à réinitialiser.</string>
+    <string name="toast_no_valid_config">Aucun paramètre de modèle IA valide.</string>
+    <string name="toast_ai_config_import_fail">Échec de l\'importation : format du presse-papiers incorrect ou configuration de modèle IA invalide.</string>
+    <string name="import_ai_config_dialog_title">Sélectionnez les modèles à importer.</string>
+    <string name="use_two_finger_rotor_title">Rotor à deux doigts</string>
+
+
+
+    <!-- Type navigation labels and customization. -->
+    <string name="type_browse_native_default">par défaut: </string>
+    <string name="type_browse_native_text">texte: </string>
+    <string name="type_browse_native_button">Bouton: </string>
+    <string name="type_browse_native_edit">Zone d\'édition: </string>
+    <string name="type_browse_native_image">image: </string>
+    <string name="type_browse_native_checkbox">Case à cocher: </string>
+    <string name="type_browse_native_seek">barre du défilement: </string>
+    <string name="type_browse_native_list">liste: </string>
+    <string name="type_browse_native_list_item">Élément de liste: </string>
+    <string name="type_browse_native_focusable">focus: </string>
+    <string name="type_browse_native_clickable">Focus cliquable: </string>
+    <string name="type_browse_native_node">nœud: </string>
+    <string name="type_browse_native_scroll">défilement: </string>
+    <string name="type_browse_native_vertical">Navigation verticale: </string>
+    <string name="type_browse_native_character">Caractères: </string>
+    <string name="type_browse_native_word">Mots: </string>
+    <string name="type_browse_native_line">phrases: </string>
+    <string name="type_browse_native_paragraph">Paragraphes: </string>
+    <string name="type_browse_native_page">pages: </string>
+    <string name="type_browse_native_copy">Copier: </string>
+    <string name="type_browse_native_media_volume">Volume du média: </string>
+    <string name="type_browse_native_rate">Vitesse: </string>
+    <string name="type_browse_native_ocr">Traduction et reconnaissance: </string>
+    <string name="type_browse_native_window">fenêtres: </string>
+    <string name="type_browse_web_default">par défaut: </string>
+    <string name="type_browse_web_heading">Titre: </string>
+    <string name="type_browse_web_link">Lien: </string>
+    <string name="type_browse_web_button">Bouton: </string>
+    <string name="type_browse_web_landmark">point de repère: </string>
+    <string name="type_browse_web_edit">Zone d\'édition: </string>
+    <string name="type_browse_web_focusable">focus: </string>
+    <string name="type_browse_web_control">Contrôles: </string>
+    <string name="type_browse_web_image">image: </string>
+    <string name="type_browse_web_checkbox">Case à cocher: </string>
+    <string name="type_browse_web_combo">zone de liste: </string>
+    <string name="type_browse_web_table">tableaux: </string>
+    <string name="type_browse_web_list">liste: </string>
+    <string name="type_browse_web_list_item">Élément de liste: </string>
+    <string name="type_browse_web_scroll">défilement: </string>
+    <string name="type_browse_web_view">Tous les types: </string>
+    <string name="type_browse_web_character">Caractères: </string>
+    <string name="type_browse_web_word">Mots: </string>
+    <string name="type_browse_web_line">phrases: </string>
+    <string name="type_browse_web_paragraph">Paragraphes: </string>
+    <string name="type_browse_web_page">Pages: </string>
+    <string name="type_browse_web_copy">Copier: </string>
+    <string name="type_browse_web_media_volume">Volume du média: </string>
+    <string name="type_browse_web_rate">Vitesse: </string>
+    <string name="type_browse_web_ocr">Traduction et reconnaissance: </string>
+    <string name="type_browse_web_window">fenêtres: </string>
+    <string name="type_browse_add">ajouter une fonction de navigation</string>
+    <string name="type_browse_add_group">Ajouter deux fonctions personnalisées</string>
+    <string name="type_browse_reset">Réinitialiser l\'ordre par défaut</string>
+    <string name="type_browse_edit">Modifier l\'ensemble</string>
+    <string name="type_browse_remove">Supprimer</string>
+    <string name="type_browse_move_up">Déplacer vers le haut</string>
+    <string name="type_browse_move_down">Déplacer vers le bas</string>
+    <string name="type_browse_group_name">Nom de l\'ensemble</string>
+    <string name="type_browse_up_action">Fonction de balayage vers le haut:</string>
+    <string name="type_browse_down_action">Fonction de balayage vers le bas:</string>
+    <string name="type_browse_none">Aucune fonction</string>
+    <string name="type_browse_unavailable">Toutes les fonctions sont déjà ajoutées.</string>
+    <string name="type_browse_save_failed">Impossible d’enregistrer les types de navigation</string>
+    <string name="type_browse_empty">Aucune fonction activée. La navigation par défaut est disponible.</string>
+    <string name="type_browse_action_previous">%1$s : passer au précédent</string>
+    <string name="type_browse_action_next">%1$s : passer au suivant</string>
+    <string name="type_browse_action_decrease">%1$s : diminuer</string>
+    <string name="type_browse_action_increase">%1$s : augmenter</string>
+    <string name="type_browse_speech_volume">volume d\'accessibilité</string>
+    <string name="type_browse_rate_scale">vitesse augmentée</string>
+    <string name="type_browse_engine">changer entre les synthétiseurs</string>
+    <string name="type_browse_container">Conteneurs</string>
+    <string name="type_browse_group_details">%1$s\n%2$s: %3$s\n%4$s: %5$s</string>
+    <string name="type_browse_name_required">Saisissez un Nom de l\'ensemble</string>
+    <string name="type_browse_confirm_reset">Réinitialiser la liste et supprimer les fonctions personnalisées ?</string>
+    <string name="type_browse_invalid_config">La configuration de navigation enregistrée est invalide. Réinitialisez les valeurs par défaut pour la modifier.</string>
+    <string name="type_browse_volume_value">%1$s: %2$s</string>
+    <string name="type_browse_unknown">Indisponible : %1$s</string>
+    <string name="type_browse_engine_previous">Moteur de synthèse vocale précédent</string>
+    <string name="type_browse_engine_next">Moteur de synthèse vocale suivant</string>
+    <string name="type_browse_action_copy">%1$s : copier</string>
+    <string name="type_browse_action_append">%1$s : Ajouter au texte précédent</string>
+    <string name="type_browse_action_ocr">%1$s : reconnaître</string>
+    <string name="type_browse_action_translate">%1$s : traduire</string>
+    <string name="type_browse_profile_changed">La configuration a changé. Veuillez la modifier à nouveau.</string>
+    <string name="type_browse_settings">Paramètres de navigation par type</string>
+    <string name="type_browse_mode_native">Navigation dans l’interface standard</string>
+    <string name="type_browse_mode_web">Navigation Web</string>
+    <string name="type_browse_action_command">Plus de fonctions</string>
+    <string name="type_browse_action_function">Fonctions de navigation</string>
+    <string name="type_browse_action_disabled">Aucune fonction n\'est définie pour ce geste dans ce groupe.</string>
+    <string name="type_browse_engine_unavailable">Aucun autre moteur de synthèse vocale disponible</string>
+    <string name="type_browse_espeak">eSpeak</string>
+    <string name="type_browse_menu_target_label">%1$s: %2$s</string>
 </resources>

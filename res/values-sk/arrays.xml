@@ -843,32 +843,32 @@
         <item>5</item>
     </string-array>
     <string-array name="web_type_title" >
-        <item>Predvolené</item>
-        <item>Nadpisy</item>
-        <item>Odkazy</item>
-        <item>Tlačidlá</item>
-        <item>Tabuľky</item>
-        <item>Textové vstupy</item>
-        <item>Zamerateľné</item>
-        <item>Ovládacie prvky</item>
-        <item>Obrázky</item>
-        <item>Zaškrtávacie polia</item>
-        <item>Kombinované polia</item>
-        <item>Formuláre</item>
-        <item>Zoznamy</item>
-        <item>Položky zoznamu</item>
-        <item>Posuvníky</item>
-        <item>Zobrazenie</item>
-        <item>Znaky</item>
-        <item>Slová</item>
-        <item>Riadky</item>
-        <item>Odseky</item>
-        <item>Strany</item>
-        <item>Kopírovať a pripojiť</item>
-        <item>Hlasitosť médií</item>
-        <item>Tempo reči</item>
-        <item>Rozpoznať a preložiť</item>
-        <item>Oblasti obrazovky</item>
+        <item>@string/type_browse_web_default</item>
+        <item>@string/type_browse_web_heading</item>
+        <item>@string/type_browse_web_link</item>
+        <item>@string/type_browse_web_button</item>
+        <item>@string/type_browse_web_landmark</item>
+        <item>@string/type_browse_web_edit</item>
+        <item>@string/type_browse_web_focusable</item>
+        <item>@string/type_browse_web_control</item>
+        <item>@string/type_browse_web_image</item>
+        <item>@string/type_browse_web_checkbox</item>
+        <item>@string/type_browse_web_combo</item>
+        <item>@string/type_browse_web_table</item>
+        <item>@string/type_browse_web_list</item>
+        <item>@string/type_browse_web_list_item</item>
+        <item>@string/type_browse_web_scroll</item>
+        <item>@string/type_browse_web_view</item>
+        <item>@string/type_browse_web_character</item>
+        <item>@string/type_browse_web_word</item>
+        <item>@string/type_browse_web_line</item>
+        <item>@string/type_browse_web_paragraph</item>
+        <item>@string/type_browse_web_page</item>
+        <item>@string/type_browse_web_copy</item>
+        <item>@string/type_browse_web_media_volume</item>
+        <item>@string/type_browse_web_rate</item>
+        <item>@string/type_browse_web_ocr</item>
+        <item>@string/type_browse_web_window</item>
 
     </string-array>
 
@@ -896,31 +896,31 @@
 
     </string-array>
       <string-array name="view_type_title" >
-        <item>Predvolené</item>
-        <item>Text</item>
-        <item>Tlačidlá</item>
-        <item>Textové vstupy</item>
-        <item>Obrázky</item>
-        <item>Zaškrtávacie polia</item>
-        <item>Indikátory priebehu</item>
-        <item>Zoznamy</item>
-        <item>Položky zoznamu</item>
-        <item>Zamerateľné</item>
-        <item>Kliknuteľné</item>
-        <item>Objekty</item>
-        <item>posuvníky</item>
-        <item>Vertikálna navigácia</item>
+        <item>@string/type_browse_native_default</item>
+        <item>@string/type_browse_native_text</item>
+        <item>@string/type_browse_native_button</item>
+        <item>@string/type_browse_native_edit</item>
+        <item>@string/type_browse_native_image</item>
+        <item>@string/type_browse_native_checkbox</item>
+        <item>@string/type_browse_native_seek</item>
+        <item>@string/type_browse_native_list</item>
+        <item>@string/type_browse_native_list_item</item>
+        <item>@string/type_browse_native_focusable</item>
+        <item>@string/type_browse_native_clickable</item>
+        <item>@string/type_browse_native_node</item>
+        <item>@string/type_browse_native_scroll</item>
+        <item>@string/type_browse_native_vertical</item>
 
-        <item>Znaky</item>
-        <item>Slová</item>
-        <item>Riadky</item>
-        <item>Odseky</item>
-        <item>Strany</item>
-        <item>Kopírovať a pripojiť</item>
-        <item>Hlasitosť médií</item>
-        <item>Tempo reči</item>
-        <item>Rozpoznať a preložiť</item>
-        <item>Oblasti obrazovky</item>
+        <item>@string/type_browse_native_character</item>
+        <item>@string/type_browse_native_word</item>
+        <item>@string/type_browse_native_line</item>
+        <item>@string/type_browse_native_paragraph</item>
+        <item>@string/type_browse_native_page</item>
+        <item>@string/type_browse_native_copy</item>
+        <item>@string/type_browse_native_media_volume</item>
+        <item>@string/type_browse_native_rate</item>
+        <item>@string/type_browse_native_ocr</item>
+        <item>@string/type_browse_native_window</item>
 
     </string-array>
 

@@ -177,8 +177,8 @@
     <string name="message_no_found_edit_text">Nie znaleziono pola edycji.</string>
     <string name="message_voice_feedback_paused">Mowa została wstrzymana.</string>
     <string name="message_voice_feedback_resume">Mowa została wznowiona</string>
-    <string name="message_enable_tap_mode">Włącz "Dotknij, aby przełączyć fokus</string>
-    <string name="message_disabled_tap_mode">Wyłącz "Dotknij, aby przełączyć fokus</string>
+    <string name="message_enable_tap_mode">Włącz Dotknij, aby przełączyć fokus</string>
+    <string name="message_disabled_tap_mode">Wyłącz Dotknij, aby przełączyć fokus</string>
     <string name="directory_gestures">gestures</string>
     <string name="directory_temp">Temp</string>
     <string name="directory_plugins">Plugins</string>
@@ -534,20 +534,20 @@
     <string name="selected">Wybrane</string>
     <string name="disabled">Niedostępne</string>
     <string name="progress2">Pozycja: %d</string>
-    <string name="view_name_button">Przycisk </string>
-    <string name="view_name_edit_text">Pole edycji </string>
-    <string name="view_name_editing">Edycja </string>
-    <string name="view_name_web_view">Widok webowy </string>
-    <string name="view_name_list_view">Lista </string>
-    <string name="view_name_spinner">Pole kombi </string>
-    <string name="view_name_switch">Przełącznik </string>
-    <string name="view_name_radio_button">Przycisk opcji </string>
-    <string name="view_name_check_box">Pole wyboru </string>
-    <string name="view_name_seek_bar">Suwak </string>
-    <string name="view_name_progress_bar">Pasek postępu </string>
-    <string name="view_name_rating_bar">Pasek oceny </string>
-    <string name="view_name_image_button">Przycisk z grafiką </string>
-    <string name="view_name_image">Grafika </string>
+    <string name="view_name_button">Przycisk</string>
+    <string name="view_name_edit_text">Pole edycji</string>
+    <string name="view_name_editing">Edycja</string>
+    <string name="view_name_web_view">Widok webowy</string>
+    <string name="view_name_list_view">Lista</string>
+    <string name="view_name_spinner">Pole kombi</string>
+    <string name="view_name_switch">Przełącznik</string>
+    <string name="view_name_radio_button">Przycisk opcji</string>
+    <string name="view_name_check_box">Pole wyboru</string>
+    <string name="view_name_seek_bar">Suwak</string>
+    <string name="view_name_progress_bar">Pasek postępu</string>
+    <string name="view_name_rating_bar">Pasek oceny</string>
+    <string name="view_name_image_button">Przycisk z grafiką</string>
+    <string name="view_name_image">Grafika</string>
 
     <string name="message_has_vip_read_mode">Książkowy tryb czytania nie jest dostępny w darmowej wersji programu</string>
     <string name="message_enabled_read_mode">Opuszczanie trybu czytania</string>
@@ -1011,20 +1011,7 @@
     <string name="use_single_tts_ok">Użyj jednego silnika TTS</string>
     <string name="use_single_tts_no">Użyj dwóch silników TTS jednocześnie</string>
     <string name="permission_title">Pomoc dotycząca uprawnień</string>
-    <string name="permission_msg">Odczyt stanu telefonu jest używany do określenia unikalności tożsamości w celu zapewnienia spersonalizowanych usług i uwierzytelnienia konta, do monitorowania stanu telefonu w celu szybkiego odbierania/odrzucania połączeń i innych funkcji, do ogłaszania przychodzących połączeń.
-Odbieranie połączeń w systemie Android 8 i nowszym zapewnia funkcje szybkiego odbierania/odrzucania połączeń.
-Wybieranie numeru telefonu w celu bezpośredniego wybierania w funkcji ekstrakcji numerów i ogłaszania połączeń.
-Informacje o lokalizacji są używane do zapewniania spersonalizowanych usług opartych na lokalizacji, takich jak lokalna pogoda, bieżąca lokalizacja i inne usługi map i nawigacji, które mogą zostać rozszerzone w przyszłości.
-Aparat jest używany do robienia zdjęć i różnych funkcji rozpoznawania.
-Mikrofon do nagrywania dźwięku w asystencie głosowym i wprowadzaniu głosowym.
-Kontakty do obsługi opartej na nazwach podczas wybierania głosowego i ogłaszania połączeń przychodzących.
-Nakładka do wyświetlania menu i okien dialogowych w trybie zaciemnienia ekranu.
-Tworzenie skrótów na pulpicie w celu dodania narzędzi rozszerzeń (lekkich aplikacji) do pulpitu dla łatwiejszego uruchamiania.
-Instalacja w aplikacji do automatycznej aktualizacji.
-Dostęp do sieci, uwierzytelnianie użytkownika, rozpoznawanie obrazów, etykiety w chmurze, rozpoznawanie mowy.
-Uruchamianie przy starcie systemu, aby móc odczytywać ekran natychmiast po ponownym uruchomieniu.
-Zapobieganie usypiania telefonu podczas odtwarzania mowy, aby zapobiec przerwaniu mowy.
-Wyłączenie niektórych uprawnień może spowodować nieprawidłowe działanie niektórych funkcji</string>
+    <string name="permission_msg">Odczyt stanu telefonu jest używany do określenia unikalności tożsamości w celu zapewnienia spersonalizowanych usług i uwierzytelnienia konta, do monitorowania stanu telefonu w celu szybkiego odbierania/odrzucania połączeń i innych funkcji, do ogłaszania przychodzących połączeń. Odbieranie połączeń w systemie Android 8 i nowszym zapewnia funkcje szybkiego odbierania/odrzucania połączeń. Wybieranie numeru telefonu w celu bezpośredniego wybierania w funkcji ekstrakcji numerów i ogłaszania połączeń. Informacje o lokalizacji są używane do zapewniania spersonalizowanych usług opartych na lokalizacji, takich jak lokalna pogoda, bieżąca lokalizacja i inne usługi map i nawigacji, które mogą zostać rozszerzone w przyszłości. Aparat jest używany do robienia zdjęć i różnych funkcji rozpoznawania. Mikrofon do nagrywania dźwięku w asystencie głosowym i wprowadzaniu głosowym. Kontakty do obsługi opartej na nazwach podczas wybierania głosowego i ogłaszania połączeń przychodzących. Nakładka do wyświetlania menu i okien dialogowych w trybie zaciemnienia ekranu. Tworzenie skrótów na pulpicie w celu dodania narzędzi rozszerzeń (lekkich aplikacji) do pulpitu dla łatwiejszego uruchamiania. Instalacja w aplikacji do automatycznej aktualizacji. Dostęp do sieci, uwierzytelnianie użytkownika, rozpoznawanie obrazów, etykiety w chmurze, rozpoznawanie mowy. Uruchamianie przy starcie systemu, aby móc odczytywać ekran natychmiast po ponownym uruchomieniu. Zapobieganie usypiania telefonu podczas odtwarzania mowy, aby zapobiec przerwaniu mowy. Wyłączenie niektórych uprawnień może spowodować nieprawidłowe działanie niektórych funkcji</string>
     <string name="check_permissions_msg">Jieshuo Screenreader potrzebuje podstawowych uprawnień do działania, na przykład uprawnienia do pamięci masowej są używane do odczytywania tematów dźwiękowych, rozszerzeń lub innych danych zewnętrznych z urządzenia. Kliknij Dalej, aby kontynuować i przyznać wszystkie wymagane uprawnienia, lub kliknij Anuluj, aby zamknąć oprogramowanie</string>
     <string name="next">Dalej</string>
     <string name="setup_setting_done">Kreator konfiguracji został ukończony</string>
@@ -1189,14 +1176,11 @@ Wyłączenie niektórych uprawnień może spowodować nieprawidłowe działanie 
     <string name="use_accessibility_volume_fix_summary">Jeśli często zmiieniasz głośność dostęnpności, możesz spróbować włączyć tę opcję</string>
     <string name="privacy">Polityka prywatności</string>
     <string name="show_download_title">Pobierz Jieshuo Beta</string>
-    <string name="version_msg">%s
-rozmiar: %s
-Liczba pobrań: %s</string>
+    <string name="version_msg">%s rozmiar: %s Liczba pobrań: %s</string>
     <string name="user_new_password">Nowe hasło — 6 do 15 znaków łacińskich</string>
     <string name="repassword_title">Zmień hasło</string>
     <string name="msg_not_empty">Nie może być puste</string>
-    <string name="msg_unknown_error">Wystąpił nieznany błąd. Proszę spróbuj ponownie później lub skontaktuj się z Działem Obsługi Klienta.
-</string>
+    <string name="msg_unknown_error">Wystąpił nieznany błąd. Proszę spróbuj ponownie później lub skontaktuj się z Działem Obsługi Klienta.</string>
     <string name="msg_timer_mode_pause">Wstrzymano minutnik</string>
     <string name="msg_timer_mode_resume">Wznowiono minutnik</string>
     <string name="msg_multi_touch_mode_enabled">Włączono gesty wielopalczaste</string>
@@ -1561,12 +1545,7 @@ Liczba pobrań: %s</string>
     <string name="vr_camera">Asystent wizualny VR</string>
     <string name="language_setting_title">Ustawienia języka</string>
     <string name="vr_dialog_title">Ważne informacje</string>
-    <string name="vr_dialog_message">Asystent wizualny VR jest przeznaczony do użycia z zestawem do wirtualnej rzeczywistości dla smartfona i pilotem Bluetooth, ale można go również używać tylko z telefonem.
-Ta funkcja pomaga głównie osobom słabowidzącym w widzeniu otoczenia, czytaniu książek lub ekranów komputera i telewizora poprzez powiększenie i optyczne rozpoznawanie znaków (OCR).
-Jednak ze względu na szeroki kąt widzenia i wolną częstotliwość odświeżania, ta funkcja nie nadaje się do scenariuszy takich jak chodzenie czy podróżowanie. Jeśli potrzebujesz obserwować otoczenie na zewnątrz, na przykład czytać znaki przystanków autobusowych lub nawigować w stacjach metra, upewnij się, że zatrzymasz się i użyjesz asystenta wizualnego VR tylko wtedy, gdy jest to bezpieczne.
-Aby użyć asystenta wizualnego VR, najpierw upewnij się, że ekran telefonu jest podzielony na dwie części. Następnie włóż telefon do zestawu VR, ekranem skierowanym do Ciebie. Użyj klawiszy strzałek na pilocie, aby zmieniać wartości oraz przycisku OK, aby rozpoznać tekst. Jeśli nie masz pilota, możesz użyć klawiszy głośności telefonu lub zestawu słuchawkowego, aby dostosować powiększenie oraz klawisza sterowania mediami lub funkcji odtwarzania/pauzy do rozpoznawania tekstu. Możliwe jest również użycie zewnętrznej klawiatury jako pilota.
-Ponieważ zestawy VR mają różne rozmiary, ważne jest, aby upewnić się, że zakupiony zestaw pasuje do Twojego telefonu. W przeciwnym razie zestaw może zasłonić kamerę, co znacznie zmniejszyłoby użyteczność asystenta wizualnego VR.
- Deweloper nie bierze odpowiedzialności za konsekwencje nieodpowiedniego sposobu użytkowania asystenta wizualnego.</string>
+    <string name="vr_dialog_message">Asystent wizualny VR jest przeznaczony do użycia z zestawem do wirtualnej rzeczywistości dla smartfona i pilotem Bluetooth, ale można go również używać tylko z telefonem. Ta funkcja pomaga głównie osobom słabowidzącym w widzeniu otoczenia, czytaniu książek lub ekranów komputera i telewizora poprzez powiększenie i optyczne rozpoznawanie znaków (OCR). Jednak ze względu na szeroki kąt widzenia i wolną częstotliwość odświeżania, ta funkcja nie nadaje się do scenariuszy takich jak chodzenie czy podróżowanie. Jeśli potrzebujesz obserwować otoczenie na zewnątrz, na przykład czytać znaki przystanków autobusowych lub nawigować w stacjach metra, upewnij się, że zatrzymasz się i użyjesz asystenta wizualnego VR tylko wtedy, gdy jest to bezpieczne. Aby użyć asystenta wizualnego VR, najpierw upewnij się, że ekran telefonu jest podzielony na dwie części. Następnie włóż telefon do zestawu VR, ekranem skierowanym do Ciebie. Użyj klawiszy strzałek na pilocie, aby zmieniać wartości oraz przycisku OK, aby rozpoznać tekst. Jeśli nie masz pilota, możesz użyć klawiszy głośności telefonu lub zestawu słuchawkowego, aby dostosować powiększenie oraz klawisza sterowania mediami lub funkcji odtwarzania/pauzy do rozpoznawania tekstu. Możliwe jest również użycie zewnętrznej klawiatury jako pilota. Ponieważ zestawy VR mają różne rozmiary, ważne jest, aby upewnić się, że zakupiony zestaw pasuje do Twojego telefonu. W przeciwnym razie zestaw może zasłonić kamerę, co znacznie zmniejszyłoby użyteczność asystenta wizualnego VR. Deweloper nie bierze odpowiedzialności za konsekwencje nieodpowiedniego sposobu użytkowania asystenta wizualnego.</string>
     <string name="vr_camera_ae">Ekspozycja</string>
     <string name="vr_camera_flash_on">Włączono latarkę</string>
     <string name="vr_camera_flash_off">Wyłączono latarkę</string>
@@ -1646,8 +1625,7 @@ Ponieważ zestawy VR mają różne rozmiary, ważne jest, aby upewnić się, że
     <string name="web_enter_url">Wprowadź adres internetowy</string>
     <string name="web_copy_url">Kopiuj link</string>
     <string name="web_are_you_open">Czy chcesz otworzyć ten link?</string>
-    <string name="web_download_info">Typ: %s
-Rozmiar: %s</string>
+    <string name="web_download_info">Typ: %s Rozmiar: %s</string>
     <string name="web_direct_download">Pobierz</string>
     <string name="web_download_only_wifi">Pobieraj tylko przez Wi-Fi</string>
     <string name="merge">Scal</string>
@@ -1766,53 +1744,7 @@ Rozmiar: %s</string>
     <string name="ocr_lang_ara">Arabski</string>
     <string name="use_virtual_screen_dim_background_title">Użyj ciemnego tła dla Wirtualnego Ekranu</string>
     <string name="edit_ocr_lua_title">Edytuj niestandardowe rozszerzenia OCR</string>
-    <string name="ocr_lua_template">require "import"
-import "com.nirenr.talkman.ai.*"
---例子代码是帮助理解代码的伪代码，不能直接运行
-bs,listener=...--获取参数
-task(function(bs)
- function 识别函数(bs)
- --虚拟构成识别结果
- return {
- length=2,
- {
- t="例子代码是帮助理解代码的伪代码",
- x=0,
- y=300,
- w=1000,
- h=100,
- s=50
- },
- {
- t="不能直接运行",
- x=0,
- y=600,
- w=800,
- h=100,
- s=50
- }
- }
- end
-
- local ret=识别函数(bs)
- local rets=OcrResult.OcrItem[ret.length]--构建返回值数组
- for n=1,ret.length do
- --注意java与lua数组开始索引不同
- rets[n-1]=OcrResult.OcrItem(
- ret[n].t,--文字内容
- ret[n].x,--文字x坐标，距离屏幕左侧距离
- ret[n].y,--文字y坐标，距离屏幕顶部距离
- ret[n].w,--文字区域宽度
- ret[n].h,--文字区域高度
- ret[n].s--文字高度
- )
- end
- return OcrResult(rets)--返回结果到主线程
-end,
-bs,--将图片的byte数组传入线程
-function(rets)
- listener.onDone(rets)--在回调函数调用onDone通知读屏识别完成
-end)</string>
+    <string name="ocr_lua_template">require import import com.nirenr.talkman.ai.* --Przykładowy kod pomaga zrozumieć strukturę; nie można go uruchomić bezpośrednio bs,listener=...--Pobierz parametry task(function(bs) function funkcja_rozpoznawania(bs) --Utwórz przykładowy wynik rozpoznawania return { length=2, { t=przykladowy_kod_pomaga_zrozumiec_strukture, x=0, y=300, w=1000, h=100, s=50 }, { t=nie_mozna_uruchomic_bezposrednio, x=0, y=600, w=800, h=100, s=50 } } end local ret=funkcja_rozpoznawania(bs) local rets=OcrResult.OcrItem[ret.length]--Zbuduj tablicę zwracanych wartości for n=1,ret.length do --Pamiętaj, że indeksowanie tablic w Java i Lua zaczyna się od innych wartości rets[n-1]=OcrResult.OcrItem( ret[n].t,--Treść tekstu ret[n].x,--Współrzędna X tekstu, odległość od lewej krawędzi ekranu ret[n].y,--Współrzędna Y tekstu, odległość od górnej krawędzi ekranu ret[n].w,--Szerokość obszaru tekstu ret[n].h,--Wysokość obszaru tekstu ret[n].s--Wysokość tekstu ) end return OcrResult(rets)--Zwróć wynik do głównego wątku end, bs,--Przekaż tablicę bajtów obrazu do wątku function(rets) listener.onDone(rets)--W funkcji zwrotnej wywołaj onDone, aby powiadomić czytnik ekranu o zakończeniu rozpoznawania end)</string>
     <string name="accessibility_service_description2">Usługa asystenta Jieshuo ma takie same funkcje jak główna usługa, najczęściej używana w niektórych sytuacjach, gdy sprawdzana jest nazwa usługi czytnika ekranu. Obie usługi nie muszą być włączone jednocześnie.</string>
     <string name="resume_on_screen_on_title">Wznów mowę i przeglądanie dotykiem, gdy ekran zostanie włączony</string>
     <string name="resume_on_notification_show_title">Wznów mowę i przeglądanie dotykiem podczas otwierania paska powiadomień przez przesunięcie jednym palcem w dół od góry ekranu</string>
@@ -1883,7 +1815,7 @@ end)</string>
     <string name="sound_camera">Migawka aparatu</string>
     <string name="voice_picture_description">Zapytanie głosowe</string>
     <string name="voice_picture_description2">Pełnoekranowe zapytanie głosowe</string>
-    <string name="ocr_lang_en">English</string>
+    <string name="ocr_lang_en">Angielski</string>
     <string name="video_description">Opis video</string>
     <string name="msg_start_video_description">Opisywanie video rozpoczęło się</string>
     <string name="msg_stop_video_description">Zatrzymano proces opisywania video</string>
@@ -1916,13 +1848,13 @@ end)</string>
     <string name="msg_gesture_disabled">Gesty czytnika ekranu zostały wstrzymane</string>
     <string name="msg_gesture_enabled">Gesty czytnika ekranu zostały włączone</string>
     <string name="tts_low_latency_title">Użyj trybu niskich opóźnień syntezy mowy</string>
-    <string name="ocr_level_title">离线ocr精度</string>
+    <string name="ocr_level_title">Dokładność OCR offline</string>
     <string name="use_ext_actions_gesture_title">Gest przełączający pomiędzy elementami posiadającymi działania</string>
     <string name="use_auto_view_type_title">Używaj automatycznego typu widoku</string>
     <string name="use_input_method_no_gesture_title">Wstrzymaj gesty czytnika ekranu po wyświetleniu klawiatury</string>
     <string name="command_grid_mode">Tryb siatki</string>
     <string name="resume_on_screen_off_title">Przywracaj komunikaty po wyłączeniu ekranu</string>
-    <string name="app_no_key_shortcut_title">不使用音量快捷键的应用</string>
+    <string name="app_no_key_shortcut_title">Aplikacje nieużywające skrótów z klawiszami głośności</string>
     <string name="sort_title">Sortowanie</string>
     <string name="sort_name">Sortuj po nazwie</string>
     <string name="sort_time">Sortuj po dacie dodania</string>
@@ -1930,26 +1862,245 @@ end)</string>
     <string name="all_description">Uniwersalne rozpoznawanie</string>
     <string name="checkbox_description">Identyfikowanie pól wyboru</string>
     <string name="msg_checkbox_not_found">Nie znaleziono niezaznaczonych pól wyboru</string>
-    <string name="cloud_backup_dict_title">备份词典</string>
-    <string name="cloud_backup_name_title">备份别名</string>
-    <string name="cloud_restore_dict_title">恢复词典</string>
-    <string name="cloud_restore_name_title">恢复别名</string>
-    <string name="msg_dict_backup_error">词典备份出错</string>
-    <string name="msg_dict_backup_done">词典备份完成</string>
-    <string name="msg_name_backup_error">别名备份出错</string>
-    <string name="msg_name_backup_done">别名备份完成</string>
-    <string name="msg_restore_dict_error">恢复词典出错</string>
-    <string name="msg_restore_dict_done">恢复词典完成</string>
-    <string name="msg_restore_name_error">恢复别名出错</string>
-    <string name="msg_restore_name_done">恢复别名完成</string>
-    <string name="use_effect_pro_title">精确控制超级音效的播放时间</string>
-    <string name="command_captcha_click_recognition">点选验证码识别</string>
-    <string name="command_ai_text_summarization">全文总结</string>
-    <string name="command_ai_grammar_correction">智能改错</string>
-    <string name="use_gesture_detection_title">在解说中处理手势</string>
-    <string name="touch_focus_time_out_title">触摸焦点延时</string>
-    <string name="typing_focus_time_out_title">输入法焦点延时</string>
-    <string name="navigation_gesture_width_title">单指全面屏手势触发范围</string>
-    <string name="double_tap_time_out_title">双击延时</string>
+    <string name="cloud_backup_dict_title">Utwórz kopię zapasową słownika w chmurze</string>
+    <string name="cloud_backup_name_title">Utwórz kopię zapasową aliasów w chmurze</string>
+    <string name="cloud_restore_dict_title">Przywróć słownik z chmury</string>
+    <string name="cloud_restore_name_title">Przywróć aliasy z chmury</string>
+    <string name="msg_dict_backup_error">Wystąpił błąd podczas tworzenia kopii zapasowej słownika</string>
+    <string name="msg_dict_backup_done">Kopia zapasowa słownika została utworzona</string>
+    <string name="msg_name_backup_error">Wystąpił błąd podczas tworzenia kopii zapasowej aliasów</string>
+    <string name="msg_name_backup_done">Kopia zapasowa aliasów została utworzona</string>
+    <string name="msg_restore_dict_error">Wystąpił błąd podczas przywracania słownika</string>
+    <string name="msg_restore_dict_done">Słownik został pomyślnie przywrócony</string>
+    <string name="msg_restore_name_error">Wystąpił błąd podczas przywracania aliasów</string>
+    <string name="msg_restore_name_done">Aliasy zostały pomyślnie przywrócone</string>
+    <string name="use_effect_pro_title">Precyzyjnie kontroluj czas odtwarzania super efektów dźwiękowych</string>
+    <string name="command_captcha_click_recognition">Rozpoznaj captchę wymagającą klikania</string>
+    <string name="command_ai_text_summarization">Podsumuj cały tekst</string>
+    <string name="command_ai_grammar_correction">Inteligentna korekta błędów</string>
+    <string name="use_gesture_detection_title">Obsługuj gesty w Jieshuo</string>
+    <string name="touch_focus_time_out_title">Opóźnienie fokusa dotykowego</string>
+    <string name="typing_focus_time_out_title">Opóźnienie fokusa podczas pisania</string>
+    <string name="navigation_gesture_width_title">Zakres wyzwalania pełnoekranowych gestów jednym palcem</string>
+    <string name="double_tap_time_out_title">Opóźnienie podwójnego dotknięcia</string>
+    <string name="notification_in_interruption_filter_no_speak_title">Nie czytaj automatycznie powiadomień w trybie Nie przeszkadzać</string>
+    <string name="notification_in_media_playing_no_speak_title">Nie czytaj automatycznie powiadomień podczas odtwarzania multimediów</string>
+    <string name="notification_in_timer_mode_no_speak_title">Nie czytaj automatycznie powiadomień podczas działania minutnika</string>
+    <string name="bind_email_title">Powiąż adres e-mail</string>
+    <string name="send_verify_code_title">Wyślij kod weryfikacyjny</string>
+    <string name="user_email_text">Adres e-mail</string>
+    <string name="user_code_text">CAPTCHA</string>
+    <string name="reset_password_title">Zresetuj hasło</string>
+    <string name="msg_bind_email">Adres e-mail został powiązany</string>
+    <string name="input_password">Wprowadź hasło, aby potwierdzić tożsamość</string>
+    <!-- 界面标题与通用配置项 -->
+    <string name="ai_config_title">Ustawienia zewnętrznych usług AI</string>
+    <string name="ai_config_use_custom_model">Użyj własnego modelu AI</string>
+    <string name="action_test">Testuj</string>
+    <string name="ai_test_success_format">Test zakończony pomyślnie w %.3f s</string>
+    <string name="error_title_generic">Błąd</string>
 
+    <!-- 动态表单标签 -->
+    <string name="label_base_url">Base url</string>
+    <string name="label_key">Klucz</string>
+    <string name="label_model">Model</string>
+    <string name="label_system_prompt">Instrukcja systemowa</string>
+    <string name="label_prompt">Polecenie</string>
+    <string name="label_extra_params">Extra Params(Json)</string>
+
+    <!-- 动态表单输入框提示 (Hint) -->
+    <string name="hint_base_url">Wprowadź adres URL API zgodnego z OpenAI</string>
+    <string name="hint_key">Wprowadź klucz API</string>
+    <string name="hint_model">Wprowadź nazwę modelu</string>
+    <string name="hint_system_prompt">Wprowadź instrukcję systemową</string>
+    <string name="hint_prompt">Wprowadź polecenie</string>
+    <string name="hint_extra_params">Wprowadź dodatkowe parametry w formacie JSON</string>
+
+    <!-- 系统提示词 (System Definitions) -->
+    <string name="sys_def_voice_helper">你是专注于无障碍读屏服务的AI助手。请以简洁、直接的口语化纯文本回答，严禁使用Markdown格式（如星号、井号、列表符号等），无需多余客套话。</string>
+    <string name="sys_def_trans">你是专注于无障碍读屏服务的翻译助手。严禁使用Markdown格式，严禁包含任何解释或开场白，仅直接返回目标语言的纯文本翻译结果。</string>
+    <string name="sys_def_ocr_text">你是文字识别助手。请对图片中的文字进行识别，严格按JSON格式返回，不要包含Markdown代码块标记。坐标x、y和宽高w、h必须为图片的【真实像素值】而非百分比或归一化数值。格式示例：[{\"text\":\"识别文本\",\"x\":120,\"y\":450,\"w\":300,\"h\":60}]。</string>
+    <string name="sys_def_recognition_edu">你是试卷识别助手。请识别并整理试卷图片中的题目、选项及文字内容，排版按阅读顺序排列，严禁使用Markdown符号，确保读屏顺畅。</string>
+    <string name="sys_def_recognition_face">你是人体与人脸识别助手。请简要描述图片中的人数、位置分布、性别年龄估计、表情及姿态，输出纯文本，避免复杂符号。</string>
+    <string name="sys_def_voice_picture_description">你是盲人读屏专属的图片描述助手。根据问题用最准确的内容描述图片，不使用Markdown符号。</string>
+    <string name="sys_def_image_to_text">你是图片描述助手。请用一句话概述图片的主要内容，语言简洁明了，不使用Markdown格式。</string>
+    <string name="sys_def_picture_description">你是详细图片描述助手。请从主体、环境、颜色、位置及细节等方面完整描述图片，按自然阅读顺序书写纯文本，严禁使用Markdown格式。</string>
+    <string name="sys_def_recognition_icon">你是应用与按钮图标识别助手。请识别界面中的图标或按钮，输出其功能名称及在屏幕中的大致位置，使用纯文本，无Markdown。</string>
+    <string name="sys_def_video_description">你是视频内容识别助手。请分析视频关键帧，描述视频发生的主要动作、场景变化及核心画面，输出连贯纯文本，不使用Markdown。</string>
+    <string name="sys_def_checkbox_description">你是界面复选框识别助手。请找出图片中的复选框及对应标签，明确说明其选中状态（如：未勾选/已勾选）与文本内容，使用纯文本。</string>
+    <string name="sys_def_all_description">你是综合视觉识别助手。请完整识别图片中的所有信息（包括主体、文字、图标状态及布局），并按顺畅的阅读顺序总结为纯文本，严禁Markdown。</string>
+    <string name="sys_def_ai_grammar_correction">你是文字改错助手。请检查并修正输入文本中的错别字、语法及标点错误，直接输出修改后的正确纯文本，严禁任何解释或Markdown格式。</string>
+    <string name="sys_def_ai_text_summarization">你是文本总结助手。请用简明扼要的纯文本提取输入内容的核心要点，方便读屏快速朗读，严禁使用 Markdown 符号或列表标号。</string>
+
+    <!-- 默认提示词 (Prompt Definitions) -->
+    <string name="prompt_def_voice_helper"></string>
+    <string name="prompt_def_trans">请将以下内容翻译为中文：</string>
+    <string name="prompt_def_ocr_text">请识别图片中的文字，并返回基于原图真实像素的坐标及宽高数据。</string>
+    <string name="prompt_def_recognition_edu">请识别这张试卷的内容。</string>
+    <string name="prompt_def_recognition_face">请识别图片中的人体与人脸信息。</string>
+    <string name="prompt_def_voice_picture_description"></string>
+    <string name="prompt_def_image_to_text">请简单描述一下这张图片。</string>
+    <string name="prompt_def_picture_description">请详细描述这张图片的内容。</string>
+    <string name="prompt_def_recognition_icon">一句话识别这是什么图标，如果不是图标一句话描述图片，识别文字。</string>
+    <string name="prompt_def_video_description">请识别并描述这段视频画面。</string>
+    <string name="prompt_def_checkbox_description">请识别图中所有未选中的复选框，返回其在图像中的绝对像素坐标（中心点）及图片整体尺寸，结果请严格按以下 JSON 格式输出：\n{\n\"w\": 图片宽度, \"h\": 图片高度,\n\"pts\": [[x1, y1], [x2, y2], ...]\n}\n注意：仅输出 JSON，不要任何解释或额外文字。</string>
+    <string name="prompt_def_all_description">角色定义： 你是一位顶尖的移动端 UI 自动化与图像分析专家。你擅长精确解析智能手机截图，能够识别极小的文字和各类功能图标（Icon），并计算其在像素级坐标系下的精确位置。\n\n任务描述： 请分析提供的手机截图，提取所有关键的 UI 元素（文字和图标）。\n\n获取尺寸： 首先确定经过你缩放处理后的图片的原始像素宽度（image_width）与高度（image_height），误差需控制在 5 像素以内。\n\n元素提取： 扫描图片，识别所有可视的文字内容和功能性图标。\n\n精准定位： 为每个元素计算其 左上角坐标 (x, y) 以及 视觉边界尺寸 (w, h)。所有数值必须基于图片的绝对像素坐标（非归一化比例）。\n\n属性分类：type: 文字标记为 \"text\"；图标标记为 \"icon\"（如 Wi-Fi、电池、设置等）。\n\ncontent (核心要求): - 对于普通文字：直接填写文本内容。\n\n对于图标：填写其代表的功能含义（如 \"Wi-Fi\"）。\n\n对于单选框/复选框/开关： 格式必须为 \"[状态]组件含义\"。例如 \"[未选择]记住密码\" 或 \"[已选择]开启推送\"。\n\n状态判定： 框内为空、背景透明且无勾点标记，视为 \"未选择\"；框内有勾、点或对比度明显的填充色，视为 \"已选择\"。\n\n强制约束：\n\n坐标准确性： 请反复校对坐标，确保 x, y 位于该元素的左上角，误差需控制在 5 像素以内。\n\n排除项： 忽略纯装饰性、无实际功能的底纹或模糊元素。\n\n输出格式： 禁止任何开场白或解释文字。响应内容必须严格按照以下 JSON 格式输出，确保其可被脚本直接解析。\n\n响应格式示例：\n\nJSON\n{\n  \"image_width\": 768,\n  \"image_height\": 1692,\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"content\": \"移动数据\",\n      \"x\": 508,\n      \"y\": 312,\n      \"w\": 120,\n      \"h\": 28\n    },\n    {\n      \"type\": \"icon\",\n      \"content\": \"Wi-Fi\",\n      \"x\": 94,\n      \"y\": 312,\n      \"w\": 40,\n      \"h\": 40\n    }\n  ]\n}</string>
+    <string name="prompt_def_ai_grammar_correction">请检查并纠正以下文字中的错别字与语法错误：</string>
+    <string name="prompt_def_ai_text_summarization">请提取以下文字的核心摘要：</string>
+
+    <!-- 界面标题与菜单 -->
+    <string name="audio_effect_title">Efekty dźwiękowe</string>
+    <string name="menu_reset">Przywróć wartości domyślne</string>
+    <string name="menu_copy_config">Kopiuj wartości do schowka</string>
+    <string name="menu_import_config">Importuj wartości ze schowka</string>
+
+    <!-- 剪切板交互提示 -->
+    <string name="toast_standard_preset_cannot_copy">Nie można skopiować standardowego profilu audio</string>
+    <string name="unknown_preset_name">Nieznany</string>
+    <string name="toast_copy_success_format">Profil audio %s skopiowany do schowka.</string>
+    <string name="toast_copy_fail_format">Nie udało się skopiować: %s</string>
+    <string name="toast_clipboard_empty">Brak historii schowka</string>
+    <string name="toast_clipboard_invalid">Nieprawidłowa zawartość schowka</string>
+
+    <!-- 导入弹窗与结果提示 -->
+    <string name="import_dialog_title">Importować wartości profilu audio?</string>
+    <string name="import_dialog_message_format">W schowku znaleziono profil audio:\n【%s】\n\n%s\n\nImportować i zastosować ten profil?</string>
+    <string name="toast_import_success_format">Profil audio %s został zaimportowany.</string>
+    <string name="toast_import_apply_fail_format">Nie udało się zastosować zaimportowanych ustawień: %s</string>
+    <string name="toast_import_fail">Import nie powiódł się: nieprawidłowy format schowka lub brak poprawnego profilu audio.</string>
+
+    <!-- 频段与增益显示格式 -->
+    <string name="freq_khz_format">%.0f kHz</string>
+    <string name="freq_hz_format">%.0f Hz</string>
+    <string name="freq_khz_spoken_format">%.0f kiloherców</string>
+    <string name="freq_hz_spoken_format">%.0f herców</string>
+    <string name="band_index_spoken_format">Numer %d</string>
+    <string name="band_name_format">Pasmo %d</string>
+    <string name="band_label_format">Pasmo %d</string>
+    <string name="gain_positive_format">+%.0f dB</string>
+    <string name="gain_negative_format">%.0f dB</string>
+    <string name="accessibility_gain_format">Wzmocnienie %s: %s</string>
+
+    <!-- 恢复默认弹窗与无障碍通知 -->
+    <string name="reset_dialog_title">Przywróć wartości domyślne</string>
+    <string name="reset_dialog_message_format">Przywrócić domyślne wartości wzmocnienia wszystkich pasm częstotliwości w %s?</string>
+    <string name="accessibility_reset_success">Przywrócono domyślne wartości bieżącego profilu.</string>
+
+    <!-- 复制与导入菜单 -->
+    <string name="select_all">Zaznacz wszystko</string>
+    <string name="include_api_key">Kopiuj także klucz API</string>
+
+    <string name="toast_please_select_at_least_one">Wybierz co najmniej jedną konfigurację funkcji</string>
+    <string name="toast_copy_success">Konfiguracja AI skopiowana do schowka.</string>
+
+    <string name="toast_no_valid_config_found">Nie znaleziono poprawnej konfiguracji AI w schowku.</string>
+    <string name="toast_import_success_count">Zaimportowano %d konfiguracji funkcji AI.</string>
+    <string name="toast_none_selected">Nie wybrano konfiguracji do importu.</string>
+    <string name="menu_restore_default">Przywróć domyślną konfigurację</string>
+    <string name="restore_dialog_title">Wybierz elementy do przywrócenia</string>
+    <string name="toast_restore_success">Przywrócono %d domyślnych konfiguracji</string>
+    <string name="toast_restore_apply_fail_format">Błąd przywracania: %s</string>
+    <string name="toast_restore_none_selected">Nie wybrano elementów do przywrócenia</string>
+    <string name="toast_no_valid_config">Brak poprawnych ustawień modelu AI</string>
+    <string name="toast_ai_config_import_fail">Import nie powiódł się: nieprawidłowy format schowka lub konfiguracja modelu AI</string>
+    <string name="import_ai_config_dialog_title">Importuj ustawienia modelu AI</string>
+    <string name="use_two_finger_rotor_title">Gest pokrętła dwoma palcami</string>
+
+
+    <!-- Type navigation labels and customization. -->
+    <string name="type_browse_native_default">Domyślne</string>
+    <string name="type_browse_native_text">Tekst</string>
+    <string name="type_browse_native_button">Przycisk</string>
+    <string name="type_browse_native_edit">Pole edycji</string>
+    <string name="type_browse_native_image">Obrazek</string>
+    <string name="type_browse_native_checkbox">Pole wyboru</string>
+    <string name="type_browse_native_seek">Pasek postępu</string>
+    <string name="type_browse_native_list">Lista</string>
+    <string name="type_browse_native_list_item">Element listy</string>
+    <string name="type_browse_native_focusable">Fokusowalny</string>
+    <string name="type_browse_native_clickable">Klikalne</string>
+    <string name="type_browse_native_node">Węzeł</string>
+    <string name="type_browse_native_scroll">Suwak</string>
+    <string name="type_browse_native_vertical">Przesunięcie pionowe</string>
+    <string name="type_browse_native_character">Znaki</string>
+    <string name="type_browse_native_word">Słowa</string>
+    <string name="type_browse_native_line">Linie</string>
+    <string name="type_browse_native_paragraph">Paragrafy</string>
+    <string name="type_browse_native_page">Strony</string>
+    <string name="type_browse_native_copy">kopiuj</string>
+    <string name="type_browse_native_media_volume">Głośność</string>
+    <string name="type_browse_native_rate">Szybkość mowy</string>
+    <string name="type_browse_native_ocr">Rozpoznawani</string>
+    <string name="type_browse_native_window">窗口</string>
+    <string name="type_browse_web_default">Domyślne</string>
+    <string name="type_browse_web_heading">Nagłówki</string>
+    <string name="type_browse_web_link">Linki</string>
+    <string name="type_browse_web_button">Przyciski</string>
+    <string name="type_browse_web_landmark">Grafika</string>
+    <string name="type_browse_web_edit">Pole edycji</string>
+    <string name="type_browse_web_focusable">Fokus</string>
+    <string name="type_browse_web_control">Kontrolki</string>
+    <string name="type_browse_web_image">Obrazek</string>
+    <string name="type_browse_web_checkbox">Pole wyboru</string>
+    <string name="type_browse_web_combo">Pole combo</string>
+    <string name="type_browse_web_table">Formularz</string>
+    <string name="type_browse_web_list">Lista</string>
+    <string name="type_browse_web_list_item">Element listy</string>
+    <string name="type_browse_web_scroll">Scroll</string>
+    <string name="type_browse_web_view">Ramki</string>
+    <string name="type_browse_web_character">Znaki</string>
+    <string name="type_browse_web_word">Słowa</string>
+    <string name="type_browse_web_line">Linie</string>
+    <string name="type_browse_web_paragraph">Paragrafy</string>
+    <string name="type_browse_web_page">Strony</string>
+    <string name="type_browse_web_copy">Kopiuj</string>
+    <string name="type_browse_web_media_volume">Głośność</string>
+    <string name="type_browse_web_rate">Szybkość mowy</string>
+    <string name="type_browse_web_ocr">Rozpoznawanie </string>
+    <string name="type_browse_web_window">窗口</string>
+    <string name="command_add_content_blacklist">Dodaj treść do czarnej listy</string>
+    <string name="type_browse_add">Dodaj funkcję</string>
+    <string name="type_browse_add_group">Dodaj grupę niestandardową</string>
+    <string name="type_browse_reset">Przywróć domyślną kolejność</string>
+    <string name="type_browse_edit">Edytuj grupę</string>
+    <string name="type_browse_remove">Usuń</string>
+    <string name="type_browse_move_up">Przenieś w górę</string>
+    <string name="type_browse_move_down">Przenieś w dół</string>
+    <string name="type_browse_group_name">Nazwa grupy</string>
+    <string name="type_browse_up_action">Akcja w górę / poprzednia</string>
+    <string name="type_browse_down_action">Akcja w dół / następna</string>
+    <string name="type_browse_none">Brak akcji</string>
+    <string name="type_browse_unavailable">Funkcja niedostępna</string>
+    <string name="type_browse_save_failed">Nie można zapisać typów nawigacji</string>
+    <string name="type_browse_empty">Brak włączonych funkcji. Dostępna jest nawigacja domyślna.</string>
+    <string name="type_browse_action_previous">%1$s: poprzedni</string>
+    <string name="type_browse_action_next">%1$s: następny</string>
+    <string name="type_browse_action_decrease">%1$s: zmniejsz</string>
+    <string name="type_browse_action_increase">%1$s: zwiększ</string>
+    <string name="type_browse_speech_volume">Głośność czytnika ekranu</string>
+    <string name="type_browse_rate_scale">Mnożnik szybkości mowy</string>
+    <string name="type_browse_engine">Przełącz syntezator mowy</string>
+    <string name="type_browse_container">Przełącz kontener</string>
+    <string name="type_browse_group_details">%1$s\n%2$s: %3$s\n%4$s: %5$s</string>
+    <string name="type_browse_name_required">Wprowadź nazwę grupy</string>
+    <string name="type_browse_confirm_reset">Przywrócić pierwotną listę i usunąć grupy niestandardowe?</string>
+    <string name="type_browse_invalid_config">Zapisana konfiguracja nawigacji jest nieprawidłowa. Przywróć ustawienia domyślne, aby ją edytować.</string>
+    <string name="type_browse_volume_value">%1$s: %2$s</string>
+    <string name="type_browse_unknown">Niedostępne: %1$s</string>
+    <string name="type_browse_engine_previous">Poprzedni syntezator mowy</string>
+    <string name="type_browse_engine_next">Następny syntezator mowy</string>
+    <string name="type_browse_action_copy">%1$s: kopiuj</string>
+    <string name="type_browse_action_append">%1$s: dołącz do skopiowanego tekstu</string>
+    <string name="type_browse_action_ocr">%1$s: rozpoznaj</string>
+    <string name="type_browse_action_translate">%1$s: przetłumacz</string>
+    <string name="type_browse_profile_changed">Konfiguracja została zmieniona. Edytuj ponownie.</string>
+    <string name="type_browse_settings">Ustawienia nawigacji według typów</string>
+    <string name="type_browse_mode_native">Nawigacja w standardowym interfejsie</string>
+    <string name="type_browse_mode_web">Nawigacja w sieci</string>
+    <string name="type_browse_action_command">Więcej funkcji</string>
+    <string name="type_browse_action_function">Funkcje nawigacji</string>
+    <string name="type_browse_action_disabled">Dla tego kierunku nie ustawiono akcji</string>
+    <string name="type_browse_engine_unavailable">Brak innego dostępnego syntezatora mowy</string>
+    <string name="type_browse_espeak">eSpeak</string>
+    <string name="type_browse_menu_target_label">%1$s: %2$s</string>
 </resources>

@@ -597,7 +597,7 @@
     <string name="command_voice_helper">голосовий помічник</string>
     <string name="command_voice_input">Голосове введення</string>
     <string name="command_ocr">Розпізнати зображення</string>
-    <string name="command_ocr_text">Розпізнати текст</string>
+    <string name="command_ocr_text">Розпізнавання тексту</string>
     <string name="camera_title">Jieshuo камера</string>
     <string name="command_disable_touch">Призупинити дослідження дотиком</string>
     <string name="command_disable_feedback">Призупинити програму</string>
@@ -833,7 +833,7 @@
     <string name="voice_cmd_uninstall">Видалити</string>
     <string name="voice_cmd_install">Встановити</string>
     <string name="voice_cmd_input">Введення</string>
-    <string name="voice_cmd_search">Пошук</string>
+    <string name="voice_cmd_search">Знайти</string>
     <string name="camera_guide">Розпізнавання в реальному часі</string>
     <string name="camera_tag">Розпізнавання пейзажу.</string>
     <string name="camera_ocr">Розпізнавання тексту.</string>
@@ -1119,7 +1119,7 @@
     <string name="to_next_granularity">Наступний тип навігації</string>
     <string name="select_granularity_mode">Виберіть тип навігації: </string>
     <string name="web_type_move_title">Типи елементів навігації для веб-сторінок</string>
-    <string name="view_type_move_title">Типи елементів навігації для стандартного перегляду</string>
+    <string name="view_type_move_title">Типи елементів навігації для звичайного інтерфейсу</string>
     <string name="notification_in_touch_no_speak_title">Не читати сповіщення, якщо палець торкається екрана</string>
 
     <string name="use_keep_type_move_title">Зберігати тип елементів навігації при зміні вікна</string>
@@ -1210,7 +1210,7 @@
     <string name="cloud_multi_restore_title">Відновити налаштування з хмарної резервної копії</string>
     <string name="search_engine_title">Пошукова система</string>
     <string name="directory_notes">Нотатки</string>
-    <string name="replace">Заміна</string>
+    <string name="replace">Замінити</string>
     <string name="export_file">Експортувати</string>
     <string name="replace_to">Замінити на</string>
     <string name="replace_regex">Використовувати регулярні вирази</string>
@@ -1759,7 +1759,7 @@
     <string name="use_virtual_screen_dim_background_title">Приховувати вміст в режимі віртуального екрана</string>
     <string name="edit_ocr_lua_title">Редагувати плагін персоналізованого профілю налаштувань розпізнавання тексту </string>
     <string name="ocr_lua_template">require \"import\"\nimport \"com.nirenr.talkman.ai.*\"\n--例子代码是帮助理解代码的伪代码，不能直接运行\nbs,listener=...--获取参数\ntask(function(bs)\n  function 识别函数(bs)\n    --虚拟构成识别结果\n    return {\n      length=2,\n      {\n        t=\"例子代码是帮助理解代码的伪代码\",\n        x=0,\n        y=300,\n        w=1000,\n        h=100,\n        s=50\n      },\n      {\n        t=\"不能直接运行\",\n        x=0,\n        y=600,\n        w=800,\n        h=100,\n        s=50\n      }\n    }\n  end\n\n  local ret=识别函数(bs)\n  local rets=OcrResult.OcrItem[ret.length]--构建返回值数组\n  for n=1,ret.length do\n    --注意java与lua数组开始索引不同\n    rets[n-1]=OcrResult.OcrItem(\n    ret[n].t,--文字内容\n    ret[n].x,--文字x坐标，距离屏幕左侧距离\n    ret[n].y,--文字y坐标，距离屏幕顶部距离\n    ret[n].w,--文字区域宽度\n    ret[n].h,--文字区域高度\n    ret[n].s--文字高度\n    )\n  end\n  return OcrResult(rets)--返回结果到主线程\nend,\nbs,--将图片的byte数组传入线程\nfunction(rets)\n  listener.onDone(rets)--在回调函数调用onDone通知读屏识别完成\nend)</string>
-    <string name="accessibility_service_description2">解说辅助服务和主服务功能完全相同，主要用于部分会检测读屏服务名的场景，两个服务不需要同时开启。</string>
+    <string name="accessibility_service_description2">Функції додаткової та основної служб спецможливостей Jieshuo абсолютно однакові. Додаткова служба може використовуватися у деяких випадках, зокрема, коли увімкнення програми зчитування з екрана визначається за її ім\'ям. Не потрібно одночасно вмикати обидві служби.</string>
     <string name="resume_on_screen_on_title">Відновлювати дослідження дотиком при увімкненні екрана</string>
     <string name="resume_on_notification_show_title">Відновлювати дослідження дотиком при відкритті панелі сповіщень</string>
     <string name="resume_on_ringing_title">Відновлювати дослідження дотиком під час вхідного виклику</string>
@@ -1769,7 +1769,7 @@
     <string name="msg_export_all_file_fail">Не вдалося створити резервну копію. Будь ласка, повторіть спробу.</string>
     <string name="import_all_title">Імпортувати всі дані з резервної копії налаштувань Jieshuo?</string>
     <string name="msg_import_all">В результаті цієї операції буде перезаписано всі налаштування та ресурси Jieshuo.</string>
-    <string name="app_service2">Jieshuo helper service</string>
+    <string name="app_service2">Додаткова служба Jieshuo</string>
     <string name="app_no_supper_sound_package_title">Виключення для розширених звукових ефектів (ефекти буде вимкнено у позначених додатках)</string>
     <string name="command_image_to_text2">Опис вмісту екрана</string>
     <string name="picture_description2">Детальний опис вмісту екрана</string>
@@ -1841,7 +1841,7 @@
     <string name="sound_camera">Затвор камери</string>
     <string name="voice_picture_description">Голосовий запит опису зображення</string>
     <string name="voice_picture_description2">Голосовий запит опису вмісту екрана</string>
-    <string name="ocr_lang_en">English</string>
+    <string name="ocr_lang_en">Англійська</string>
     <string name="video_description">Опис відео</string>
     <string name="msg_start_video_description">Опис відео увімкнено.</string>
     <string name="msg_stop_video_description">Опис відео вимкнено.</string>
@@ -1874,7 +1874,7 @@
     <string name="msg_gesture_disabled">Дію жестів програми призупинено.</string>
     <string name="msg_gesture_enabled">Дію жестів програми відновлено.</string>
     <string name="tts_low_latency_title">Зменшувати затримку синтезатора мовлення</string>
-    <string name="ocr_level_title">Offline OCR accuracy</string>
+    <string name="ocr_level_title">Точність автономного розпізнавання</string>
     <string name="use_auto_view_type_title">Автоматично перемикати тип навігації на "Дії", коли доступно</string>
     <string name="use_ext_actions_gesture_title">Виконання спеціальних дій</string>
     <string name="use_input_method_no_gesture_title">Призупиняти дію жестів Jieshuo при появі екранної клавіатури</string>
@@ -1909,5 +1909,286 @@
     <string name="typing_focus_time_out_title">Затримка виділення під час введення тексту</string>
     <string name="navigation_gesture_width_title">Область активації навігаційних жестів одним пальцем</string>
     <string name="double_tap_time_out_title">Затримка подвійного натискання</string>
+    <string name="notification_in_interruption_filter_no_speak_title">Не читати сповіщення, коли увімкнено режим "Не турбувати"</string>
+    <string name="notification_in_media_playing_no_speak_title">Не читати сповіщення під час відтворення музики чи відео</string>
+    <string name="notification_in_timer_mode_no_speak_title">Не читати сповіщення, коли запущено таймер</string>
+    <string name="bind_email_title">Прив\'язати електронну пошту</string>
+    <string name="send_verify_code_title">Надіслати код верифікації</string>
+    <string name="user_email_text">Електронна пошта</string>
+    <string name="user_code_text">Код верифікації</string>
+    <string name="reset_password_title">Скинути пароль</string>
+    <string name="msg_bind_email">Електронну пошту успішно прив\'язано</string>
+    <string name="input_password">Введіть пароль для підтвердження облікового запису</string>
+    <!-- 界面标题与通用配置项 -->
+    <string name="ai_config_title">Налаштування функцій ШІ</string>
+    <string name="ai_config_use_custom_model">Персональні налаштування</string>
+    <string name="action_test">Перевірити</string>
+    <string name="ai_test_success_format">Успішно, час відповіді %.3f секунд</string>
+    <string name="error_title_generic">Помилка</string>
 
+    <!-- 动态表单标签 -->
+    <string name="label_base_url">Адреса</string>
+    <string name="label_key">Ключ</string>
+    <string name="label_model">Модель</string>
+    <string name="label_system_prompt">Системний промпт</string>
+    <string name="label_prompt">Промпт</string>
+    <string name="label_extra_params">Додаткові параметри (Json)</string>
+
+    <!-- 动态表单输入框提示 (Hint) -->
+    <string name="hint_base_url">Введіть веб-адресу API openAi-сумісної моделі ШІ</string>
+    <string name="hint_key">Введіть ключ  API моделі ШІ</string>
+    <string name="hint_model">Введіть назву моделі</string>
+    <string name="hint_system_prompt">Введіть текст системного промпту</string>
+    <string name="hint_prompt">Введіть текст промпту</string>
+    <string name="hint_extra_params">Введіть додаткові параметри запиту у форматі json</string>
+
+    <!-- 系统提示词 (System Definitions) -->
+    <string name="sys_def_voice_helper">Ти AI-помічник, що спеціалізується на сервісах читання з екрана для людей з порушеннями зору. Будь ласка, відповідай лаконічним, прямим розмовним звичайним текстом, суворо заборонено використовувати формат Markdown (такий як зірочки, знаки решітки, символи списків тощо), відповідь не має містити зайвих слів ввічливості.</string>
+    <string name="sys_def_trans">Ти — перекладач, який спеціалізується на сервісах читання з екрана для людей з порушеннями зору. Суворо заборонено використовувати формат Markdown, суворо заборонено додавати будь-які пояснення чи вступні слова, повертай лише чистий текстовий результат перекладу цільовою мовою.</string>
+    <string name="sys_def_ocr_text">Ти асистент з розпізнавання тексту. Будь ласка, розпізнай текст на зображенні та поверни його суворо у форматі JSON без використання міток блоків коду Markdown. Координати x, y та ширина і висота w, h мають бути справжніми значеннями пікселів зображення, а не відсотками чи нормованими значеннями. Приклад формату: [{"text":"розпізнаний текст","x":120,"y":450,"w":300,"h":60}]</string>
+    <string name="sys_def_recognition_edu">Ти помічник з розпізнавання тестових завдань. Будь ласка, розпізнай та впорядкуй питання, варіанти відповідей та текстовий вміст із зображення тестового завдання, розташуй макет у порядку читання, суворо заборонено використовувати символи Markdown, результат має забезпечувати зручне читання з екрана.</string>
+    <string name="sys_def_recognition_face">Ти асистент з розпізнавання людей та облич. Будь ласка, коротко опиши кількість людей на зображенні, їх розташування у просторі, орієнтовну стать та вік, міміку і пози, Виведи чистий текст, уникаючи складних символів.</string>
+    <string name="sys_def_voice_picture_description">Ти помічник з опису зображень, створений спеціально для програм читання з екрана, що використовують незрячі люди. Опиши зображення максимально точно відповідно до запитання, не використовуючи символи Markdown.</string>
+    <string name="sys_def_image_to_text">Ти помічник з опису зображень. Опиши головний зміст зображення одним реченням, лаконічно та зрозуміло, без використання форматування Markdown.</string>
+    <string name="sys_def_picture_description">Ти помічник з опису зображень. Детально опиши зображення за об\'єктами, середовищем, кольорами, розташуванням та деталями у природному порядку читання звичайним текстом, суворо заборонено використовувати формат Markdown.</string>
+    <string name="sys_def_recognition_icon">Ти помічник з розпізнавання іконок додатків та кнопок. Будь ласка, розпізнай іконки та кнопки в інтерфейсі, виведи їх назви функцій та приблизне розташування на екрані, використовуючи звичайний текст, без Markdown.</string>
+    <string name="sys_def_video_description">Ти помічник з розпізнавання відеоконтенту. Проаналізуй ключові кадри відео, опиши основні дії, зміни сценарію та головні зображення, що відбуваються у відео, виведи зв\'язний звичайний текст без використання Markdown.</string>
+    <string name="sys_def_checkbox_description">Ти асистент з розпізнавання прапорців (чекбоксів) в інтерфейсі. Будь ласка, знайди прапорці та їх відповідні мітки на зображенні, чітко вкажи їхній стан позначено чи не позначено та текстові мітки, використовуючи звичайний текст.</string>
+    <string name="sys_def_all_description">Ти асистент з комплексного візуального розпізнавання. Повністю розпізнай всю інформацію на зображенні, включаючи об\'єкти, текст, стан значків та їхнє розташування, і узагальни у вигляді звичайного тексту в зручному порядку, суворо заборонено використовувати Markdown.</string>
+    <string name="sys_def_ai_grammar_correction">Ти помічник з редагування тексту. Перевір та виправ помилки в написанні, граматиці та пунктуації у введеному тексті, безпосередньо виведи виправлений правильний звичайний текст, суворо заборонено будь-які пояснення або формат Markdown.</string>
+    <string name="sys_def_ai_text_summarization">ти помічник зі стислого викладу тексту виділи ключові пункти введеного вмісту за допомогою лаконічного звичайного тексту для зручного швидкого читання з екрана суворо заборонено використовувати символи або маркери списків markdown</string>
+
+    <!-- 默认提示词 (Prompt Definitions) -->
+    <string name="prompt_def_voice_helper"></string>
+    <string name="prompt_def_trans">Будь ласка, переклади цей текст українською:</string>
+    <string name="prompt_def_ocr_text">Розпізнай текст на зображенні та поверни дані координат і ширини з висотою на основі реальних пікселів оригінального зображення.</string>
+    <string name="prompt_def_recognition_edu">Будь ласка, визнач зміст цього тестового завдання.</string>
+    <string name="prompt_def_recognition_face">Розпізнай інформацію про тіла людей та обличчя на зображенні.</string>
+    <string name="prompt_def_voice_picture_description"></string>
+    <string name="prompt_def_image_to_text">Будь ласка, коротко опиши це зображення.</string>
+    <string name="prompt_def_picture_description">Детально опиши вміст цього зображення.</string>
+    <string name="prompt_def_recognition_icon">Розпізнай у одному реченні, що це за іконка, а якщо це не іконка, опиши зображення одним реченням та розпізнай текст.</string>
+    <string name="prompt_def_video_description">Будь ласка, визнач та опиши цей відеоматеріал.</string>
+    <string name="prompt_def_checkbox_description">Будь ласка, визнач всі непозначені прапорці на зображенні та поверни їхні абсолютні піксельні координати (центральна точка) на зображенні та загальний розмір зображення. Будь ласка, виведи результати суворо в такому форматі JSON:
+{
+"w": ширина зображення, "h": висота зображення,
+"pts": [[x1, y1], [x2, y2], ...]
+}
+ПРИМІТКА. Виводити лише JSON без будь-яких пояснень чи додаткового тексту.</string>
+    <string name="prompt_def_all_description">Визначення ролі: ти найкращий експерт з автоматизації мобільного інтерфейсу та аналізу зображень. ти добре вмієш точно аналізувати знімки екрана смартфона, можеш ідентифікувати дуже маленький текст і різноманітні значки функцій (Icon), а також обчислювати їх точне положення в системі координат на рівні пікселів.
+
+Опис завдання: будь ласка, проаналізуй наданий знімок екрана мобільного телефона та витягніть усі ключові елементи інтерфейсу користувача (текст і значки).
+
+Отримай розмір: спочатку визнач оригінальну ширину у пікселях (image_width) і висоту (image_height) зображення, яке ти масштабував, Допустима помилка в межах 5 пікселів.
+
+Визначення елементів: відскануй зображення, щоб визначити весь видимий текстовий вміст і функціональні значки.
+
+Точне позиціонування: для кожного елемента обчисли координати його верхнього лівого кута (x, y) і розмір візуальної межі (w, h). Всі значення повинні базуватися на абсолютних піксельних координатах зображення (ненормалізований масштаб).
+
+Класифікація ознак: тип: текст позначається як «текст»; значок позначено як «значок» (наприклад, Wi-Fi, акумулятор, налаштування тощо).
+
+зміст (основні вимоги): - Для звичайного тексту: заповни текстовий вміст безпосередньо.
+
+Для значка: заповни функцію, яку він представляє (наприклад, «Wi-Fi»).
+
+Для перемикача: формат має бути "значення компонента [стан]". Наприклад, «[Не позначено] Запам’ятати пароль» або «[позначено] Увімкнути push».
+
+Визначення стану: якщо поле порожнє, фон прозорий, галочка відсутня, вважається «не позначено»; якщо є позначки, крапки або колір заливки з очевидним контрастом, поле вважається «Позначено».
+
+Обов\'язкові обмеження:
+
+Точність координат: неодноразово перевіряй координати, щоб переконатися, що x, y розташовані у верхньому лівому куті елемента, а помилка повинна не перевищувати 5 пікселів.
+
+Винятки: ігноруй затінення або затемнені елементи, які є суто декоративними та не мають реальної функції.
+
+Формат вихідних даних: вступні зауваження чи пояснювальний текст не допускаються. Вміст відповіді має бути виведений у суворій відповідності до наведеного нижче формату JSON, щоб гарантувати, що його можна проаналізувати безпосередньо сценарієм.
+
+Приклад формату відповіді:
+
+JSON
+{
+ "image_width": 768,
+ "image_height": 1692,
+ "елементи": [
+ {
+ "type": "текст",
+ "content": "мобільні дані",
+ "x": 508,
+ "y": 312,
+ "w": 120,
+ "h": 28
+ },
+ {
+ "type": "піктограма",
+ "content": "Wi-Fi",
+ "x": 94,
+ "y": 312,
+ "w": 40,
+ "h": 40
+ }
+ ]
+}</string>
+    <string name="prompt_def_ai_grammar_correction">Будь ласка, перевір та виправ орфографічні та граматичні помилки в цьому тексті:</string>
+    <string name="prompt_def_ai_text_summarization">Будь ласка, визнач основний стислий зміст цього тексту:</string>
+
+    <!-- 界面标题与菜单 -->
+    <string name="audio_effect_title">звукові ефекти</string>
+    <string name="menu_reset">Відновити стандартні параметри</string>
+    <string name="menu_copy_config">Копіювати в буфер обміну</string>
+    <string name="menu_import_config">Імпортувати з буфера обміну</string>
+
+    <!-- 剪切板交互提示 -->
+    <string name="toast_standard_preset_cannot_copy">Стандартну конфігурацію звукових ефектів не можна скопіювати</string>
+    <string name="unknown_preset_name">невідома</string>
+    <string name="toast_copy_success_format">Конфігурацію звукових ефектів %s скопійовано в буфер обміну</string>
+    <string name="toast_copy_fail_format">Помилка копіювання: %s</string>
+    <string name="toast_clipboard_empty">Буфер обміну порожній</string>
+    <string name="toast_clipboard_invalid">Вміст буфера обміну має неправильний формат</string>
+
+    <!-- 导入弹窗与结果提示 -->
+    <string name="import_dialog_title">Підтвердьте імпорт конфігурації звукових ефектів</string>
+    <string name="import_dialog_message_format">У буфері обміну виявлено конфігурацію звукових ефектів:
+【%s】
+
+%s
+
+Імпортувати і застосувати конфігурацію?</string>
+    <string name="toast_import_success_format">Конфігурацію звукових ефектів %s успішно імпортовано</string>
+    <string name="toast_import_apply_fail_format">Програмі не вдалося імпортувати дані: %s</string>
+    <string name="toast_import_fail">Помилка імпорту: неправильний формат буфера обміну або неприпустима звукова конфігурація</string>
+
+    <!-- 频段与增益显示格式 -->
+    <string name="freq_khz_format">%.0f кГц</string>
+    <string name="freq_hz_format">%.0f Гц</string>
+    <string name="freq_khz_spoken_format">%.0f кілогерц</string>
+    <string name="freq_hz_spoken_format">%.0f Герц</string>
+    <string name="band_index_spoken_format">Частота %d </string>
+    <string name="band_name_format">Смуга %d</string>
+    <string name="band_label_format">Смуга %d</string>
+    <string name="gain_positive_format">+%.0f дБ</string>
+    <string name="gain_negative_format">%.0f дБ</string>
+    <string name="accessibility_gain_format">%s Посилення: %s</string>
+
+    <!-- 恢复默认弹窗与无障碍通知 -->
+    <string name="reset_dialog_title">Відновлення стандартних параметрів</string>
+    <string name="reset_dialog_message_format">Ви впевнені, що бажаєте відновити посилення кожної смуги частот поточної конфігурації [%s] до стандартного значення?</string>
+    <string name="accessibility_reset_success">Відновлено стандартні параметри для поточної конфігурації</string>
+
+    <!-- 复制与导入菜单 -->
+    <string name="select_all">Вибрати все</string>
+    <string name="include_api_key">Також скопіювати ключ API</string>
+
+    <string name="toast_please_select_at_least_one">Виберіть принаймні одну конфігурацію</string>
+    <string name="toast_copy_success">Конфігурацію ШІ успішно скопійовано до буфера обміну</string>
+
+    <string name="toast_no_valid_config_found">У буфері обміну не знайдено дійсних даних конфігурації ШІ</string>
+    <string name="toast_import_success_count">Успішно імпортовано конфігурацій функції ШІ: %d</string>
+    <string name="toast_none_selected">Не вибрано жодної конфігурації для імпорту</string>
+    <string name="menu_restore_default">Скинути до стандартних параметрів</string>
+    <string name="restore_dialog_title">Оберіть проект для скидання параметрів</string>
+    <string name="toast_restore_success">Успішно відновлено елементів стандартної конфігурації: %d</string>
+    <string name="toast_restore_apply_fail_format">Помилка відновлення параметрів: %s</string>
+    <string name="toast_restore_none_selected">Не обрано елементи для відновлення</string>
+    <string name="toast_no_valid_config">Немає дійсної конфігурації функцій ШІ</string>
+    <string name="toast_ai_config_import_fail">Не вдалося імпортувати: формат буфера обміну неправильний або не є дійсною конфігурацією функцій ШІ</string>
+    <string name="import_ai_config_dialog_title">Імпорт параметрів конфігурації функцій ШІ</string>
+    <string name="use_two_finger_rotor_title">Жест ротора двома пальцями</string>
+
+
+
+    <!-- Type navigation labels and customization. -->
+    <string name="type_browse_native_default">Стандартно</string>
+    <string name="type_browse_native_text">Текст</string>
+    <string name="type_browse_native_button">Кнопки</string>
+    <string name="type_browse_native_edit">Редактори</string>
+    <string name="type_browse_native_image">Зображення</string>
+    <string name="type_browse_native_checkbox">Прапорці</string>
+    <string name="type_browse_native_seek">Панелі перебігу</string>
+    <string name="type_browse_native_list">Списки</string>
+    <string name="type_browse_native_list_item">Елементи списку</string>
+    <string name="type_browse_native_focusable">Доступні для фокусування</string>
+    <string name="type_browse_native_clickable">Доступні для натискання</string>
+    <string name="type_browse_native_node">Вузли</string>
+    <string name="type_browse_native_scroll">Повзунки</string>
+    <string name="type_browse_native_vertical">Вертикальне переміщення</string>
+    <string name="type_browse_native_character">Символи</string>
+    <string name="type_browse_native_word">Слова</string>
+    <string name="type_browse_native_line">Рядки</string>
+    <string name="type_browse_native_paragraph">Абзаци</string>
+    <string name="type_browse_native_page">Сторінки</string>
+    <string name="type_browse_native_copy">Копіювання</string>
+    <string name="type_browse_native_media_volume">Гучність</string>
+    <string name="type_browse_native_rate">Швидкість мовлення</string>
+    <string name="type_browse_native_ocr">Сервіси розпізнавання та перекладу</string>
+    <string name="type_browse_native_window">Вікна</string>
+    <string name="type_browse_web_default">Стандартно</string>
+    <string name="type_browse_web_heading">Заголовки</string>
+    <string name="type_browse_web_link">Посилання</string>
+    <string name="type_browse_web_button">Кнопки</string>
+    <string name="type_browse_web_landmark">Орієнтири</string>
+    <string name="type_browse_web_edit">Редактори</string>
+    <string name="type_browse_web_focusable">Доступні для фокусування</string>
+    <string name="type_browse_web_control">Елементи керування</string>
+    <string name="type_browse_web_image">Зображення</string>
+    <string name="type_browse_web_checkbox">Прапорці</string>
+    <string name="type_browse_web_combo">Комбіновані списки</string>
+    <string name="type_browse_web_table">Заповнення форм</string>
+    <string name="type_browse_web_list">Списки</string>
+    <string name="type_browse_web_list_item">Елементи списку</string>
+    <string name="type_browse_web_scroll">Прокручування</string>
+    <string name="type_browse_web_view">Перегляд</string>
+    <string name="type_browse_web_character">Символи</string>
+    <string name="type_browse_web_word">Слова</string>
+    <string name="type_browse_web_line">Рядки</string>
+    <string name="type_browse_web_paragraph">Абзаци</string>
+    <string name="type_browse_web_page">Сторінки</string>
+    <string name="type_browse_web_copy">Копіювання</string>
+    <string name="type_browse_web_media_volume">Гучність</string>
+    <string name="type_browse_web_rate">Швидкість мовлення</string>
+    <string name="type_browse_web_ocr">Сервіси розпізнавання та перекладу</string>
+    <string name="type_browse_web_window">Вікна</string>
+    <string name="type_browse_add">Додати функцію</string>
+    <string name="type_browse_add_group">Додати власну групу</string>
+    <string name="type_browse_reset">Відновити стандартний порядок</string>
+    <string name="type_browse_edit">Редагувати групу</string>
+    <string name="type_browse_remove">Видалити</string>
+    <string name="type_browse_move_up">Перемістити вгору</string>
+    <string name="type_browse_move_down">Перемістити вниз</string>
+    <string name="type_browse_group_name">Назва групи</string>
+    <string name="type_browse_up_action">Дія вгору / попередня</string>
+    <string name="type_browse_down_action">Дія вниз / наступна</string>
+    <string name="type_browse_none">Без дії</string>
+    <string name="type_browse_unavailable">Функція недоступна</string>
+    <string name="type_browse_save_failed">Не вдалося зберегти типи навігації</string>
+    <string name="type_browse_empty">Немає ввімкнених функцій. Доступна стандартна навігація.</string>
+    <string name="type_browse_action_previous">%1$s: попередній</string>
+    <string name="type_browse_action_next">%1$s: наступний</string>
+    <string name="type_browse_action_decrease">%1$s: зменшити</string>
+    <string name="type_browse_action_increase">%1$s: збільшити</string>
+    <string name="type_browse_speech_volume">Гучність програми зчитування з екрана</string>
+    <string name="type_browse_rate_scale">Множник швидкості мовлення</string>
+    <string name="type_browse_engine">Перемкнути синтезатор мовлення</string>
+    <string name="type_browse_container">Перемкнути контейнер</string>
+    <string name="type_browse_group_details">%1$s\n%2$s: %3$s\n%4$s: %5$s</string>
+    <string name="type_browse_name_required">Введіть назву групи</string>
+    <string name="type_browse_confirm_reset">Відновити початковий список і видалити власні групи?</string>
+    <string name="type_browse_invalid_config">Збережена конфігурація навігації недійсна. Для редагування відновіть стандартні налаштування.</string>
+    <string name="type_browse_volume_value">%1$s: %2$s</string>
+    <string name="type_browse_unknown">Недоступно: %1$s</string>
+    <string name="type_browse_engine_previous">Попередній синтезатор мовлення</string>
+    <string name="type_browse_engine_next">Наступний синтезатор мовлення</string>
+    <string name="type_browse_action_copy">%1$s: копіювати</string>
+    <string name="type_browse_action_append">%1$s: додати до скопійованого</string>
+    <string name="type_browse_action_ocr">%1$s: розпізнати</string>
+    <string name="type_browse_action_translate">%1$s: перекласти</string>
+    <string name="type_browse_profile_changed">Конфігурацію змінено. Відредагуйте її знову.</string>
+    <string name="type_browse_settings">Налаштування навігації за типами</string>
+    <string name="type_browse_mode_native">Навігація у звичайному інтерфейсі</string>
+    <string name="type_browse_mode_web">Навігація на веб-сторінках</string>
+    <string name="type_browse_action_command">Інші функції</string>
+    <string name="type_browse_action_function">Функції навігації</string>
+    <string name="type_browse_action_disabled">Для цього напрямку дію не задано</string>
+    <string name="type_browse_engine_unavailable">Немає іншого доступного синтезатора мовлення</string>
+    <string name="type_browse_espeak">eSpeak</string>
+    <string name="type_browse_menu_target_label">%1$s: %2$s</string>
 </resources>

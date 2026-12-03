@@ -819,35 +819,35 @@
         <item>5</item>
     </string-array>
     <string-array name="web_type_title">
-        <item>Standardnavigation</item>
-        <item>Overskrifter</item>
-        <item>Links</item>
-        <item>Knapper</item>
+        <item>@string/type_browse_web_default</item>
+        <item>@string/type_browse_web_heading</item>
+        <item>@string/type_browse_web_link</item>
+        <item>@string/type_browse_web_button</item>
 
-        <item>Landmærker</item>
-        <item>Tekstfelter</item>
-        <item>Fokuserbare emner</item>
-        <item>Formularfelter</item>
-        <item>Billeder</item>
-        <item>Afkrydsningsfelter</item>
-        <item>Combo boxe</item>
-        <item>Struktur-navigation</item>
-        <item>Lister</item>
-        <item>Listeemner</item>
+        <item>@string/type_browse_web_landmark</item>
+        <item>@string/type_browse_web_edit</item>
+        <item>@string/type_browse_web_focusable</item>
+        <item>@string/type_browse_web_control</item>
+        <item>@string/type_browse_web_image</item>
+        <item>@string/type_browse_web_checkbox</item>
+        <item>@string/type_browse_web_combo</item>
+        <item>@string/type_browse_web_table</item>
+        <item>@string/type_browse_web_list</item>
+        <item>@string/type_browse_web_list_item</item>
 
-        <item>Rul</item>
-        <item>Objekt-navigation</item>
+        <item>@string/type_browse_web_scroll</item>
+        <item>@string/type_browse_web_view</item>
 
-        <item>Tegn</item>
-        <item>Ord</item>
-        <item>Linjer</item>
-        <item>Sætninger</item>
-        <item>Sider</item>
-        <item>Kopier og vedføj</item>
-        <item>Medielydstyrke</item>
-        <item>Talehastighed</item>
-        <item>OCR-genkendelse og oversættelse</item>
-        <item>Vinduer</item>
+        <item>@string/type_browse_web_character</item>
+        <item>@string/type_browse_web_word</item>
+        <item>@string/type_browse_web_line</item>
+        <item>@string/type_browse_web_paragraph</item>
+        <item>@string/type_browse_web_page</item>
+        <item>@string/type_browse_web_copy</item>
+        <item>@string/type_browse_web_media_volume</item>
+        <item>@string/type_browse_web_rate</item>
+        <item>@string/type_browse_web_ocr</item>
+        <item>@string/type_browse_web_window</item>
     </string-array>
     <string-array name="hot_key_help_items">
         <item>Ctrl+Piletast op: Flytter til det forrige emne.</item>
@@ -873,32 +873,32 @@
 
     </string-array>
     <string-array name="view_type_title">
-        <item>Standardnavigation</item>
-        <item>Mærker</item>
-        <item>Knapper</item>
-        <item>Tekstfelter</item>
+        <item>@string/type_browse_native_default</item>
+        <item>@string/type_browse_native_text</item>
+        <item>@string/type_browse_native_button</item>
+        <item>@string/type_browse_native_edit</item>
 
-        <item>Billeder</item>
-        <item>Afkrydsningsfelter</item>
-        <item>Statusindikatorer</item>
-        <item>Lister</item>
-        <item>Listemner</item>
-        <item>Fokuserbare emner </item>
-        <item>Formularfelter</item>
-        <item>Emner</item>
-        <item>Rul</item>
-        <item>Lodret navigering</item>
+        <item>@string/type_browse_native_image</item>
+        <item>@string/type_browse_native_checkbox</item>
+        <item>@string/type_browse_native_seek</item>
+        <item>@string/type_browse_native_list</item>
+        <item>@string/type_browse_native_list_item</item>
+        <item>@string/type_browse_native_focusable</item>
+        <item>@string/type_browse_native_clickable</item>
+        <item>@string/type_browse_native_node</item>
+        <item>@string/type_browse_native_scroll</item>
+        <item>@string/type_browse_native_vertical</item>
 
-        <item>Tegn</item>
-        <item>Ord</item>
-        <item>Linjer</item>
-        <item>Sætninger</item>
-        <item>Sider</item>
-        <item>Kopiér og vedføj</item>
-        <item>Medielydstyrke</item>
-        <item>Talehastighed</item>
-        <item>OCR-genkendelse og oversæt</item>
-        <item>Vinduer</item>
+        <item>@string/type_browse_native_character</item>
+        <item>@string/type_browse_native_word</item>
+        <item>@string/type_browse_native_line</item>
+        <item>@string/type_browse_native_paragraph</item>
+        <item>@string/type_browse_native_page</item>
+        <item>@string/type_browse_native_copy</item>
+        <item>@string/type_browse_native_media_volume</item>
+        <item>@string/type_browse_native_rate</item>
+        <item>@string/type_browse_native_ocr</item>
+        <item>@string/type_browse_native_window</item>
 
 
     </string-array>

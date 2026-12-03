@@ -82,7 +82,7 @@
     <string name="template_stream_volume_set">%1$s glasnoća %2$d</string>
     <string name="value_stream_master">Glavna</string>
     <string name="value_stream_voice_call">Poziv</string>
-    <string name="value_stream_system">Zvukovi sustava </string>
+    <string name="value_stream_system">Zvukovi sustava</string>
     <string name="value_stream_ring">Zvonjava</string>
     <string name="value_stream_music">Multimedija</string>
     <string name="value_stream_alarm">Alarm</string>
@@ -436,8 +436,8 @@
     <string name="use_text_format_first_title">Čitaj prvo tekst, kada se nalazi u načinu objašnjavanja:</string>
     <string name="use_text_format_char_number_title">Čitaj sastavljajuća slova kao jedno:</string>
 
-    <string name="lower_case_format">%s，Malo%s</string>
-    <string name="upper_case_format">%s，Veliko %s</string>
+    <string name="lower_case_format">%s, Malo%s</string>
+    <string name="upper_case_format">%s, Veliko %s</string>
     <string name="lower_case_format_number">%s, malo %sm od%d slova</string>
     <string name="upper_case_format_number">%s, veliko%s, od %d slova</string>
 
@@ -889,7 +889,7 @@
     <string name="game_mode_summary">Automatski se koristi za automatsko zaustavljanje istraživanja dodirom u aplikacijama</string>
     <string name="msg_backuped">Sigurnosna kopija je stvorena.</string>
     <string name="msg_items">%d stavaka</string>
-    <string name="msg_recognition_results">识别结果</string>
+    <string name="msg_recognition_results">Rezultati prepoznavanja</string>
     <string name="edit_mode">način uređivanja</string>
     <string name="use_dpad_key_title">Koristite kursorske tipke za kretanje između elemenata</string>
     <string name="ocr_engine_title">izaberite servis za prepoznavanje teksta</string>
@@ -983,7 +983,7 @@
     <string name="msg_sended">poslano</string>
     <string name="msg_add_error_has_lable">Ovaj čvor ima tekstualni opis, stoga ne treba dodavati oznaku</string>
     <string name="msg_label_added">opisano</string>
-    <string name="msg_lable_add_error">添加标签出错</string>
+    <string name="msg_lable_add_error">Pogreška pri dodavanju oznake</string>
     <string name="msg_clicked">kliknuto</string>
     <string name="msg_search_on_net">pretraga na internetu</string>
     <string name="msg_send_not_found">Nije pronađen gumb pošalji</string>
@@ -1012,7 +1012,7 @@
     <string name="use_single_tts_no">Koristit će se dvije govorne jedinice.</string>
     <string name="permission_title">Opis prava:</string>
     <string name="permission_msg">Pogledajte ugrađeno uputstvo za više detalja.</string>
-    <string name="check_permissions_msg">Kliknite dalje za davanje osnovnih prava, ili odustani za izlaz.。</string>
+    <string name="check_permissions_msg">Kliknite dalje za davanje osnovnih prava, ili odustani za izlaz.</string>
     <string name="next">Sljedeći korak</string>
     <string name="setup_setting_done">Podešavanje je gotovo.</string>
     <string name="setup_setting_done_msg"><![CDATA[možete postaviti općenite >ponovno pokrenuti čarobnjak za podešavanje.]]></string>
@@ -1176,14 +1176,11 @@
     <string name="use_accessibility_volume_fix_summary">Ako ne možete promijeniti glasnoću, ili se promjene prikazuju netočno, možete uključiti ovu opciju.</string>
     <string name="privacy">Politika privatnosti</string>
     <string name="show_download_title">Preuzmite Jieshuo</string>
-    <string name="version_msg">%s
-Veličina:%s
-Broj preuzimanja:%s</string>
+    <string name="version_msg">%s Veličina:%s Broj preuzimanja:%s</string>
     <string name="user_new_password">Nova lozinka (od 6 do 15 latiničnih slova):</string>
     <string name="repassword_title">Potvrdi lozinku:</string>
     <string name="msg_not_empty">Polje ne može biti prazno!</string>
-    <string name="msg_unknown_error">Dogodila se nepoznata pogreška. Molimo pokušajte ponovno ili kontaktirajte tehničku podršku.
-</string>
+    <string name="msg_unknown_error">Dogodila se nepoznata pogreška. Molimo pokušajte ponovno ili kontaktirajte tehničku podršku.</string>
     <string name="msg_timer_mode_pause">Tajmer je pauziran.</string>
     <string name="msg_timer_mode_resume">Tajmer je ponovno pokrenut.</string>
     <string name="msg_multi_touch_mode_enabled">Geste koje se izvode sa više prstiju su uključene.</string>
@@ -1222,8 +1219,7 @@ Broj preuzimanja:%s</string>
     <string name="down_volume_key_off_title">Držite pritisnutim gumb za smanjivanje glasnoće kada je zaslon zaključan</string>
     <string name="use_loop_move_space_title">Obavještavaj kada se fokuws vraća na početak</string>
     <string name="use_view_type_move_mode_title">Koristi novi način kretanja po tipu</string>
-    <string name="use_view_type_move_mode_summary">Ova opcija omogućuje pregledavanje zaslona po tipu. Podrazumjevano, Povlačenje prstom prema gore ili dolje prebacuje između tipova kretanja, dok povlačenje u lijevo ili desno izvode kretanje.
-Podrazumjevani tip premještava fokus na uobičajeni način.</string>
+    <string name="use_view_type_move_mode_summary">Ova opcija omogućuje pregledavanje zaslona po tipu. Podrazumjevano, Povlačenje prstom prema gore ili dolje prebacuje između tipova kretanja, dok povlačenje u lijevo ili desno izvode kretanje. Podrazumjevani tip premještava fokus na uobičajeni način.</string>
     <string name="app_hot_key_shortcut_title">Prečaci glasnoče za aplikacije</string>
     <string name="shared_cloud_label">Pošalji prilagođene oznake u oblak</string>
     <string name="use_more_node_title">detaljni način fokusa</string>
@@ -1248,7 +1244,7 @@ Podrazumjevani tip premještava fokus na uobičajeni način.</string>
     <string name="command_speak_light">Čitaj trenutnu svjetlinu zaslona</string>
     <string name="use_recording_stop_title">Utišaj Jieshuo prilikom snimanja zvuka</string>
     <string name="use_speak_call_time_title">Izgovaraj trajanje poziva pri završetku</string>
-    <string name="use_speak_call_time_summary">kontrolira izgovor trajanja poziva pri završetku (potrebna je dozvola za snimanje poziva)（需通话记录权限）</string>
+    <string name="use_speak_call_time_summary">kontrolira izgovor trajanja poziva pri završetku (potrebna je dozvola za snimanje poziva) (potrebna je dozvola za zapis poziva)</string>
     <string name="use_list_item_index_real_time_title">Čitaj indeks trenutne stavke prilikom listanja stavaka</string>
     <string name="add_favorites">dodaj u favorite</string>
     <string name="save_as_file">Spremi lokalno</string>
@@ -1513,14 +1509,14 @@ Podrazumjevani tip premještava fokus na uobičajeni način.</string>
     <string name="create_profiles_from_this">Stvori novi profil iz trenutnog profila</string>
     <string name="all_notification_count">%d obavijesti</string>
     <string name="command_speak_all_notification">Čitaj sve obavijesti</string>
-    <string name="msg_start_log">Dodirnite "OK" kako biste započeli zapisnik događaja. Ako imate problem prilikom korištenja, pošaljite ove zapisnike programeru</string>
+    <string name="msg_start_log">Dodirnite OK kako biste započeli zapisnik događaja. Ako imate problem prilikom korištenja, pošaljite ove zapisnike programeru</string>
     <string name="msg_loging">Zapisivanje događaja</string>
     <string name="emoji_speak_mode0">Neka govorna jedinica kontrolira</string>
     <string name="emoji_speak_mode1">neka kontrolira čitač zaslona</string>
     <string name="emoji_speak_mode2">Ne čitaj emoji</string>
     <string name="use_log_summary">Omogućavanjem ove opcije možete sakupljati informacije za otklanjanje grešaka, međutim to može smanjiti performanse</string>
-    <string name="stat_info">性能统计</string>
-    <string name="event_stat_info">共响应事件%d次，平均耗时%d毫秒。</string>
+    <string name="stat_info">Statistika izvedbe</string>
+    <string name="event_stat_info">Ukupno je obrađeno %d događaja, prosječno trajanje %d ms.</string>
     <string name="touch_stat_info">pregledano ukupno %d stavki, s prosječnim vremenom od %d MS.</string>
     <string name="hover_stat_info">Zaslon je dodirnut %d puta, s prosječnim vremenom od %d MS.</string>
     <string name="gesture_stat_info">Odgovoreno ukupno na %d gesti, u prosjećnom trajanju od %d MS.</string>
@@ -1551,14 +1547,7 @@ Podrazumjevani tip premještava fokus na uobičajeni način.</string>
     <string name="vr_camera">Asistent kamere proširene realnosti</string>
     <string name="language_setting_title">Postavke jezičnih podataka</string>
     <string name="vr_dialog_title">Važna informacija</string>
-    <string name="vr_dialog_message">Funkcija asistenta proširene realnosti treba se koristiti u paru sa vr naočalama i daljinskim. Ovu funkciju trebaju koristiti slabovidni korisnici kako bi im bila od koristi u pregledavanju okoline, kao što su to televizori, računala, knjige.
- Zbog velike točnosti i sporog odziva, ova funkcija nije pogodna za korištenje pri putovanju i šetnji.
- Upute za korištenje:
- Ako trebate gledati okolinu poput znakova autobusnih stanica, željezničkih stanica, prometnih znakova, itd uvjerite se da da koristite funkciju tek kada se uvjerite u sigurnost vaše okoline.
- Zaslon telefona je podijeljen na dva dijela. postavite lijevu stranu prema dolje u kvadratić vr oko. Koristite strelice na daljinskom kako biste prebacivali stavke pregleda, i pritisnite gumb u redu kako biste započeli identifikaciju.
- Koristite tipke za glasnoću vašeg telefona kako biste postavili razinu uvećanja.
- Zbog raznih tipa takvih uređaja na tržištu, neki od njih mogu blokirati kameru, što rezultira i zatamnjenom ili sumnjivom pogledu. Za preporuke možete kontaktirati tehničku podršku.
- Upozorenje: zloupotreba funkcije može završiti tragičnim ishodom.</string>
+    <string name="vr_dialog_message">Funkcija asistenta proširene realnosti treba se koristiti u paru sa vr naočalama i daljinskim. Ovu funkciju trebaju koristiti slabovidni korisnici kako bi im bila od koristi u pregledavanju okoline, kao što su to televizori, računala, knjige. Zbog velike točnosti i sporog odziva, ova funkcija nije pogodna za korištenje pri putovanju i šetnji. Upute za korištenje: Ako trebate gledati okolinu poput znakova autobusnih stanica, željezničkih stanica, prometnih znakova, itd uvjerite se da da koristite funkciju tek kada se uvjerite u sigurnost vaše okoline. Zaslon telefona je podijeljen na dva dijela. postavite lijevu stranu prema dolje u kvadratić vr oko. Koristite strelice na daljinskom kako biste prebacivali stavke pregleda, i pritisnite gumb u redu kako biste započeli identifikaciju. Koristite tipke za glasnoću vašeg telefona kako biste postavili razinu uvećanja. Zbog raznih tipa takvih uređaja na tržištu, neki od njih mogu blokirati kameru, što rezultira i zatamnjenom ili sumnjivom pogledu. Za preporuke možete kontaktirati tehničku podršku. Upozorenje: zloupotreba funkcije može završiti tragičnim ishodom.</string>
     <string name="vr_camera_ae">pregled</string>
     <string name="vr_camera_flash_on">Uključena bljeskalica</string>
     <string name="vr_camera_flash_off">Isključena bljeskalica</string>
@@ -1570,8 +1559,7 @@ Podrazumjevani tip premještava fokus na uobičajeni način.</string>
     <string name="do_not_prompt_again">Ne podsjećaj me ponovo</string>
     <string name="use_custom_language_title">Koristi prilagođene jezične pakete</string>
     <string name="msg_has_not_enabled">Jieshuo još nije uključen. program će raditi samo poslije uključenja odgovarajuće usluge pristupačnosti. Želite li uključiti Jieshuo sada? Takožer možete to učiniti poslije u postavkama pristupačnosti.</string>
-    <string name="msg_has_not_enabled_33">Upozorenje: ako koristite Android 13, poslije prvog pokretanja Jieshuo u postavkama pristupačnosti možete dobiti obavijest, da je ta akcija zablokirana iz sigurnosnih razloga. Poslije zatvaranja tog dijaloškog okvira, molimo otvorite dijaloški okvir informacija o aplikaciji Jieshuo, pritisnite u desnom gornjem kutu ekrana gumb više i izaberite stavku dozvoliti ograničene postavke. Poslije toga opet uključite Jieshuo u postavkama pristupačnosti.
-Ako koristite Android 13, ali niste dobili takvu obavijest, ignorirajte ovo upozorenje.</string>
+    <string name="msg_has_not_enabled_33">Upozorenje: ako koristite Android 13, poslije prvog pokretanja Jieshuo u postavkama pristupačnosti možete dobiti obavijest, da je ta akcija zablokirana iz sigurnosnih razloga. Poslije zatvaranja tog dijaloškog okvira, molimo otvorite dijaloški okvir informacija o aplikaciji Jieshuo, pritisnite u desnom gornjem kutu ekrana gumb više i izaberite stavku dozvoliti ograničene postavke. Poslije toga opet uključite Jieshuo u postavkama pristupačnosti. Ako koristite Android 13, ali niste dobili takvu obavijest, ignorirajte ovo upozorenje.</string>
     <string name="use_edit_hint_title">Uvijek izgovori sugestije poljima uređivanja</string>
     <string name="check_manage_files_permissions_title">Provjera dozvola za sustav datoteka</string>
     <string name="check_alarm_permissions_title">Provjera dozvola za alarm i obavijesti</string>
@@ -1758,53 +1746,7 @@ Ako koristite Android 13, ali niste dobili takvu obavijest, ignorirajte ovo upoz
     <string name="ocr_lang_ara">Arabski</string>
     <string name="use_virtual_screen_dim_background_title">Koristi tamnu pozadinu za virtualni zaslon</string>
     <string name="edit_ocr_lua_title">Uredi prilagođene Ocr dodatke</string>
-    <string name="ocr_lua_template">require "import"
-import "com.nirenr.talkman.ai.*"
---例子代码是帮助理解代码的伪代码，不能直接运行
-bs,listener=...--获取参数
-task(function(bs)
- function 识别函数(bs)
- --虚拟构成识别结果
- return {
- length=2,
- {
- t="例子代码是帮助理解代码的伪代码",
- x=0,
- y=300,
- w=1000,
- h=100,
- s=50
- },
- {
- t="不能直接运行",
- x=0,
- y=600,
- w=800,
- h=100,
- s=50
- }
- }
- end
-
- local ret=识别函数(bs)
- local rets=OcrResult.OcrItem[ret.length]--构建返回值数组
- for n=1,ret.length do
- --注意java与lua数组开始索引不同
- rets[n-1]=OcrResult.OcrItem(
- ret[n].t,--文字内容
- ret[n].x,--文字x坐标，距离屏幕左侧距离
- ret[n].y,--文字y坐标，距离屏幕顶部距离
- ret[n].w,--文字区域宽度
- ret[n].h,--文字区域高度
- ret[n].s--文字高度
- )
- end
- return OcrResult(rets)--返回结果到主线程
-end,
-bs,--将图片的byte数组传入线程
-function(rets)
- listener.onDone(rets)--在回调函数调用onDone通知读屏识别完成
-end)</string>
+    <string name="ocr_lua_template">require import import com.nirenr.talkman.ai.* --Primjer koda je pseudokod koji pomaže razumjeti kôd i ne može se izravno pokrenuti bs,listener=...--dohvaćanje parametara task(function(bs) function funkcija_prepoznavanja(bs) --virtualno sastavljanje rezultata prepoznavanja return { length=2, { t=Primjer koda je pseudokod koji pomaže razumjeti kôd, x=0, y=300, w=1000, h=100, s=50 }, { t=Ne može se izravno pokrenuti, x=0, y=600, w=800, h=100, s=50 } } end local ret=funkcija_prepoznavanja(bs) local rets=OcrResult.OcrItem[ret.length]--stvaranje polja povratnih vrijednosti for n=1,ret.length do --Java i Lua polja počinju s različitim indeksima rets[n-1]=OcrResult.OcrItem( ret[n].t,--sadržaj teksta ret[n].x,--koordinata x teksta, udaljenost od lijevog ruba zaslona ret[n].y,--koordinata y teksta, udaljenost od gornjeg ruba zaslona ret[n].w,--širina područja teksta ret[n].h,--visina područja teksta ret[n].s--visina teksta ) end return OcrResult(rets)--vrati rezultat glavnoj niti end, bs,--proslijedi polje bajtova slike niti function(rets) listener.onDone(rets)--pozovi onDone u povratnom pozivu da obavijestiš čitač zaslona o dovršenom prepoznavanju end)</string>
     <string name="accessibility_service_description2">Glavna usluga i pomočna su iste. Ne treba ih uključivati u istovremeno.</string>
     <string name="resume_on_screen_on_title">Ponovno uključi istraživanje dodirom ili govornu povratnu informaciju i istraživanje dodirom kada je zaslon uključen</string>
     <string name="resume_on_notification_show_title">Ponovno pokreni isttraživanje dodirom i govorne povratne informacije pri otvaranju područja obavijesti sa povlačenjem prsta prema dolje na zaslonu</string>
@@ -1855,7 +1797,7 @@ end)</string>
     <string name="auto_speak_blacklist_description">The content added to the blacklist will not be automatically spoken. This is used to filter out content that you do not want to be read during automatic message reading. Mogu se dodavati ključne riječi sa zvjezdicom za implementaciju jednostavnih izraza za poklapanje: • Ključna riječ* filtrira sadržaj sa ključnom riječi. • *ključna riječ koja završava ključnom riječi. • *ključna riječ* filtrira sadržaj koji sadrži ključnu riječ. • Ako nema zvjezdica, podrazumijeva se točno poklapanje.</string>
     <string name="notification_black_list_description">Obavijesti koji sadrže tekst sa crne liste neće biti čitane automatski, ali će se prikazivati u području obavijesti. Podržani su regularni izrazi. Ako je dodana samo jedna zvjezdica, niti jedna obavijest iz aplikacije neće biti pročitana.</string>
     <string name="notification_white_list_description">Obavijesti koje sadrže test sa bijele liste će uvijek automatski biti pročitane čak iako je onemogućeno čitanje obavijesti. REgularni izrazi su podržani. Ako je dodana samo jedna zvjezdica čitat će se sve obavijesti</string>
-    <string name="nodeinfo_long_clickable">Može se  pritisnuti dugo</string>
+    <string name="nodeinfo_long_clickable">Može se pritisnuti dugo</string>
     <string name="nodeinfo_not_long_click">Ne može biti pritisnuto dugo</string>
     <string name="nodeinfo_editable">za uređivanje</string>
     <string name="nodeinfo_not_edit">Nije za uređivanje</string>
@@ -1908,40 +1850,258 @@ end)</string>
     <string name="msg_gesture_disabled">Geste čitača ekrana su onemogućene</string>
     <string name="msg_gesture_enabled">Geste čitača paslona su ponovo omogućene</string>
     <string name="tts_low_latency_title">Način bržeg odaziva za govorne jedinice</string>
-    <string name="ocr_level_title">离线ocr精度</string>
-    <string name="use_ext_actions_gesture_title">在支持操作的焦点切换操作</string>
-    <string name="use_auto_view_type_title">自动切换浏览类型</string>
-    <string name="use_input_method_no_gesture_title">弹出输入法时暂停读屏手势</string>
-    <string name="command_grid_mode">网格模式</string>
-    <string name="resume_on_screen_off_title">当屏幕关闭时恢复反馈</string>
-    <string name="app_no_key_shortcut_title">不使用音量快捷键的应用</string>
-    <string name="sort_title">排序</string>
-    <string name="sort_name">按名称</string>
-    <string name="sort_time">按时间</string>
-    <string name="use_reverse_scroll_home_page_title">在桌面翻页时反转翻页方向</string>
-    <string name="all_description">全能识别</string>
-    <string name="checkbox_description">识别复选框</string>
-    <string name="msg_checkbox_not_found">没有未选中复选框</string>
-    <string name="cloud_backup_dict_title">备份词典</string>
-    <string name="cloud_backup_name_title">备份别名</string>
-    <string name="cloud_restore_dict_title">恢复词典</string>
-    <string name="cloud_restore_name_title">恢复别名</string>
-    <string name="msg_dict_backup_error">词典备份出错</string>
-    <string name="msg_dict_backup_done">词典备份完成</string>
-    <string name="msg_name_backup_error">别名备份出错</string>
-    <string name="msg_name_backup_done">别名备份完成</string>
-    <string name="msg_restore_dict_error">恢复词典出错</string>
-    <string name="msg_restore_dict_done">恢复词典完成</string>
-    <string name="msg_restore_name_error">恢复别名出错</string>
-    <string name="msg_restore_name_done">恢复别名完成</string>
-    <string name="use_effect_pro_title">精确控制超级音效的播放时间</string>
-    <string name="command_captcha_click_recognition">点选验证码识别</string>
-    <string name="command_ai_text_summarization">全文总结</string>
-    <string name="command_ai_grammar_correction">智能改错</string>
-    <string name="use_gesture_detection_title">在解说中处理手势</string>
-    <string name="touch_focus_time_out_title">触摸焦点延时</string>
-    <string name="typing_focus_time_out_title">输入法焦点延时</string>
-    <string name="navigation_gesture_width_title">单指全面屏手势触发范围</string>
-    <string name="double_tap_time_out_title">双击延时</string>
+    <string name="ocr_level_title">Točnost izvanmrežnog OCR-a</string>
+    <string name="use_ext_actions_gesture_title">Promijeni radnju pri promjeni fokusa na elementima koji podržavaju radnje</string>
+    <string name="use_auto_view_type_title">Automatski promijeni vrstu pregleda</string>
+    <string name="use_input_method_no_gesture_title">Pauziraj geste čitača zaslona kada se pojavi tipkovnica</string>
+    <string name="command_grid_mode">Mrežni način</string>
+    <string name="resume_on_screen_off_title">Nastavi s povratnim informacijama kada je zaslon isključen</string>
+    <string name="app_no_key_shortcut_title">Aplikacije koje ne koriste prečac tipki za glasnoću</string>
+    <string name="sort_title">Razvrstaj</string>
+    <string name="sort_name">Po nazivu</string>
+    <string name="sort_time">Po vremenu</string>
+    <string name="use_reverse_scroll_home_page_title">Obrni smjer listanja stranica na početnom zaslonu</string>
+    <string name="all_description">Svestrano prepoznavanje</string>
+    <string name="checkbox_description">Prepoznaj potvrdne okvire</string>
+    <string name="msg_checkbox_not_found">Nema neoznačenih potvrdnih okvira</string>
+    <string name="cloud_backup_dict_title">Sigurnosno kopiraj rječnik</string>
+    <string name="cloud_backup_name_title">Sigurnosno kopiraj nadimak</string>
+    <string name="cloud_restore_dict_title">Obnovi rječnik</string>
+    <string name="cloud_restore_name_title">Obnovi nadimak</string>
+    <string name="msg_dict_backup_error">Pogreška pri izradi sigurnosne kopije rječnika</string>
+    <string name="msg_dict_backup_done">Sigurnosna kopija rječnika dovršena</string>
+    <string name="msg_name_backup_error">Pogreška pri izradi sigurnosne kopije nadimka</string>
+    <string name="msg_name_backup_done">Sigurnosna kopija nadimka dovršena</string>
+    <string name="msg_restore_dict_error">Pogreška pri obnovi rječnika</string>
+    <string name="msg_restore_dict_done">Obnova rječnika dovršena</string>
+    <string name="msg_restore_name_error">Pogreška pri obnovi nadimka</string>
+    <string name="msg_restore_name_done">Obnova nadimka dovršena</string>
+    <string name="use_effect_pro_title">Precizno upravljaj vremenom reprodukcije superzvučnog efekta</string>
+    <string name="command_captcha_click_recognition">Prepoznavanje CAPTCHA provjerom odabira</string>
+    <string name="command_ai_text_summarization">Sažetak cijelog teksta</string>
+    <string name="command_ai_grammar_correction">Pametno ispravljanje pogrešaka</string>
+    <string name="use_gesture_detection_title">Obrađuj geste u čitaču zaslona</string>
+    <string name="touch_focus_time_out_title">Odgoda fokusa dodirom</string>
+    <string name="typing_focus_time_out_title">Odgoda dodira tipkovnice</string>
+    <string name="navigation_gesture_width_title">Područje aktivacije gesta jednim prstom na cijelom zaslonu</string>
+    <string name="double_tap_time_out_title">Odgoda dvostrukog dodira</string>
+    <string name="notification_in_interruption_filter_no_speak_title">Ne čitaj automatski obavijesti dok je uključen način Ne ometaj</string>
+    <string name="notification_in_media_playing_no_speak_title">Ne čitaj automatski obavijesti tijekom reprodukcije medija</string>
+    <string name="notification_in_timer_mode_no_speak_title">Ne čitaj automatski obavijesti dok radi mjerač vremena</string>
+    <string name="bind_email_title">Poveži adresu e-pošte</string>
+    <string name="send_verify_code_title">Pošalji kôd za potvrdu</string>
+    <string name="user_email_text">Adresa e-pošte</string>
+    <string name="user_code_text">Kod sa slike</string>
+    <string name="reset_password_title">Ponovno postavi lozinku</string>
+    <string name="msg_bind_email">Adresa e-pošte uspješno je povezana</string>
+    <string name="input_password">Unesite lozinku za potvrdu identiteta</string>
+    <!-- 界面标题与通用配置项 -->
+    <string name="ai_config_title">Postavke vanjskih AI usluga</string>
+    <string name="ai_config_use_custom_model">Koristi prilagođeni AI model</string>
+    <string name="action_test">Testiraj</string>
+    <string name="ai_test_success_format">Test uspješno završen za %.3f sekundi</string>
+    <string name="error_title_generic">Greška</string>
 
+    <!-- 动态表单标签 -->
+    <string name="label_base_url">Base url</string>
+    <string name="label_key">Ključ</string>
+    <string name="label_model">Model</string>
+    <string name="label_system_prompt">Sistemska uputa</string>
+    <string name="label_prompt">Upit</string>
+    <string name="label_extra_params">Extra Params(Json)</string>
+
+    <!-- 动态表单输入框提示 (Hint) -->
+    <string name="hint_base_url">Unesite adresu API-ja kompatibilnog s OpenAI-jem</string>
+    <string name="hint_key">Unesite API ključ</string>
+    <string name="hint_model">Unesite naziv modela</string>
+    <string name="hint_system_prompt">Unesite sistemsku uputu</string>
+    <string name="hint_prompt">Unesite upit</string>
+    <string name="hint_extra_params">Unesite dodatne parametre u JSON formatu</string>
+
+    <!-- 系统提示词 (System Definitions) -->
+    <string name="sys_def_voice_helper">Vi ste AI pomoćnik korisnika čitača zaslona. Odgovarajte sažeto, izravno i razgovorno u običnom tekstu. Ne upotrebljavajte Markdown (zvjezdice, ljestve ili oznake popisa) ni nepotrebne uljudne fraze.</string>
+    <string name="sys_def_trans">Vi ste pomoćnik za prevođenje za korisnike čitača zaslona. Ne upotrebljavajte Markdown, objašnjenja ni uvode. Vratite samo prijevod u običnom tekstu.</string>
+    <string name="sys_def_ocr_text">Vi ste pomoćnik za prepoznavanje teksta. Izvucite tekst sa slike i vratite ga strogo kao JSON bez Markdown oznaka bloka koda. Koordinate x i y te širina w i visina h moraju biti stvarne vrijednosti piksela slike, a ne postoci ili normalizirane vrijednosti. Primjer: [{\"text\":\"Recognized text\",\"x\":120,\"y\":450,\"w\":300,\"h\":60}]</string>
+    <string name="sys_def_recognition_edu">Vi ste pomoćnik za prepoznavanje ispitnih listova. Prepoznajte i organizirajte pitanja, ponuđene odgovore i tekst na slikama ispita prema redoslijedu čitanja. Ne koristite Markdown; omogućite jednostavnu navigaciju čitačem zaslona.</string>
+    <string name="sys_def_recognition_face">Vi ste pomoćnik za prepoznavanje osoba i lica. Ukratko opišite broj osoba, položaje, procijenjeni spol i dob, izraze lica i držanje. Koristite običan tekst bez složenih simbola.</string>
+    <string name="sys_def_voice_picture_description">Vi ste pomoćnik za opis slika slijepim korisnicima čitača zaslona. Opišite sliku što preciznije prema pitanju. Ne koristite Markdown.</string>
+    <string name="sys_def_image_to_text">Vi ste pomoćnik za opis slika. Sažmite glavni sadržaj u jednoj kratkoj i jasnoj rečenici bez Markdowna.</string>
+    <string name="sys_def_picture_description">Vi ste pomoćnik za detaljan opis slika. Temeljito opišite glavne motive, okolinu, boje, položaje i druge detalje. Prikažite opis logičnim redoslijedom kao običan tekst bez Markdowna.</string>
+    <string name="sys_def_recognition_icon">Vi ste pomoćnik za prepoznavanje ikona aplikacija i gumba. Prepoznajte ikone ili gumbe sučelja i navedite njihove funkcije i približne položaje na zaslonu. Koristite običan tekst bez Markdowna.</string>
+    <string name="sys_def_video_description">Vi ste pomoćnik za prepoznavanje videosadržaja. Analizirajte ključne kadrove, opišite glavne radnje, promjene scena i ključne vizualne elemente. Dajte povezan opis običnim tekstom bez Markdowna.</string>
+    <string name="sys_def_checkbox_description">Vi ste pomoćnik za prepoznavanje potvrdnih okvira. Pronađite okvire i njihove oznake na slici. Jasno navedite je li svaki okvir označen ili neoznačen uz pripadajući tekst. Koristite običan tekst.</string>
+    <string name="sys_def_all_description">Vi ste pomoćnik za sveobuhvatno vizualno prepoznavanje. Prepoznajte sve informacije na slici, uključujući motive, tekst, stanja ikona i raspored. Sažmite ih logičnim redoslijedom čitanja u običnom tekstu bez Markdowna.</string>
+    <string name="sys_def_ai_grammar_correction">Vi ste pomoćnik za ispravljanje teksta. Provjerite pravopis, gramatiku i interpunkciju ulaznog teksta te ispravite pogreške. Vratite samo ispravljeni običan tekst bez objašnjenja i Markdowna.</string>
+    <string name="sys_def_ai_text_summarization">Vi ste pomoćnik za sažimanje teksta. Izdvojite ključne točke u kratkom i jasnom običnom tekstu za brzo čitanje čitačem zaslona. Ne koristite Markdown ni oznake popisa.</string>
+
+    <!-- 默认提示词 (Prompt Definitions) -->
+    <string name="prompt_def_voice_helper"></string>
+    <string name="prompt_def_trans">Prevedite sljedeći sadržaj na hrvatski:</string>
+    <string name="prompt_def_ocr_text">Prepoznajte tekst na slici i vratite njegove koordinate, širinu i visinu prema stvarnim pikselnim dimenzijama izvorne slike.</string>
+    <string name="prompt_def_recognition_edu">Prepoznajte sadržaj ovog ispita.</string>
+    <string name="prompt_def_recognition_face">Prepoznajte osobe i lica na slici.</string>
+    <string name="prompt_def_voice_picture_description"></string>
+    <string name="prompt_def_image_to_text">Ukratko opišite ovu sliku.</string>
+    <string name="prompt_def_picture_description">Detaljno opišite ovu sliku.</string>
+    <string name="prompt_def_recognition_icon">Prepoznajte ikonu u jednoj rečenici. Ako nema ikone, ukratko opišite sliku i prepoznajte tekst.</string>
+    <string name="prompt_def_video_description">Prepoznajte i opišite sadržaj ovog videa.</string>
+    <string name="prompt_def_checkbox_description">Prepoznajte sve neoznačene potvrdne okvire. Vratite koordinate njihovih središta u apsolutnim pikselima i ukupne dimenzije slike. Strogo slijedite ovaj JSON format: {\n\"w\": image width, \"h\": image height,\n\"pts\": [[x1, y1], [x2, y2], ...]\n}\nVratite samo JSON bez objašnjenja ili dodatnog teksta.</string>
+    <string name="prompt_def_all_description">Uloga: stručnjak ste za automatizaciju mobilnih sučelja i analizu slika. Precizno analizirajte snimke zaslona, prepoznajte vrlo sitan tekst i funkcionalne ikone te izračunajte točne položaje u pikselima.\nZadatak: izvucite sve ključne elemente sučelja (tekst i ikone) sa snimke. Najprije odredite izvornu širinu image_width i visinu image_height u pikselima nakon eventualne promjene veličine, uz pogrešku najviše 5 piksela. Prepoznajte sav vidljiv tekst i funkcionalne ikone. Za svaki element izračunajte gornji lijevi kut x, y i dimenzije vizualnog okvira w, h u apsolutnim pikselima, ne relativnim ili normaliziranim vrijednostima. Za tekst postavite type na \"text\", za ikone poput Wi-Fi-ja, baterije i postavki na \"icon\". U content unesite tekst ili značenje ikone; za radio gumbe, potvrdne okvire i prekidače koristite \"[State]Značenje\", npr. \"[Unchecked]Zapamti lozinku\" ili \"[Selected]Omogući obavijesti\". Prazan element s prozirnom pozadinom bez kvačice ili točke je Unchecked; s kvačicom, točkom ili kontrastnom ispunom je Selected. Provjerite da x i y predstavljaju gornji lijevi kut s pogreškom do 5 piksela. Zanemarite ukrasne pozadine i zamućene nefunkcionalne elemente. Bez uvoda i objašnjenja; vratite strogo JSON za izravnu obradu skriptama. Primjer: {\n  \"image_width\": 768,\n  \"image_height\": 1692,\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"content\": \"Mobile data\",\n      \"x\": 508,\n      \"y\": 312,\n      \"w\": 120,\n      \"h\": 28\n    },\n    {\n      \"type\": \"icon\",\n      \"content\": \"Wi-Fi\",\n      \"x\": 94,\n      \"y\": 312,\n      \"w\": 40,\n      \"h\": 40\n    }\n  ]\n}</string>
+    <string name="prompt_def_ai_grammar_correction">Provjerite i ispravite pravopisne i gramatičke pogreške sljedećeg teksta:</string>
+    <string name="prompt_def_ai_text_summarization">Izdvojite ključne točke sljedećeg teksta:</string>
+
+    <!-- 界面标题与菜单 -->
+    <string name="audio_effect_title">Zvučni efekti</string>
+    <string name="menu_reset">Vrati zadane vrijednosti</string>
+    <string name="menu_copy_config">Kopiraj vrijednosti u međuspremnik</string>
+    <string name="menu_import_config">Uvezi vrijednosti iz međuspremnika</string>
+
+    <!-- 剪切板交互提示 -->
+    <string name="toast_standard_preset_cannot_copy">Standardnu zvučnu predpostavku nije moguće kopirati</string>
+    <string name="unknown_preset_name">Nepoznato</string>
+    <string name="toast_copy_success_format">Zvučna predpostavka %s kopirana je u međuspremnik.</string>
+    <string name="toast_copy_fail_format">Kopiranje nije uspjelo: %s</string>
+    <string name="toast_clipboard_empty">međuspremnik je prazan</string>
+    <string name="toast_clipboard_invalid">Nevaljan sadržaj međuspremnika</string>
+
+    <!-- 导入弹窗与结果提示 -->
+    <string name="import_dialog_title">Uvesti vrijednosti zvučne predpostavke?</string>
+    <string name="import_dialog_message_format">U međuspremniku je pronađena zvučna predpostavka:\n【%s】\n\n%s\n\nŽelite li je uvesti i primijeniti?</string>
+    <string name="toast_import_success_format">Zvučna predpostavka %s uspješno je uvezena.</string>
+    <string name="toast_import_apply_fail_format">Primjena uvezenih postavki nije uspjela: %s</string>
+    <string name="toast_import_fail">Uvoz nije uspio: format međuspremnika nije ispravan ili ne sadrži valjanu zvučnu predpostavku.</string>
+
+    <!-- 频段与增益显示格式 -->
+    <string name="freq_khz_format">%.0f kHz</string>
+    <string name="freq_hz_format">%.0f Hz</string>
+    <string name="freq_khz_spoken_format">%.0f kiloherca</string>
+    <string name="freq_hz_spoken_format">%.0f herca</string>
+    <string name="band_index_spoken_format">Broj %d</string>
+    <string name="band_name_format">Pojas %d</string>
+    <string name="band_label_format">Pojas %d</string>
+    <string name="gain_positive_format">+%.0f dB</string>
+    <string name="gain_negative_format">%.0f dB</string>
+    <string name="accessibility_gain_format">Pojačanje %s: %s</string>
+
+    <!-- 恢复默认弹窗与无障碍通知 -->
+    <string name="reset_dialog_title">Vrati zadane vrijednosti</string>
+    <string name="reset_dialog_message_format">Želite li vratiti zadane vrijednosti pojačanja svih frekvencijskih pojasa u %s?</string>
+    <string name="accessibility_reset_success">Trenutna predpostavka vraćena je na zadane vrijednosti.</string>
+
+    <!-- 复制与导入菜单 -->
+    <string name="select_all">Odaberi sve</string>
+    <string name="include_api_key">Kopiraj i API ključ</string>
+
+    <string name="toast_please_select_at_least_one">Odaberite barem jednu konfiguraciju funkcije</string>
+    <string name="toast_copy_success">AI konfiguracija kopirana je u međuspremnik.</string>
+
+    <string name="toast_no_valid_config_found">U međuspremniku nije pronađena valjana AI konfiguracija.</string>
+    <string name="toast_import_success_count">Uspješno uvezeno %d konfiguracija AI funkcija.</string>
+    <string name="toast_none_selected">Nije odabrana nijedna konfiguracija za uvoz.</string>
+    <string name="menu_restore_default">Vrati zadanu konfiguraciju</string>
+    <string name="restore_dialog_title">Odaberite stavke za vraćanje</string>
+    <string name="toast_restore_success">Uspješno vraćeno %d zadanih konfiguracija</string>
+    <string name="toast_restore_apply_fail_format">Pogreška pri vraćanju: %s</string>
+    <string name="toast_restore_none_selected">Nije odabrana nijedna stavka za vraćanje</string>
+    <string name="toast_no_valid_config">Nema valjanih postavki AI modela</string>
+    <string name="toast_ai_config_import_fail">Uvoz nije uspio: neispravan format međuspremnika ili nevaljana konfiguracija AI modela</string>
+    <string name="import_ai_config_dialog_title">Uvezi postavke AI modela</string>
+    <string name="use_two_finger_rotor_title">Gesta rotora dvama prstima</string>
+
+
+    <!-- Type navigation labels and customization. -->
+    <string name="type_browse_native_default">Podrazumjevano</string>
+    <string name="type_browse_native_text">Tekst</string>
+    <string name="type_browse_native_button">gumb</string>
+    <string name="type_browse_native_edit">Polje za uređivanje</string>
+    <string name="type_browse_native_image">Slika</string>
+    <string name="type_browse_native_checkbox">Potvrdni okvir</string>
+    <string name="type_browse_native_seek">Traka napredka</string>
+    <string name="type_browse_native_list">Popis</string>
+    <string name="type_browse_native_list_item">Stavka popisa</string>
+    <string name="type_browse_native_focusable">Element koji može biti fokusiran</string>
+    <string name="type_browse_native_clickable">Klikabilni element</string>
+    <string name="type_browse_native_node">Čvor</string>
+    <string name="type_browse_native_scroll">Klizač</string>
+    <string name="type_browse_native_vertical">Vertikalno kretanje</string>
+    <string name="type_browse_native_character">Znak</string>
+    <string name="type_browse_native_word">Riječ</string>
+    <string name="type_browse_native_line">Rečenica</string>
+    <string name="type_browse_native_paragraph">odlomak</string>
+    <string name="type_browse_native_page">Stranica</string>
+    <string name="type_browse_native_copy">Kopiraj</string>
+    <string name="type_browse_native_media_volume">Glasnoća</string>
+    <string name="type_browse_native_rate">Brzina govora</string>
+    <string name="type_browse_native_ocr">Sustav za prepoznavanje</string>
+    <string name="type_browse_native_window">Prozor</string>
+    <string name="type_browse_web_default">podrazumjevano</string>
+    <string name="type_browse_web_heading">naslov</string>
+    <string name="type_browse_web_link">Veza</string>
+    <string name="type_browse_web_button">gumb</string>
+    <string name="type_browse_web_landmark">Orijentir</string>
+    <string name="type_browse_web_edit">Polje za uređivanje</string>
+    <string name="type_browse_web_focusable">Fokusirano</string>
+    <string name="type_browse_web_control">Kontrola</string>
+    <string name="type_browse_web_image">Slika</string>
+    <string name="type_browse_web_checkbox">Potvrdni okvir</string>
+    <string name="type_browse_web_combo">Odabirni okvir</string>
+    <string name="type_browse_web_table">Oblik</string>
+    <string name="type_browse_web_list">Popis</string>
+    <string name="type_browse_web_list_item">Stavke popisa</string>
+    <string name="type_browse_web_scroll">listanje stavaka</string>
+    <string name="type_browse_web_view">pregled</string>
+    <string name="type_browse_web_character">Riječ</string>
+    <string name="type_browse_web_word">Znak</string>
+    <string name="type_browse_web_line">Rečenica</string>
+    <string name="type_browse_web_paragraph">odlomak</string>
+    <string name="type_browse_web_page">Stranica</string>
+    <string name="type_browse_web_copy">Kopiraj</string>
+    <string name="type_browse_web_media_volume">Glasnoća</string>
+    <string name="type_browse_web_rate">Brzina govora</string>
+    <string name="type_browse_web_ocr">Sustav za prepoznavanje</string>
+    <string name="type_browse_web_window">Prozor</string>
+    <string name="type_browse_add">Dodaj funkciju</string>
+    <string name="type_browse_add_group">Dodaj prilagođenu grupu</string>
+    <string name="type_browse_reset">Vrati zadani redoslijed</string>
+    <string name="type_browse_edit">Uredi grupu</string>
+    <string name="type_browse_remove">Ukloni</string>
+    <string name="type_browse_move_up">Pomakni gore</string>
+    <string name="type_browse_move_down">Pomakni dolje</string>
+    <string name="type_browse_group_name">Naziv grupe</string>
+    <string name="type_browse_up_action">Radnja gore / prethodna</string>
+    <string name="type_browse_down_action">Radnja dolje / sljedeća</string>
+    <string name="type_browse_none">Bez radnje</string>
+    <string name="type_browse_unavailable">Funkcija nije dostupna</string>
+    <string name="type_browse_save_failed">Nije moguće spremiti vrste navigacije</string>
+    <string name="type_browse_empty">Nema omogućenih funkcija. Dostupna je zadana navigacija.</string>
+    <string name="type_browse_action_previous">%1$s: prethodno</string>
+    <string name="type_browse_action_next">%1$s: sljedeće</string>
+    <string name="type_browse_action_decrease">%1$s: smanji</string>
+    <string name="type_browse_action_increase">%1$s: povećaj</string>
+    <string name="type_browse_speech_volume">Glasnoća čitača zaslona</string>
+    <string name="type_browse_rate_scale">Faktor brzine govora</string>
+    <string name="type_browse_engine">Promijeni govorni sintetizator</string>
+    <string name="type_browse_container">Promijeni spremnik</string>
+    <string name="type_browse_group_details">%1$s\n%2$s: %3$s\n%4$s: %5$s</string>
+    <string name="type_browse_name_required">Unesite naziv grupe</string>
+    <string name="type_browse_confirm_reset">Vratiti izvorni popis i ukloniti prilagođene grupe?</string>
+    <string name="type_browse_invalid_config">Spremljena konfiguracija navigacije nije valjana. Za uređivanje vratite zadane postavke.</string>
+    <string name="type_browse_volume_value">%1$s: %2$s</string>
+    <string name="type_browse_unknown">Nedostupno: %1$s</string>
+    <string name="type_browse_engine_previous">Prethodni govorni sintetizator</string>
+    <string name="type_browse_engine_next">Sljedeći govorni sintetizator</string>
+    <string name="type_browse_action_copy">%1$s: kopiraj</string>
+    <string name="type_browse_action_append">%1$s: dodaj kopiranom tekstu</string>
+    <string name="type_browse_action_ocr">%1$s: prepoznaj</string>
+    <string name="type_browse_action_translate">%1$s: prevedi</string>
+    <string name="type_browse_profile_changed">Konfiguracija je promijenjena. Uredite je ponovno.</string>
+    <string name="type_browse_settings">Postavke navigacije po vrstama</string>
+    <string name="type_browse_mode_native">Navigacija standardnim sučeljem</string>
+    <string name="type_browse_mode_web">Navigacija webom</string>
+    <string name="type_browse_action_command">Više funkcija</string>
+    <string name="type_browse_action_function">Funkcije navigacije</string>
+    <string name="type_browse_action_disabled">Za ovaj smjer nije postavljena radnja</string>
+    <string name="type_browse_engine_unavailable">Nema drugog dostupnog govornog sintetizatora</string>
+    <string name="type_browse_espeak">eSpeak</string>
+    <string name="type_browse_menu_target_label">%1$s: %2$s</string>
 </resources>

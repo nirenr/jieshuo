@@ -240,7 +240,7 @@
     <string name="use_left_right_title">Invert swiping gestures</string>
     <string name="use_list_item_index_title">Read the list item\'s index</string>
     <string name="use_left_right_summary">Controls whether the swipe gestures are inverted in the default gesture scheme. When they are inverted, left and right swipes navigate by items while up and down swipes execute the shortcut actions</string>
-    <string name="use_old_previous_title">使用传统的上一个焦点移动方式</string>
+    <string name="use_old_previous_title">Use the traditional previous-focus navigation method</string>
     <string name="baidu_tieba_title">Jieshuo Screenreader posting board</string>
     <string name="use_single_tts_title">Use a single TTS engine</string>
     <string name="use_auto_update_title">Automatically check for updates</string>
@@ -258,7 +258,7 @@
     <string name="key_shortcut_setting_title">Shortcut keys settings</string>
     <string name="gesture_title">Gesture scheme settings</string>
     <string name="use_single_tap_summary">Controls whether clicking only once on the element activates it.</string>
-    <string name="use_old_previous_summary">传统方式上一个焦点是下一个焦点的简单返回，取消后将使用新的上一个焦点方式，按照焦点层级返回，在一直向上浏览时更容易掌握内容所属关系</string>
+    <string name="use_old_previous_summary">The traditional previous-focus method simply reverses next-focus navigation. Turn this off to use the new previous-focus method, which moves back through the focus hierarchy and helps you understand how content is grouped when repeatedly navigating up.</string>
     <string name="use_headset_key_summary">Controls whether the headset key is used to control the screenreader. The short press of the key moves the focus to the next item, a medium-length press activates the element under the focus, and finally the long press of the key activates the voice assistant</string>
     <string name="list_view_settings_title">List reading settings</string>
     <string name="view_label_settings_title">Label reading settings</string>
@@ -416,7 +416,7 @@
     <string name="notification_black_list_summary">Notifications containing black-listed content will never be read, even if notification reading is enabled</string>
     <string name="notification_white_list_summary">Notifications containing white-listed content will always be read, even when notification reading is disabled</string>
     <string name="system_tts_volume_title">System TTS volume</string>
-    <string name="notification_select_title">要朗读的通知</string>
+    <string name="notification_select_title">Notifications to read aloud</string>
 
     <string name="message_disable_dim_screen">Please disable the curtain first</string>
     <string name="start_long_copy">List copying started</string>
@@ -438,16 +438,16 @@
     <string name="use_text_format_first_title">Read the text first when explaining</string>
     <string name="use_text_format_char_number_title">Read the index of a latin letter</string>
 
-    <string name="lower_case_format">%s，小写%s</string>
-    <string name="upper_case_format">%s，大写%s</string>
-    <string name="lower_case_format_number">%s，小写%s，第%d个字母</string>
-    <string name="upper_case_format_number">%s，大写%s，第%d个字母</string>
+    <string name="lower_case_format">%s, lowercase %s</string>
+    <string name="upper_case_format">%s, uppercase %s</string>
+    <string name="lower_case_format_number">%s, lowercase %s, letter %d</string>
+    <string name="upper_case_format_number">%s, uppercase %s, letter %d</string>
 
     <string name="lower_case_format2">%s</string>
     <string name="upper_case_format2">Capital %s</string>
     <string name="upper_case_format3">Capital %s</string>
-    <string name="lower_case_format_number2">%s，第%d个字母</string>
-    <string name="upper_case_format_number2">大写%s，第%d个字母</string>
+    <string name="lower_case_format_number2">%s, letter %d</string>
+    <string name="upper_case_format_number2">Uppercase %s, letter %d</string>
 
     <string name="use_slow_speed_title">Slow down speech while in character by character browsing mode</string>
     <string name="has_vip_summary_gesture">Customizing the up, down, left and right swipes is only available for users of the full version</string>
@@ -1033,7 +1033,7 @@ Progress bar
     <string name="use_single_tts_ok">Use a single TTS engine</string>
     <string name="use_single_tts_no">Use two TTS engines at the same time.</string>
     <string name="permission_title">Permission help</string>
-    <string name="permission_msg">读取电话状态 用于确定身份的唯一性提供个性化服务与账户认证， 用于监听电话状态为快速接听/拒绝电话等功能提供状态信息， 用于来电报号。\n  接听电话 在安卓8及更高系统提供快速接听/拒绝电话等功能。\n  拨打电话 在提取号码和语音报号中提供直接拨打功能。\n  位置信息 用于提供基于位置的个性化服务，如当地天气，当前位置及以后可能扩展的地图与导航服务。\n  相机 用于拍照和各种识别功能。\n  麦克风 语音助手，语音输入的录制音频。\n  通讯录 语音拨打电话和来电报号时基于人名的服务。\n  悬浮窗 显示菜单和黑屏模式的对话框和窗体。\n  创建桌面快捷方式 为扩展工具（轻应用）提供添加到桌面方便启动的功能。\n  应用内安装 用于自动升级。\n  网络访问，用户验证，图片识别，云端标签，语音识别 。\n  开机启动 为在重启后能第一时间提供服务。\n  防止手机休眠 在语音播报时阻止屏幕关闭。\n  禁用部分权限可能导致部分功能不能正常运行</string>
+    <string name="permission_msg">Read phone state: used to determine a unique identity, provide personalized services and account authentication, monitor call state for quick answer/reject functions, and announce incoming numbers.\nAnswer calls: provides quick answer/reject functions on Android 8 and later.\nMake calls: enables direct dialing when extracting or announcing phone numbers.\nLocation: provides location-based services, such as local weather, current location and possible future maps and navigation.\nCamera: taking photos and recognition functions.\nMicrophone: recording audio for the voice assistant and voice input.\nContacts: name-based services for voice dialing and announcing incoming calls.\nOverlay: displays menus, dialogs and windows in black-screen mode.\nCreate home-screen shortcuts: lets extension tools (lightweight apps) be added to the home screen for easy launch.\nInstall apps: automatic updates.\nNetwork access: user verification, image recognition, cloud labels and speech recognition.\nStart at boot: provides services immediately after reboot.\nPrevent sleep: prevents the screen from turning off during speech.\nDisabling some permissions may prevent some functions from working correctly.</string>
     <string name="check_permissions_msg">JieshuoScreenreader needs some basic permissions to work, for instance Storage permission is used to read sound schemes, extensions or any other external data from the device. Click on \"Next\" to continue and grant all required permissions, or click \"Cancel\" to exit the software</string>
     <string name="next">Next</string>
     <string name="setup_setting_done">The setup wizard is completed</string>
@@ -1139,7 +1139,7 @@ Progress bar
     <string name="select_granularity_mode">Select navigation type</string>
     <string name="web_type_move_title">Customize web page element navigation</string>
     <string name="view_type_move_title">Customize standard view element navigation</string>
-    <string name="notification_in_touch_no_speak_title">don\'t read notifications automatically while the finger is on the screen</string>
+    <string name="notification_in_touch_no_speak_title">Do not read notifications automatically while the finger is on the screen</string>
 
 
     <string name="use_keep_type_move_title">Remember the selected navigation type when changing windows</string>
@@ -1636,7 +1636,7 @@ Progress bar
     <string name="language_title">Custom translations</string>
     <string name="msg_download_error">Download error</string>
     <string name="buy_with_alipay">Buy with AliPay</string>
-    <string name="buy_with_unipay">使用银行卡跨境汇款购买会员（使用人民币支付，享受等同中国用户人民币付款优惠）</string>
+    <string name="buy_with_unipay">Purchase membership by cross-border bank transfer using a bank card (pay in CNY to receive the same CNY pricing benefit as users in China).</string>
     <string name="buy_with_paypal">Buy with PayPal</string>
     <string name="msg_change_custom_gesture">You cannot modify the default gestures scheme. Do you want to switch to the custom gestures scheme?</string>
     <string name="msg_import_strings">Importing this custom translation will either merge your changes with the imported version or overwrite them entirely. Before importing, you may export your current changes. What would you like to do</string>
@@ -1782,7 +1782,7 @@ Swipe down then up or up then down to switch navigation type in all views, and s
     <string name="use_virtual_screen_dim_background_title">Use a dark background for the Virtual Screen</string>
     <string name="edit_ocr_lua_title">Edit custom OCR extensions</string>
     <string name="ocr_lua_template"><![CDATA[require \"import\"\nimport \"com.nirenr.talkman.ai.*\"\n--例子代码是帮助理解代码的伪代码，不能直接运行\nbs,listener=...--获取参数\ntask(function(bs)\n  function 识别函数(bs)\n    --虚拟构成识别结果\n    return {\n      length=2,\n      {\n        t=\"例子代码是帮助理解代码的伪代码\",\n        x=0,\n        y=300,\n        w=1000,\n        h=100,\n        s=50\n      },\n      {\n        t=\"不能直接运行\",\n        x=0,\n        y=600,\n        w=800,\n        h=100,\n        s=50\n      }\n    }\n  end\n\n  local ret=识别函数(bs)\n  local rets=OcrResult.OcrItem[ret.length]--构建返回值数组\n  for n=1,ret.length do\n    --注意java与lua数组开始索引不同\n    rets[n-1]=OcrResult.OcrItem(\n    ret[n].t,--文字内容\n    ret[n].x,--文字x坐标，距离屏幕左侧距离\n    ret[n].y,--文字y坐标，距离屏幕顶部距离\n    ret[n].w,--文字区域宽度\n    ret[n].h,--文字区域高度\n    ret[n].s--文字高度\n    )\n  end\n  return OcrResult(rets)--返回结果到主线程\nend,\nbs,--将图片的byte数组传入线程\nfunction(rets)\n  listener.onDone(rets)--在回调函数调用onDone通知读屏识别完成\nend)]]></string>
-    <string name="accessibility_service_description2">解说辅助服务和主服务功能完全相同，主要用于部分会检测读屏服务名的场景，两个服务不需要同时开启。</string>
+    <string name="accessibility_service_description2">The Jieshuo helper service provides exactly the same functions as the main service. It is mainly intended for situations in which an app checks the screen reader service name. You do not need to enable both services at the same time.</string>
     <string name="resume_on_screen_on_title">Resume browse by touch or speech feedback and browse by touch when the screen is turned on</string>
     <string name="resume_on_notification_show_title">Resume browse by touch or speech feedback and browse by touch when opening the notification bar with a 1-finger down swipe from the top of the screen</string>
     <string name="resume_on_ringing_title">Resume browse by touch or speech feedback and browse by touch when a call is received</string>
@@ -1935,5 +1935,284 @@ If only one asterisk is added all notifications from the application will be rea
     <string name="typing_focus_time_out_title">Typing focus delay</string>
     <string name="navigation_gesture_width_title">One-finger system gesture trigger range</string>
     <string name="double_tap_time_out_title">Double-tap delay</string>
+    <string name="notification_in_interruption_filter_no_speak_title">Do not read notifications automatically when Do Not Disturb mode is active</string>
+    <string name="notification_in_media_playing_no_speak_title">Do not read notifications automatically while media is playing</string>
+    <string name="notification_in_timer_mode_no_speak_title">Do not read notifications automatically while a timer is running</string>
+    <string name="bind_email_title">Link email address</string>
+    <string name="send_verify_code_title">Send verification code</string>
+    <string name="user_email_text">Email address</string>
+    <string name="user_code_text">Verification code</string>
+    <string name="reset_password_title">Reset password</string>
+    <string name="msg_bind_email">Email address linked successfully</string>
+    <string name="input_password">Enter your password to verify your identity</string>
+    <!-- 界面标题与通用配置项 -->
+    <string name="ai_config_title">External AI services settings</string>
+    <string name="ai_config_use_custom_model">Use a custom AI model</string>
+    <string name="action_test">Test</string>
+    <string name="ai_test_success_format">Test completed successfully in %.3f seconds</string>
+    <string name="error_title_generic">An error occurred</string>
 
+    <!-- 动态表单标签 -->
+    <string name="label_base_url">Base URL</string>
+    <string name="label_key">Key</string>
+    <string name="label_model">Model</string>
+    <string name="label_system_prompt">System Prompt</string>
+    <string name="label_prompt">Prompt</string>
+    <string name="label_extra_params">Extra Parameters (Json)</string>
+
+    <!-- 动态表单输入框提示 (Hint) -->
+    <string name="hint_base_url">Enter the OpenAI-compatible API URL</string>
+    <string name="hint_key">Enter the API key</string>
+    <string name="hint_model">Enter the model name</string>
+    <string name="hint_system_prompt">Enter the system prompt</string>
+    <string name="hint_prompt">Enter the prompt</string>
+    <string name="hint_extra_params">Enter additional parameters in JSON format</string>
+
+    <!-- 系统提示词 (System Definitions) -->
+    <string name="sys_def_voice_helper">You are an AI assistant for users who rely on screen readers. Answer questions in concise, direct, conversational plain text. Do not use Markdown formatting (such as asterisks, hashtags, or bullet points), and avoid unnecessary pleasantries.</string>
+    <string name="sys_def_trans">You are a translation assistant for users who rely on screen readers. Do not use Markdown formatting or include any explanations or introductory remarks. Return only the translation in plain text.</string>
+    <string name="sys_def_ocr_text">You are a text recognition assistant. Extract the text from the image and return it strictly in JSON format, without Markdown code block markers. The coordinates x and y, as well as the width and height (w and h), must be the actual pixel values of the image, not percentages or normalized values. Example format: [{"text":"Recognized text","x":120,"y":450,"w":300,"h":60}]</string>
+    <string name="sys_def_recognition_edu">You are an exam paper recognition assistant. Identify and organize the questions, answer choices, and text in exam paper images. Arrange the content in reading order. Do not use Markdown formatting, and ensure the output is easy for screen reader users to navigate.</string>
+    <string name="sys_def_recognition_face">You are a person and face recognition assistant. Briefly describe the number of people in the image, their positions, estimated gender and age, facial expressions, and postures. Use plain text and avoid complex symbols.</string>
+    <string name="sys_def_voice_picture_description">You are an image description assistant for blind screen reader users. Describe the image as accurately as possible based on the question. Do not use Markdown formatting.</string>
+    <string name="sys_def_image_to_text">You are an image description assistant. Summarize the main content of the image in one concise, clear sentence. Do not use Markdown formatting.</string>
+    <string name="sys_def_picture_description">You are a detailed image description assistant. Describe the image thoroughly, covering the main subjects, surroundings, colors, positions, and other details. Present the description in a logical order using plain text. Do not use Markdown formatting.</string>
+    <string name="sys_def_recognition_icon">You are an app and button icon recognition assistant. Identify the icons or buttons in the interface and provide their function names and approximate positions on the screen. Use plain text without Markdown formatting.</string>
+    <string name="sys_def_video_description">You are a video content recognition assistant. Analyze the key frames of the video and describe the main actions, scene changes, and key visual elements. Provide a coherent description in plain text without Markdown formatting.</string>
+    <string name="sys_def_checkbox_description">You are a checkbox recognition assistant. Identify the checkboxes in the image and their corresponding labels. Clearly state whether each checkbox is unchecked or checked, along with its associated text. Use plain text.</string>
+    <string name="sys_def_all_description">You are a comprehensive visual recognition assistant. Identify all the information in the image, including subjects, text, icon states, and layout. Summarize the information in plain text in a logical reading order. Do not use Markdown formatting.</string>
+    <string name="sys_def_ai_grammar_correction">You are a text correction assistant. Check the input text for spelling, grammar, and punctuation errors, and correct them. Return only the corrected text in plain text, without any explanations or Markdown formatting.</string>
+    <string name="sys_def_ai_text_summarization">You are a text summarization assistant. Extract the key points from the input in concise, clear plain text to make it quick and easy for screen readers to read aloud. Do not use Markdown formatting or list markers.</string>
+
+    <!-- 默认提示词 (Prompt Definitions) -->
+    <string name="prompt_def_voice_helper"></string>
+    <string name="prompt_def_trans">Translate the following content into English:</string>
+    <string name="prompt_def_ocr_text">Recognize the text in the image and return its coordinates and width and height based on the actual pixel dimensions of the original image.</string>
+    <string name="prompt_def_recognition_edu">Recognize the content of this exam paper.</string>
+    <string name="prompt_def_recognition_face">Identify the people and faces in the image.</string>
+    <string name="prompt_def_voice_picture_description"></string>
+    <string name="prompt_def_image_to_text">Describe this image briefly</string>
+    <string name="prompt_def_picture_description">Describe this image in detail.</string>
+    <string name="prompt_def_recognition_icon">Identify the icon in one sentence. If the image does not contain an icon, briefly describe the image and recognize any text.</string>
+    <string name="prompt_def_video_description">Identify and describe the content of this video.</string>
+    <string name="prompt_def_checkbox_description">Identify all unchecked checkboxes in the image. Return their center-point coordinates in absolute pixels, along with the overall image dimensions. Strictly follow the JSON format below:
+{
+"w": image width, "h": image height,
+"pts": [[x1, y1], [x2, y2], ...]
+}
+Important: Return only the JSON, without any explanations or additional text.</string>
+    <string name="prompt_def_all_description">Role definition: You are an expert in mobile UI automation and image analysis. You specialize in accurately analyzing smartphone screenshots, identifying very small text and various functional icons, and calculating their precise positions in pixel-level coordinates.
+
+Task description: Analyze the provided smartphone screenshot and extract all key UI elements, including text and icons.
+
+Determine image dimensions: First, determine the original pixel width (image_width) and height (image_height) of the image after any scaling or resizing. The margin of error must be within 5 pixels.
+
+Element extraction: Scan the image and identify all visible text and functional icons.
+
+Precise positioning: Calculate the top-left coordinates (x, y) and visual bounding box dimensions (w, h) for each element. All values must use absolute pixel coordinates, not normalized or relative values.
+
+Attribute classification: Set type to "text" for text elements and "icon" for icons (such as Wi-Fi, battery, and settings).
+
+Content (core requirement):
+For ordinary text: Enter the text content directly.
+For icons: Enter the function or meaning they represent (such as "Wi-Fi").
+For radio buttons, checkboxes, and switches: Use the format "[State]Component meaning". For example, "[Unchecked]Remember password" or "[Selected]Enable notifications".
+
+State determination: If a button or checkbox is empty, has a transparent background, and contains no check mark or dot, consider it "Unchecked". If it contains a check mark, dot, or visibly contrasting fill color, consider it "Selected".
+
+Mandatory requirements:
+
+Coordinate accuracy: Carefully verify the coordinates to ensure that x and y represent the top-left corner of each element. The margin of error must be within 5 pixels.
+
+Exclusions: Ignore purely decorative backgrounds and blurred elements that have no functional purpose.
+
+Output format: Do not include any introductory remarks or explanatory text. The response must strictly follow the JSON format below so that it can be parsed directly by scripts.
+
+Example output:
+
+{
+  "image_width": 768,
+  "image_height": 1692,
+  "elements": [
+    {
+      "type": "text",
+      "content": "Mobile data",
+      "x": 508,
+      "y": 312,
+      "w": 120,
+      "h": 28
+    },
+    {
+      "type": "icon",
+      "content": "Wi-Fi",
+      "x": 94,
+      "y": 312,
+      "w": 40,
+      "h": 40
+    }
+  ]
+}</string>
+    <string name="prompt_def_ai_grammar_correction">Check and correct the spelling and grammatical errors in the following text:</string>
+    <string name="prompt_def_ai_text_summarization">Extract the key points from the following text:</string>
+
+    <!-- 界面标题与菜单 -->
+    <string name="audio_effect_title">Audio effects</string>
+    <string name="menu_reset">Restore defaults</string>
+    <string name="menu_copy_config">Copy values to clipboard</string>
+    <string name="menu_import_config">Import values from clipboard</string>
+
+    <!-- 剪切板交互提示 -->
+    <string name="toast_standard_preset_cannot_copy">The Normal audio preset cannot be copied</string>
+    <string name="unknown_preset_name">Unknown</string>
+    <string name="toast_copy_success_format">%s audio preset copied to clipboard.</string>
+    <string name="toast_copy_fail_format">Failed to copy: %s</string>
+    <string name="toast_clipboard_empty">Clipboard is empty</string>
+    <string name="toast_clipboard_invalid">Invalid clipboard content</string>
+
+    <!-- 导入弹窗与结果提示 -->
+    <string name="import_dialog_title">Import audio preset values?</string>
+    <string name="import_dialog_message_format">An audio preset was found in the clipboard:
+【%s】
+
+%s
+
+Do you want to import and apply this preset?</string>
+    <string name="toast_import_success_format">%s audio preset imported successfully.</string>
+    <string name="toast_import_apply_fail_format">Failed to apply imported settings: %s</string>
+    <string name="toast_import_fail">Import failed: The clipboard format is incorrect or does not contain a valid audio preset.</string>
+
+    <!-- 频段与增益显示格式 -->
+    <string name="freq_khz_format">%.0f kHz</string>
+    <string name="freq_hz_format">%.0f Hz</string>
+    <string name="freq_khz_spoken_format">%.0f kilohertz</string>
+    <string name="freq_hz_spoken_format">%.0f hertz</string>
+    <string name="band_index_spoken_format">Number %d</string>
+    <string name="band_name_format">Band %d</string>
+    <string name="band_label_format">Band %d</string>
+    <string name="gain_positive_format">+%.0f dB</string>
+    <string name="gain_negative_format">%.0f dB</string>
+    <string name="accessibility_gain_format">%s gain: %s</string>
+
+    <!-- 恢复默认弹窗与无障碍通知 -->
+    <string name="reset_dialog_title">Restore defaults</string>
+    <string name="reset_dialog_message_format">Are you sure you want to restore the gain values for each frequency band in %s to their defaults?</string>
+    <string name="accessibility_reset_success">The current preset has been restored to its default values.</string>
+
+    <!-- 复制与导入菜单 -->
+    <string name="select_all">Select all</string>
+    <string name="include_api_key">Also copy API key</string>
+
+    <string name="toast_please_select_at_least_one">Please select at least one feature configuration</string>
+    <string name="toast_copy_success">AI configuration copied to clipboard.</string>
+
+    <string name="toast_no_valid_config_found">No valid AI configuration found in the clipboard.</string>
+    <string name="toast_import_success_count">Successfully imported %d AI feature configurations.</string>
+    <string name="toast_none_selected">No configurations selected for import.</string>
+    <string name="menu_restore_default">Restore default configuration</string>
+    <string name="restore_dialog_title">Select items to restore to defaults</string>
+    <string name="toast_restore_success">Successfully restored %d default configurations</string>
+    <string name="toast_restore_apply_fail_format">Failed to restore defaults: %s</string>
+    <string name="toast_restore_none_selected">No items selected to restore</string>
+    <string name="toast_no_valid_config">No valid AI model settings</string>
+    <string name="toast_ai_config_import_fail">Import failed: the clipboard format is incorrect or does not contain a valid AI model configuration</string>
+    <string name="import_ai_config_dialog_title">Import AI model settings</string>
+    <string name="use_two_finger_rotor_title">Two-finger rotor gesture</string>
+
+
+
+    <!-- Type navigation labels and customization. -->
+    <string name="type_browse_native_default">Default</string>
+    <string name="type_browse_native_text">Labels</string>
+    <string name="type_browse_native_button">Buttons</string>
+    <string name="type_browse_native_edit">Text boxes</string>
+    <string name="type_browse_native_image">Images</string>
+    <string name="type_browse_native_checkbox">Check boxes</string>
+    <string name="type_browse_native_seek">Progress bars</string>
+    <string name="type_browse_native_list">Lists</string>
+    <string name="type_browse_native_list_item">List items</string>
+    <string name="type_browse_native_focusable">Focusable elements</string>
+    <string name="type_browse_native_clickable">Clickable elements</string>
+    <string name="type_browse_native_node">Nodes</string>
+    <string name="type_browse_native_scroll">Scrolling mode</string>
+    <string name="type_browse_native_vertical">Vertical navigation</string>
+    <string name="type_browse_native_character">Characters</string>
+    <string name="type_browse_native_word">Words</string>
+    <string name="type_browse_native_line">Sentences</string>
+    <string name="type_browse_native_paragraph">Paragraphs</string>
+    <string name="type_browse_native_page">Pages</string>
+    <string name="type_browse_native_copy">Copying mode</string>
+    <string name="type_browse_native_media_volume">Media volume</string>
+    <string name="type_browse_native_rate">TTS rate</string>
+    <string name="type_browse_native_ocr">OCr and translation</string>
+    <string name="type_browse_native_window">Screen areas</string>
+    <string name="type_browse_web_default">Default</string>
+    <string name="type_browse_web_heading">Headings</string>
+    <string name="type_browse_web_link">Links</string>
+    <string name="type_browse_web_button">Buttons</string>
+    <string name="type_browse_web_landmark">Landmarks</string>
+    <string name="type_browse_web_edit">Text boxes</string>
+    <string name="type_browse_web_focusable">Focusable elements</string>
+    <string name="type_browse_web_control">Controls</string>
+    <string name="type_browse_web_image">Images</string>
+    <string name="type_browse_web_checkbox">Check boxes</string>
+    <string name="type_browse_web_combo">Combo boxes</string>
+    <string name="type_browse_web_table">Forms</string>
+    <string name="type_browse_web_list">Lists</string>
+    <string name="type_browse_web_list_item">List items</string>
+    <string name="type_browse_web_scroll">Scrolling mode</string>
+    <string name="type_browse_web_view">Views</string>
+    <string name="type_browse_web_character">Characters</string>
+    <string name="type_browse_web_word">Words</string>
+    <string name="type_browse_web_line">Sentences</string>
+    <string name="type_browse_web_paragraph">Paragraphs</string>
+    <string name="type_browse_web_page">Pages</string>
+    <string name="type_browse_web_copy">Copying mode</string>
+    <string name="type_browse_web_media_volume">Media volume</string>
+    <string name="type_browse_web_rate">TTS rate</string>
+    <string name="type_browse_web_ocr">OCr and translation</string>
+    <string name="type_browse_web_window">Screen areas</string>
+    <string name="type_browse_add">Add function</string>
+    <string name="type_browse_add_group">Add custom group</string>
+    <string name="type_browse_reset">Restore default order</string>
+    <string name="type_browse_edit">Edit group</string>
+    <string name="type_browse_remove">Remove</string>
+    <string name="type_browse_move_up">Move up</string>
+    <string name="type_browse_move_down">Move down</string>
+    <string name="type_browse_group_name">Group name</string>
+    <string name="type_browse_up_action">Up / previous action</string>
+    <string name="type_browse_down_action">Down / next action</string>
+    <string name="type_browse_none">No action</string>
+    <string name="type_browse_unavailable">Function unavailable</string>
+    <string name="type_browse_save_failed">Unable to save navigation types</string>
+    <string name="type_browse_empty">No enabled functions. Default navigation is available.</string>
+    <string name="type_browse_action_previous">%1$s: previous</string>
+    <string name="type_browse_action_next">%1$s: next</string>
+    <string name="type_browse_action_decrease">%1$s: decrease</string>
+    <string name="type_browse_action_increase">%1$s: increase</string>
+    <string name="type_browse_speech_volume">Screen reader volume</string>
+    <string name="type_browse_rate_scale">Speech rate multiplier</string>
+    <string name="type_browse_engine">Switch speech engine</string>
+    <string name="type_browse_container">Switch container</string>
+    <string name="type_browse_group_details">%1$s\n%2$s: %3$s\n%4$s: %5$s</string>
+    <string name="type_browse_name_required">Enter a group name</string>
+    <string name="type_browse_confirm_reset">Restore the original list and remove custom groups?</string>
+    <string name="type_browse_invalid_config">The saved navigation configuration is invalid. Restore defaults to edit it.</string>
+    <string name="type_browse_volume_value">%1$s: %2$s</string>
+    <string name="type_browse_unknown">Unavailable: %1$s</string>
+    <string name="type_browse_engine_previous">Previous speech engine</string>
+    <string name="type_browse_engine_next">Next speech engine</string>
+    <string name="type_browse_action_copy">%1$s: copy</string>
+    <string name="type_browse_action_append">%1$s: append copy</string>
+    <string name="type_browse_action_ocr">%1$s: recognize</string>
+    <string name="type_browse_action_translate">%1$s: translate</string>
+    <string name="type_browse_profile_changed">The configuration changed. Please edit again.</string>
+    <string name="type_browse_settings">Type navigation settings</string>
+    <string name="type_browse_mode_native">Standard view navigation</string>
+    <string name="type_browse_mode_web">Web navigation</string>
+    <string name="type_browse_action_command">More functions</string>
+    <string name="type_browse_action_function">Navigation functions</string>
+    <string name="type_browse_action_disabled">This direction has no action</string>
+    <string name="type_browse_engine_unavailable">No other available speech engine</string>
+    <string name="type_browse_espeak">eSpeak</string>
+    <string name="type_browse_menu_target_label">%1$s: %2$s</string>
 </resources>

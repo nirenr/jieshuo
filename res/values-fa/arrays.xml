@@ -812,35 +812,35 @@
         <item>5</item>
     </string-array>
     <string-array name="web_type_title">
-        <item>پیشفرض</item>
-        <item>عنوان</item>
-        <item>پیوند</item>
-        <item>دگمه</item>
+        <item>@string/type_browse_web_default</item>
+        <item>@string/type_browse_web_heading</item>
+        <item>@string/type_browse_web_link</item>
+        <item>@string/type_browse_web_button</item>
 
-        <item>بخش</item>
-        <item>کادر ویرایش</item>
-        <item>عنصر قابل کلیک</item>
-        <item>کنترل</item>
-        <item>گرافیک</item>
-        <item>کادر علامت‌زدنی</item>
-        <item>جعبه کشویی</item>
-        <item>فیلد</item>
-        <item>لیست</item>
-        <item>مورد</item>
+        <item>@string/type_browse_web_landmark</item>
+        <item>@string/type_browse_web_edit</item>
+        <item>@string/type_browse_web_focusable</item>
+        <item>@string/type_browse_web_control</item>
+        <item>@string/type_browse_web_image</item>
+        <item>@string/type_browse_web_checkbox</item>
+        <item>@string/type_browse_web_combo</item>
+        <item>@string/type_browse_web_table</item>
+        <item>@string/type_browse_web_list</item>
+        <item>@string/type_browse_web_list_item</item>
 
-        <item>پیمایش</item>
-        <item>نما</item>
+        <item>@string/type_browse_web_scroll</item>
+        <item>@string/type_browse_web_view</item>
 
-        <item>حرف</item>
-        <item>کلمه</item>
-        <item>خط</item>
-        <item>پاراگراف</item>
-        <item>صفحه</item>
-        <item>کپی</item>
-        <item>میزان صدا</item>
-        <item>سرعت گفتار</item>
-        <item>خواننده نوری</item>
-        <item>پنجره</item>
+        <item>@string/type_browse_web_character</item>
+        <item>@string/type_browse_web_word</item>
+        <item>@string/type_browse_web_line</item>
+        <item>@string/type_browse_web_paragraph</item>
+        <item>@string/type_browse_web_page</item>
+        <item>@string/type_browse_web_copy</item>
+        <item>@string/type_browse_web_media_volume</item>
+        <item>@string/type_browse_web_rate</item>
+        <item>@string/type_browse_web_ocr</item>
+        <item>@string/type_browse_web_window</item>
     </string-array>
 
     <string-array name="hot_key_help_items">
@@ -867,33 +867,33 @@
 
     </string-array>
     <string-array name="view_type_title">
-        <item>پیشفرض</item>
-        <item>متن</item>
-        <item>دگمه</item>
-        <item>کادر ویرایش</item>
+        <item>@string/type_browse_native_default</item>
+        <item>@string/type_browse_native_text</item>
+        <item>@string/type_browse_native_button</item>
+        <item>@string/type_browse_native_edit</item>
 
-        <item>عکس</item>
-        <item>کادر علامت‌زدنی</item>
-        <item>نوار پیشرفت</item>
-        <item>لیست</item>
-        <item>مورد</item>
-        <item>عنصر قابل فوکوس</item>
-        <item>عنصر قابل کلیک</item>
-        <item>گره</item>
-        <item>اِسلایدِر</item>
-        <item>حرکت عمودی</item>
+        <item>@string/type_browse_native_image</item>
+        <item>@string/type_browse_native_checkbox</item>
+        <item>@string/type_browse_native_seek</item>
+        <item>@string/type_browse_native_list</item>
+        <item>@string/type_browse_native_list_item</item>
+        <item>@string/type_browse_native_focusable</item>
+        <item>@string/type_browse_native_clickable</item>
+        <item>@string/type_browse_native_node</item>
+        <item>@string/type_browse_native_scroll</item>
+        <item>@string/type_browse_native_vertical</item>
 
 
-        <item>حرف</item>
-        <item>کلمه</item>
-        <item>خط</item>
-        <item>پاراگراف</item>
-        <item>صفحه</item>
-        <item>کپی</item>
-        <item>میزان صدا</item>
-        <item>سرعت گفتار</item>
-        <item>خواننده نوری</item>
-        <item>پنجره</item>
+        <item>@string/type_browse_native_character</item>
+        <item>@string/type_browse_native_word</item>
+        <item>@string/type_browse_native_line</item>
+        <item>@string/type_browse_native_paragraph</item>
+        <item>@string/type_browse_native_page</item>
+        <item>@string/type_browse_native_copy</item>
+        <item>@string/type_browse_native_media_volume</item>
+        <item>@string/type_browse_native_rate</item>
+        <item>@string/type_browse_native_ocr</item>
+        <item>@string/type_browse_native_window</item>
 
     </string-array>
 

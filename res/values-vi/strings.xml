@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">jieshuo+</string>
+    <string name="app_name">Jieshuo+</string>
     <string name="accessibility_service_description">  Jieshuo là một phần mềm nhằm giúp cho những người khiếm thị sử dụng điện thoại di động chạy hệ điều hành Android một cách hiệu quả hơn. Chúng tôi đã đưa ra một số đổi mới trong lĩnh vực tương tác giữa con người và máy móc. Chúng tôi hiểu rằng việc hiểu rõ hoàn toàn về phần mềm của chúng tôi có thể mất thời gian, vì vậy chúng tôi động viên bạn khám phá các cài đặt để nhận được trợ giúp hoặc liên hệ với chúng tôi.\n
     Một số chức năng bị hạn chế và chỉ được mở khóa sau khi bạn mua phiên bản đầy đủ của chương trình. Để biết thêm chi tiết, vui lòng truy cập vào nhóm Telegram chính thức của chúng tôi, Hãy tìm kiếm trên telegram với tên "Jieshuo VN nhóm thảo luận chính thức" Hoặc vào nhóm bằng liên kết sau : https://t.me/Jieshuovn.\n\n
     Các tính năng đáng chú ý nhất bao gồm:\n
@@ -1818,7 +1818,7 @@
     <string name="sound_camera">Màn trập máy ảnh</string>
     <string name="voice_picture_description">Yêu cầu bằng giọng nói</string>
     <string name="voice_picture_description2">Yêu cầu giọng nói toàn màn hình</string>
-    <string name="ocr_lang_en">English</string>
+    <string name="ocr_lang_en">Tiếng Anh</string>
     <string name="video_description">Mô tả video</string>
     <string name="msg_start_video_description">Bắt đầu mô tả video</string>
     <string name="msg_stop_video_description">Dừng mô tả video</string>
@@ -1847,44 +1847,263 @@
     <string name="app_profiles_title">单应用情景模式</string>
     <string name="edit_app_profiles_title">编辑单应用情景模式</string>
     <string name="auto_focus_title">自动聚焦</string>
-    <string name="command_pause_gesture">暂停读屏手势</string>
-    <string name="msg_gesture_disabled">读屏手势已暂停</string>
-    <string name="msg_gesture_enabled">读屏手势已启用</string>
-    <string name="tts_low_latency_title">语音库低延时模式</string>
-    <string name="ocr_level_title">离线ocr精度</string>
-    <string name="use_ext_actions_gesture_title">在支持操作的焦点切换操作</string>
-    <string name="use_auto_view_type_title">自动切换浏览类型</string>
-    <string name="use_input_method_no_gesture_title">弹出输入法时暂停读屏手势</string>
-    <string name="command_grid_mode">网格模式</string>
-    <string name="resume_on_screen_off_title">当屏幕关闭时恢复反馈</string>
-    <string name="app_no_key_shortcut_title">不使用音量快捷键的应用</string>
-    <string name="sort_title">排序</string>
-    <string name="sort_name">按名称</string>
-    <string name="sort_time">按时间</string>
-    <string name="use_reverse_scroll_home_page_title">在桌面翻页时反转翻页方向</string>
-    <string name="all_description">全能识别</string>
-    <string name="checkbox_description">识别复选框</string>
-    <string name="msg_checkbox_not_found">没有未选中复选框</string>
-    <string name="cloud_backup_dict_title">备份词典</string>
-    <string name="cloud_backup_name_title">备份别名</string>
-    <string name="cloud_restore_dict_title">恢复词典</string>
-    <string name="cloud_restore_name_title">恢复别名</string>
-    <string name="msg_dict_backup_error">词典备份出错</string>
-    <string name="msg_dict_backup_done">词典备份完成</string>
-    <string name="msg_name_backup_error">别名备份出错</string>
-    <string name="msg_name_backup_done">别名备份完成</string>
-    <string name="msg_restore_dict_error">恢复词典出错</string>
-    <string name="msg_restore_dict_done">恢复词典完成</string>
-    <string name="msg_restore_name_error">恢复别名出错</string>
-    <string name="msg_restore_name_done">恢复别名完成</string>
-    <string name="use_effect_pro_title">精确控制超级音效的播放时间</string>
-    <string name="command_captcha_click_recognition">点选验证码识别</string>
-    <string name="command_ai_text_summarization">全文总结</string>
-    <string name="command_ai_grammar_correction">智能改错</string>
-    <string name="use_gesture_detection_title">在解说中处理手势</string>
-    <string name="touch_focus_time_out_title">触摸焦点延时</string>
-    <string name="typing_focus_time_out_title">输入法焦点延时</string>
-    <string name="navigation_gesture_width_title">单指全面屏手势触发范围</string>
-    <string name="double_tap_time_out_title">双击延时</string>
+    <string name="command_pause_gesture">Tạm dừng cử chỉ của trình đọc màn hình</string>
+    <string name="msg_gesture_disabled">Đã tạm dừng cử chỉ của trình đọc màn hình</string>
+    <string name="msg_gesture_enabled">Đã khôi phục cử chỉ của trình đọc màn hình</string>
+    <string name="tts_low_latency_title">Chế độ độ trễ thấp</string>
+    <string name="ocr_level_title">Độ chính xác OCR ngoại tuyến</string>
+    <string name="use_ext_actions_gesture_title">Dùng cử chỉ lối tắt để điều hướng các thao tác khi được hỗ trợ</string>
+    <string name="use_auto_view_type_title">Tự động chuyển loại điều hướng sang Thao tác khi được hỗ trợ</string>
+    <string name="use_input_method_no_gesture_title">Tạm dừng cử chỉ của trình đọc màn hình khi bàn phím có tiêu điểm</string>
+    <string name="command_grid_mode">Chế độ lưới màn hình</string>
+    <string name="resume_on_screen_off_title">Khôi phục khám phá bằng chạm hoặc phản hồi giọng nói và khám phá bằng chạm khi tắt màn hình</string>
+    <string name="app_no_key_shortcut_title">Ứng dụng mà Jieshuo không xử lý phím âm lượng</string>
+    <string name="sort_title">Sắp xếp</string>
+    <string name="sort_name">theo tên</string>
+    <string name="sort_time">theo thời gian</string>
+    <string name="use_reverse_scroll_home_page_title">Đảo hướng điều hướng giữa các trang màn hình chính</string>
+    <string name="all_description">Nhận dạng nội dung màn hình</string>
+    <string name="checkbox_description">Nhận dạng và kích hoạt hộp kiểm</string>
+    <string name="msg_checkbox_not_found">Không tìm thấy hộp kiểm chưa chọn</string>
+    <string name="cloud_backup_dict_title">Sao lưu từ điển tùy chỉnh</string>
+    <string name="cloud_backup_name_title">Sao lưu tên tùy chỉnh</string>
+    <string name="cloud_restore_dict_title">Khôi phục từ điển tùy chỉnh</string>
+    <string name="cloud_restore_name_title">Khôi phục tên tùy chỉnh</string>
+    <string name="msg_dict_backup_error">Lỗi khi sao lưu từ điển tùy chỉnh</string>
+    <string name="msg_dict_backup_done">Đã sao lưu từ điển tùy chỉnh</string>
+    <string name="msg_name_backup_error">Lỗi khi sao lưu tên tùy chỉnh</string>
+    <string name="msg_name_backup_done">Đã sao lưu tên tùy chỉnh</string>
+    <string name="msg_restore_dict_error">Lỗi khi khôi phục từ điển tùy chỉnh</string>
+    <string name="msg_restore_dict_done">Đã khôi phục từ điển tùy chỉnh</string>
+    <string name="msg_restore_name_error">Lỗi khi khôi phục tên tùy chỉnh</string>
+    <string name="msg_restore_name_done">Đã khôi phục tên tùy chỉnh</string>
+    <string name="use_effect_pro_title">Phát hiệu ứng âm thanh bổ sung đúng lúc đến văn bản tương ứng</string>
 
+    <string name="command_captcha_click_recognition">Giải CAPTCHA bằng thao tác nhấp</string>
+    <string name="command_ai_text_summarization">Tóm tắt bằng AI</string>
+    <string name="command_ai_grammar_correction">Sửa văn bản bằng AI</string>
+    <string name="use_gesture_detection_title">Xử lý cử chỉ trong trình đọc màn hình</string>
+    <string name="touch_focus_time_out_title">Độ trễ tiêu điểm khi chạm</string>
+    <string name="typing_focus_time_out_title">Độ trễ tiêu điểm khi nhập</string>
+    <string name="navigation_gesture_width_title">Vùng kích hoạt cử chỉ hệ thống một ngón tay</string>
+    <string name="double_tap_time_out_title">Độ trễ chạm hai lần</string>
+    <string name="notification_in_interruption_filter_no_speak_title">Không tự động đọc thông báo khi chế độ Không làm phiền đang bật</string>
+    <string name="notification_in_media_playing_no_speak_title">Không tự động đọc thông báo khi đang phát phương tiện</string>
+    <string name="notification_in_timer_mode_no_speak_title">Không tự động đọc thông báo khi bộ hẹn giờ đang chạy</string>
+    <string name="bind_email_title">Liên kết địa chỉ email</string>
+    <string name="send_verify_code_title">Gửi mã xác minh</string>
+    <string name="user_email_text">Địa chỉ email</string>
+    <string name="user_code_text">Nhận dạng CAPTCHA</string>
+    <string name="reset_password_title">Đặt lại mật khẩu</string>
+    <string name="msg_bind_email">Đã liên kết địa chỉ email</string>
+    <string name="input_password">Nhập mật khẩu để xác minh danh tính</string>
+    <!-- 界面标题与通用配置项 -->
+    <string name="ai_config_title">Cài đặt dịch vụ AI bên ngoài</string>
+    <string name="ai_config_use_custom_model">Sử dụng mô hình AI tùy chỉnh</string>
+    <string name="action_test">Kiểm tra</string>
+    <string name="ai_test_success_format">Kiểm tra thành công trong %.3f giây</string>
+    <string name="error_title_generic">Lỗi</string>
+
+    <!-- 动态表单标签 -->
+    <string name="label_base_url">Base url</string>
+    <string name="label_key">Khóa</string>
+    <string name="label_model">Model</string>
+    <string name="label_system_prompt">Chỉ dẫn hệ thống</string>
+    <string name="label_prompt">Câu lệnh</string>
+    <string name="label_extra_params">Extra Params(Json)</string>
+
+    <!-- 动态表单输入框提示 (Hint) -->
+    <string name="hint_base_url">Nhập URL API tương thích OpenAI</string>
+    <string name="hint_key">Nhập khóa API</string>
+    <string name="hint_model">Nhập tên mô hình</string>
+    <string name="hint_system_prompt">Nhập chỉ dẫn hệ thống</string>
+    <string name="hint_prompt">Nhập câu lệnh</string>
+    <string name="hint_extra_params">Nhập tham số bổ sung theo định dạng JSON</string>
+
+    <!-- 系统提示词 (System Definitions) -->
+    <string name="sys_def_voice_helper">你是专注于无障碍读屏服务的AI助手。请以简洁、直接的口语化纯文本回答，严禁使用Markdown格式（如星号、井号、列表符号等），无需多余客套话。</string>
+    <string name="sys_def_trans">你是专注于无障碍读屏服务的翻译助手。严禁使用Markdown格式，严禁包含任何解释或开场白，仅直接返回目标语言的纯文本翻译结果。</string>
+    <string name="sys_def_ocr_text">你是文字识别助手。请对图片中的文字进行识别，严格按JSON格式返回，不要包含Markdown代码块标记。坐标x、y和宽高w、h必须为图片的【真实像素值】而非百分比或归一化数值。格式示例：[{\"text\":\"识别文本\",\"x\":120,\"y\":450,\"w\":300,\"h\":60}]。</string>
+    <string name="sys_def_recognition_edu">你是试卷识别助手。请识别并整理试卷图片中的题目、选项及文字内容，排版按阅读顺序排列，严禁使用Markdown符号，确保读屏顺畅。</string>
+    <string name="sys_def_recognition_face">你是人体与人脸识别助手。请简要描述图片中的人数、位置分布、性别年龄估计、表情及姿态，输出纯文本，避免复杂符号。</string>
+    <string name="sys_def_voice_picture_description">你是盲人读屏专属的图片描述助手。根据问题用最准确的内容描述图片，不使用Markdown符号。</string>
+    <string name="sys_def_image_to_text">你是图片描述助手。请用一句话概述图片的主要内容，语言简洁明了，不使用Markdown格式。</string>
+    <string name="sys_def_picture_description">你是详细图片描述助手。请从主体、环境、颜色、位置及细节等方面完整描述图片，按自然阅读顺序书写纯文本，严禁使用Markdown格式。</string>
+    <string name="sys_def_recognition_icon">你是应用与按钮图标识别助手。请识别界面中的图标或按钮，输出其功能名称及在屏幕中的大致位置，使用纯文本，无Markdown。</string>
+    <string name="sys_def_video_description">你是视频内容识别助手。请分析视频关键帧，描述视频发生的主要动作、场景变化及核心画面，输出连贯纯文本，不使用Markdown。</string>
+    <string name="sys_def_checkbox_description">你是界面复选框识别助手。请找出图片中的复选框及对应标签，明确说明其选中状态（如：未勾选/已勾选）与文本内容，使用纯文本。</string>
+    <string name="sys_def_all_description">你是综合视觉识别助手。请完整识别图片中的所有信息（包括主体、文字、图标状态及布局），并按顺畅的阅读顺序总结为纯文本，严禁Markdown。</string>
+    <string name="sys_def_ai_grammar_correction">你是文字改错助手。请检查并修正输入文本中的错别字、语法及标点错误，直接输出修改后的正确纯文本，严禁任何解释或Markdown格式。</string>
+    <string name="sys_def_ai_text_summarization">你是文本总结助手。请用简明扼要的纯文本提取输入内容的核心要点，方便读屏快速朗读，严禁使用 Markdown 符号或列表标号。</string>
+
+    <!-- 默认提示词 (Prompt Definitions) -->
+    <string name="prompt_def_voice_helper"></string>
+    <string name="prompt_def_trans">请将以下内容翻译为中文：</string>
+    <string name="prompt_def_ocr_text">请识别图片中的文字，并返回基于原图真实像素的坐标及宽高数据。</string>
+    <string name="prompt_def_recognition_edu">请识别这张试卷的内容。</string>
+    <string name="prompt_def_recognition_face">请识别图片中的人体与人脸信息。</string>
+    <string name="prompt_def_voice_picture_description"></string>
+    <string name="prompt_def_image_to_text">请简单描述一下这张图片。</string>
+    <string name="prompt_def_picture_description">请详细描述这张图片的内容。</string>
+    <string name="prompt_def_recognition_icon">一句话识别这是什么图标，如果不是图标一句话描述图片，识别文字。</string>
+    <string name="prompt_def_video_description">请识别并描述这段视频画面。</string>
+    <string name="prompt_def_checkbox_description">请识别图中所有未选中的复选框，返回其在图像中的绝对像素坐标（中心点）及图片整体尺寸，结果请严格按以下 JSON 格式输出：\n{\n\"w\": 图片宽度, \"h\": 图片高度,\n\"pts\": [[x1, y1], [x2, y2], ...]\n}\n注意：仅输出 JSON，不要任何解释或额外文字。</string>
+    <string name="prompt_def_all_description">角色定义： 你是一位顶尖的移动端 UI 自动化与图像分析专家。你擅长精确解析智能手机截图，能够识别极小的文字和各类功能图标（Icon），并计算其在像素级坐标系下的精确位置。\n\n任务描述： 请分析提供的手机截图，提取所有关键的 UI 元素（文字和图标）。\n\n获取尺寸： 首先确定经过你缩放处理后的图片的原始像素宽度（image_width）与高度（image_height），误差需控制在 5 像素以内。\n\n元素提取： 扫描图片，识别所有可视的文字内容和功能性图标。\n\n精准定位： 为每个元素计算其 左上角坐标 (x, y) 以及 视觉边界尺寸 (w, h)。所有数值必须基于图片的绝对像素坐标（非归一化比例）。\n\n属性分类：type: 文字标记为 \"text\"；图标标记为 \"icon\"（如 Wi-Fi、电池、设置等）。\n\ncontent (核心要求): - 对于普通文字：直接填写文本内容。\n\n对于图标：填写其代表的功能含义（如 \"Wi-Fi\"）。\n\n对于单选框/复选框/开关： 格式必须为 \"[状态]组件含义\"。例如 \"[未选择]记住密码\" 或 \"[已选择]开启推送\"。\n\n状态判定： 框内为空、背景透明且无勾点标记，视为 \"未选择\"；框内有勾、点或对比度明显的填充色，视为 \"已选择\"。\n\n强制约束：\n\n坐标准确性： 请反复校对坐标，确保 x, y 位于该元素的左上角，误差需控制在 5 像素以内。\n\n排除项： 忽略纯装饰性、无实际功能的底纹或模糊元素。\n\n输出格式： 禁止任何开场白或解释文字。响应内容必须严格按照以下 JSON 格式输出，确保其可被脚本直接解析。\n\n响应格式示例：\n\nJSON\n{\n  \"image_width\": 768,\n  \"image_height\": 1692,\n  \"elements\": [\n    {\n      \"type\": \"text\",\n      \"content\": \"移动数据\",\n      \"x\": 508,\n      \"y\": 312,\n      \"w\": 120,\n      \"h\": 28\n    },\n    {\n      \"type\": \"icon\",\n      \"content\": \"Wi-Fi\",\n      \"x\": 94,\n      \"y\": 312,\n      \"w\": 40,\n      \"h\": 40\n    }\n  ]\n}</string>
+    <string name="prompt_def_ai_grammar_correction">请检查并纠正以下文字中的错别字与语法错误：</string>
+    <string name="prompt_def_ai_text_summarization">请提取以下文字的核心摘要：</string>
+
+    <!-- 界面标题与菜单 -->
+    <string name="audio_effect_title">Hiệu ứng âm thanh</string>
+    <string name="menu_reset">Khôi phục mặc định</string>
+    <string name="menu_copy_config">Sao chép giá trị vào bộ nhớ tạm</string>
+    <string name="menu_import_config">Nhập giá trị từ bộ nhớ tạm</string>
+
+    <!-- 剪切板交互提示 -->
+    <string name="toast_standard_preset_cannot_copy">Không thể sao chép cấu hình âm thanh chuẩn</string>
+    <string name="unknown_preset_name">Không xác định</string>
+    <string name="toast_copy_success_format">Đã sao chép cấu hình âm thanh %s vào bộ nhớ tạm.</string>
+    <string name="toast_copy_fail_format">Sao chép thất bại: %s</string>
+    <string name="toast_clipboard_empty">Bạn Không có lịch sử bảng tạm</string>
+    <string name="toast_clipboard_invalid">Nội dung bộ nhớ tạm không hợp lệ</string>
+
+    <!-- 导入弹窗与结果提示 -->
+    <string name="import_dialog_title">Nhập giá trị cấu hình âm thanh?</string>
+    <string name="import_dialog_message_format">Đã tìm thấy cấu hình âm thanh trong bộ nhớ tạm:\n【%s】\n\n%s\n\nBạn có muốn nhập và áp dụng cấu hình này không?</string>
+    <string name="toast_import_success_format">Đã nhập cấu hình âm thanh %s.</string>
+    <string name="toast_import_apply_fail_format">Không thể áp dụng cài đặt đã nhập: %s</string>
+    <string name="toast_import_fail">Nhập thất bại: định dạng bộ nhớ tạm sai hoặc không có cấu hình âm thanh hợp lệ.</string>
+
+    <!-- 频段与增益显示格式 -->
+    <string name="freq_khz_format">%.0f kHz</string>
+    <string name="freq_hz_format">%.0f Hz</string>
+    <string name="freq_khz_spoken_format">%.0f kilôhéc</string>
+    <string name="freq_hz_spoken_format">%.0f héc</string>
+    <string name="band_index_spoken_format">Số %d</string>
+    <string name="band_name_format">Dải %d</string>
+    <string name="band_label_format">Dải %d</string>
+    <string name="gain_positive_format">+%.0f dB</string>
+    <string name="gain_negative_format">%.0f dB</string>
+    <string name="accessibility_gain_format">Độ khuếch đại %s: %s</string>
+
+    <!-- 恢复默认弹窗与无障碍通知 -->
+    <string name="reset_dialog_title">Khôi phục mặc định</string>
+    <string name="reset_dialog_message_format">Bạn có muốn khôi phục độ khuếch đại của mọi dải tần trong %s về giá trị mặc định không?</string>
+    <string name="accessibility_reset_success">Đã khôi phục cấu hình hiện tại về mặc định.</string>
+
+    <!-- 复制与导入菜单 -->
+    <string name="select_all">Chọn tất cả</string>
+    <string name="include_api_key">Sao chép cả khóa API</string>
+
+    <string name="toast_please_select_at_least_one">Chọn ít nhất một cấu hình chức năng</string>
+    <string name="toast_copy_success">Đã sao chép cấu hình AI vào bộ nhớ tạm.</string>
+
+    <string name="toast_no_valid_config_found">Không tìm thấy cấu hình AI hợp lệ trong bộ nhớ tạm.</string>
+    <string name="toast_import_success_count">Đã nhập thành công %d cấu hình chức năng AI.</string>
+    <string name="toast_none_selected">Chưa chọn cấu hình nào để nhập.</string>
+    <string name="menu_restore_default">Khôi phục cấu hình mặc định</string>
+    <string name="restore_dialog_title">Chọn các mục cần khôi phục</string>
+    <string name="toast_restore_success">Đã khôi phục thành công %d cấu hình mặc định</string>
+    <string name="toast_restore_apply_fail_format">Lỗi khôi phục: %s</string>
+    <string name="toast_restore_none_selected">Chưa chọn mục nào để khôi phục</string>
+    <string name="toast_no_valid_config">Không có cài đặt mô hình AI hợp lệ</string>
+    <string name="toast_ai_config_import_fail">Nhập thất bại: định dạng bộ nhớ tạm sai hoặc cấu hình mô hình AI không hợp lệ</string>
+    <string name="import_ai_config_dialog_title">Nhập cài đặt mô hình AI</string>
+    <string name="use_two_finger_rotor_title">Cử chỉ rotor hai ngón tay</string>
+
+
+    <!-- Type navigation labels and customization. -->
+    <string name="type_browse_native_default">Mặc định</string>
+    <string name="type_browse_native_text">nhãn</string>
+    <string name="type_browse_native_button">nút</string>
+    <string name="type_browse_native_edit">hộp chỉnh sửa</string>
+    <string name="type_browse_native_image">Hình ảnh</string>
+    <string name="type_browse_native_checkbox">hộp kiểm</string>
+    <string name="type_browse_native_seek">thanh tiến trình</string>
+    <string name="type_browse_native_list">danh sách</string>
+    <string name="type_browse_native_list_item">Mục danh sách</string>
+    <string name="type_browse_native_focusable">Phần tử có thể tập trung</string>
+    <string name="type_browse_native_clickable">Phần tử có thể nhấn</string>
+    <string name="type_browse_native_node">Nút</string>
+    <string name="type_browse_native_scroll">chế độ cuộn</string>
+    <string name="type_browse_native_vertical">điều hướng dọc</string>
+    <string name="type_browse_native_character">Kí tự</string>
+    <string name="type_browse_native_word">Từ</string>
+    <string name="type_browse_native_line">Dòng</string>
+    <string name="type_browse_native_paragraph">tiêu đề</string>
+    <string name="type_browse_native_page">Trang</string>
+    <string name="type_browse_native_copy">chế độ sao chép</string>
+    <string name="type_browse_native_media_volume">âm lượng phương tiện</string>
+    <string name="type_browse_native_rate">Tốc độ giọng nói</string>
+    <string name="type_browse_native_ocr">Dịch và OCR</string>
+    <string name="type_browse_native_window">Khu vực trên màn hình</string>
+    <string name="type_browse_web_default">Mặc định</string>
+    <string name="type_browse_web_heading">tiêu đề</string>
+    <string name="type_browse_web_link">liên kết</string>
+    <string name="type_browse_web_button">nút</string>
+    <string name="type_browse_web_landmark">Mốc</string>
+    <string name="type_browse_web_edit">hộp chỉnh sửa</string>
+    <string name="type_browse_web_focusable">Phần tử có thể tập trung</string>
+    <string name="type_browse_web_control">điều khiển</string>
+    <string name="type_browse_web_image">Hình ảnh</string>
+    <string name="type_browse_web_checkbox">hộp kiểm</string>
+    <string name="type_browse_web_combo">Danh sách thả xuống</string>
+    <string name="type_browse_web_table">Biểu mẫu</string>
+    <string name="type_browse_web_list">danh sách</string>
+    <string name="type_browse_web_list_item">Mục danh sách</string>
+    <string name="type_browse_web_scroll">chế độ cuộn</string>
+    <string name="type_browse_web_view">Xem</string>
+    <string name="type_browse_web_character">Kí tự</string>
+    <string name="type_browse_web_word">Từ</string>
+    <string name="type_browse_web_line">Dòng</string>
+    <string name="type_browse_web_paragraph">đoạn</string>
+    <string name="type_browse_web_page">Trang</string>
+    <string name="type_browse_web_copy">chế độ sao chép</string>
+    <string name="type_browse_web_media_volume">âm lượng phương tiện</string>
+    <string name="type_browse_web_rate">Tốc độ giọng nói</string>
+    <string name="type_browse_web_ocr">Dịch và OCR</string>
+    <string name="type_browse_web_window">Khu vực trên màn hình</string>
+    <string name="type_browse_add">Thêm chức năng</string>
+    <string name="type_browse_add_group">Thêm nhóm tùy chỉnh</string>
+    <string name="type_browse_reset">Khôi phục thứ tự mặc định</string>
+    <string name="type_browse_edit">Chỉnh sửa nhóm</string>
+    <string name="type_browse_remove">Xóa</string>
+    <string name="type_browse_move_up">Di chuyển lên</string>
+    <string name="type_browse_move_down">Di chuyển xuống</string>
+    <string name="type_browse_group_name">Tên nhóm</string>
+    <string name="type_browse_up_action">Thao tác lên / trước</string>
+    <string name="type_browse_down_action">Thao tác xuống / tiếp theo</string>
+    <string name="type_browse_none">Không có thao tác</string>
+    <string name="type_browse_unavailable">Chức năng không khả dụng</string>
+    <string name="type_browse_save_failed">Không thể lưu các loại điều hướng</string>
+    <string name="type_browse_empty">Không có chức năng nào được bật. Có thể dùng điều hướng mặc định.</string>
+    <string name="type_browse_action_previous">%1$s: trước</string>
+    <string name="type_browse_action_next">%1$s: tiếp theo</string>
+    <string name="type_browse_action_decrease">%1$s: giảm</string>
+    <string name="type_browse_action_increase">%1$s: tăng</string>
+    <string name="type_browse_speech_volume">Âm lượng trình đọc màn hình</string>
+    <string name="type_browse_rate_scale">Hệ số tốc độ giọng nói</string>
+    <string name="type_browse_engine">Chuyển bộ tổng hợp giọng nói</string>
+    <string name="type_browse_container">Chuyển vùng chứa</string>
+    <string name="type_browse_group_details">%1$s\n%2$s: %3$s\n%4$s: %5$s</string>
+    <string name="type_browse_name_required">Nhập tên nhóm</string>
+    <string name="type_browse_confirm_reset">Khôi phục danh sách ban đầu và xóa các nhóm tùy chỉnh?</string>
+    <string name="type_browse_invalid_config">Cấu hình điều hướng đã lưu không hợp lệ. Khôi phục mặc định để chỉnh sửa.</string>
+    <string name="type_browse_volume_value">%1$s: %2$s</string>
+    <string name="type_browse_unknown">Không khả dụng: %1$s</string>
+    <string name="type_browse_engine_previous">Bộ tổng hợp giọng nói trước</string>
+    <string name="type_browse_engine_next">Bộ tổng hợp giọng nói tiếp theo</string>
+    <string name="type_browse_action_copy">%1$s: sao chép</string>
+    <string name="type_browse_action_append">%1$s: nối vào nội dung đã sao chép</string>
+    <string name="type_browse_action_ocr">%1$s: nhận dạng</string>
+    <string name="type_browse_action_translate">%1$s: dịch</string>
+    <string name="type_browse_profile_changed">Cấu hình đã thay đổi. Vui lòng chỉnh sửa lại.</string>
+    <string name="type_browse_settings">Cài đặt điều hướng theo loại</string>
+    <string name="type_browse_mode_native">Điều hướng giao diện thông thường</string>
+    <string name="type_browse_mode_web">Điều hướng web</string>
+    <string name="type_browse_action_command">Thêm chức năng</string>
+    <string name="type_browse_action_function">Chức năng điều hướng</string>
+    <string name="type_browse_action_disabled">Không có thao tác cho hướng này</string>
+    <string name="type_browse_engine_unavailable">Không có bộ tổng hợp giọng nói khác khả dụng</string>
+    <string name="type_browse_espeak">eSpeak</string>
+    <string name="type_browse_menu_target_label">%1$s: %2$s</string>
 </resources>

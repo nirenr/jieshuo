@@ -1750,8 +1750,8 @@
     <string name="ocr_lang_ara">Арапски</string>
     <string name="use_virtual_screen_dim_background_title">коришћење тамне позадине за виртуелни екран</string>
     <string name="edit_ocr_lua_title">Уредите прилагођене ОЦР додатке</string>
-    <string name="ocr_lua_template">require import import com.nirenr.talkman.ai.* --例子代码是帮助理解代码的伪代码，不能直接运行 bs,listener=...--获取参数 task(function(bs) function 识别函数(bs) --虚拟构成识别结果 return { length=2, { t=例子代码是帮助理解代码的伪代码, x=0, y=300, w=1000, h=100, s=50 }, { t=不能直接运行, x=0, y=600, w=800, h=100, s=50 } } end local ret=识别函数(bs) local rets=OcrResult.OcrItem[ret.length]--构建返回值数组 for n=1,ret.length do --注意java与lua数组开始索引不同 rets[n-1]=OcrResult.OcrItem( ret[n].t,--文字内容 ret[n].x,--文字x坐标，距离屏幕左侧距离 ret[n].y,--文字y坐标，距离屏幕顶部距离 ret[n].w,--文字区域宽度 ret[n].h,--文字区域高度 ret[n].s--文字高度 ) end return OcrResult(rets)--返回结果到主线程 end, bs,--将图片的byte数组传入线程 function(rets) listener.onDone(rets)--在回调函数调用onDone通知读屏识别完成 end)</string>
-    <string name="accessibility_service_description2">解说辅助服务和主服务功能完全相同，主要用于部分会检测读屏服务名的场景，两个服务不需要同时开启。</string>
+    <string name="ocr_lua_template">require import import com.nirenr.talkman.ai.* --Пример кода је псеудокод који помаже у разумевању кода и не може се директно покренути. bs,listener=...--Добиј параметре task(function(bs) function recognition function(bs) --Виртуелно конструиши резултат препознавања return { length=2, { t=пример кода је псеудокод који помаже у разумевању кода, x=0, y=300, w=1000, h=100, s=50 }, { t=не може се директно покренути, x=0, y=600, w=800, h=100, s=50 } } end local ret=recognition function(bs) local rets=OcrResult.OcrItem[ret.length]--Конструиши низ повратне вредности за n=1,ret.length do --Имајте на уму да је почетни индекс низова различит у Јави и Луи rets[n-1]=OcrResult.OcrItem( ret[n].t, -- Текстуални садржај ret[n].x, -- Текстуална x-координата, растојање од леве стране екрана ret[n].y, -- Y-координата текста, растојање од врха екрана ret[n].w, -- Ширина текстуалне области ret[n].h, -- Висина текстуалне области ret[n].s -- Висина текста) крај return OcrResult(rets) -- Враћа резултат главној нити крај, bs, -- Прослеђује низ бајтова слике нити function(rets) listener.onDone(rets) -- Позива onDone у функцији повратног позива да би обавестио да је препознавање читања са екрана завршено крај)</string>
+    <string name="accessibility_service_description2">Помоћна и главна услуга имају исте функције. Углавном се користе у сценаријима где је потребно детектовати назив сервиса читача екрана. Две услуге не морају бити покренуте истовремено.</string>
     <string name="resume_on_screen_on_title">Настави са прегледањем додиром или говором и прегледањем додиром када је екран укључен</string>
     <string name="resume_on_notification_show_title">Наставите прегледање додиром или са говорним повратним информацијама и прегледањем додиром када се отвори трака са обавештењима превлачењем једног прста са врха до дна екрана</string>
     <string name="resume_on_ringing_title">Наставите прегледавање додиром или говорне повратне информације и прегледавање додиром када се прими позив</string>
@@ -1854,7 +1854,7 @@
     <string name="msg_gesture_disabled">Покрети за читање са екрана су паузирани.</string>
     <string name="msg_gesture_enabled">Покрети за читање са екрана су сада омогућени.</string>
     <string name="tts_low_latency_title">Режим мале латенције гласовне библиотеке</string>
-    <string name="ocr_level_title">离线ocr精度</string>
+    <string name="ocr_level_title">Тачност оптичког препознавања знања ван мреже</string>
     <string name="use_ext_actions_gesture_title">Подржана је операција пребацивања фокуса</string>
     <string name="use_auto_view_type_title">Аутоматски пребацуј типове прегледања</string>
     <string name="use_input_method_no_gesture_title">Паузирај покрет читања са екрана када се појави метод уноса</string>
@@ -1889,5 +1889,226 @@
     <string name="typing_focus_time_out_title">Кашњење фокуса методе уноса</string>
     <string name="navigation_gesture_width_title">Опсег покретања геста једним прстом преко целог екрана</string>
     <string name="double_tap_time_out_title">Кашњење двоструког клика</string>
+    <string name="notification_in_interruption_filter_no_speak_title">Обавештења о режиму „Не узнемиравај“ када је систем у режиму „Не узнемиравај“</string>
+    <string name="notification_in_media_playing_no_speak_title">Обавештења о режиму „Не узнемиравај“ приликом репродукције музике или видеа</string>
+    <string name="notification_in_timer_mode_no_speak_title">Обавештење „Не узнемиравај“ док је тајмер укључен</string>
+    <string name="bind_email_title">Линк имејла</string>
+    <string name="send_verify_code_title">Пошаљи верификациони код</string>
+    <string name="user_email_text">Пошта</string>
+    <string name="user_code_text">Верификациони код</string>
+    <string name="reset_password_title">Ресетуј лозинку</string>
+    <string name="msg_bind_email">Имејл адреса је већ повезана</string>
+    <string name="input_password">Унесите лозинку да бисте потврдили идентитет</string>
+    <!-- 界面标题与通用配置项 -->
+    <string name="ai_config_title">Подешавање великог модела вештачке интелигенције</string>
+    <string name="ai_config_use_custom_model">Користите прилагођени велики модел</string>
+    <string name="action_test">тест</string>
+    <string name="ai_test_success_format">Успех, време потребно за: %.3f секунди</string>
+    <string name="error_title_generic">Грешка</string>
 
+    <!-- 动态表单标签 -->
+    <string name="label_base_url">Base url</string>
+    <string name="label_key">Key</string>
+    <string name="label_model">Model</string>
+    <string name="label_system_prompt">System Prompt</string>
+    <string name="label_prompt">Prompt</string>
+    <string name="label_extra_params">Extra Params(Json)</string>
+
+    <!-- 动态表单输入框提示 (Hint) -->
+    <string name="hint_base_url">Унесите OpenAI компатибилну API адресу за услугу великих модела.</string>
+    <string name="hint_key">Унесите кључ за услугу великог модела</string>
+    <string name="hint_model">Унесите назив модела</string>
+    <string name="hint_system_prompt">Унесите речи системског упита</string>
+    <string name="hint_prompt">Унесите речи за унос</string>
+    <string name="hint_extra_params">Унесите проширене параметре, у JSON формату.</string>
+
+    <!-- 系统提示词 (System Definitions) -->
+    <string name="sys_def_voice_helper">Ви сте вештачка интелигенција асистент фокусиран на приступачне услуге читача екрана. Молимо вас да одговорите сажетим, директним, разговорним обичним текстом. Не користите Markdown форматирање (као што су звездице, симболи хэш, симболи листе итд.) и избегавајте непотребне формалности.</string>
+    <string name="sys_def_trans">Ви сте преводилачки асистент фокусиран на приступачне услуге читача екрана. Форматирање у Markdown формату је строго забрањено, као и сва објашњења или уводне напомене. Враћају се само обичан текстуални преводи на циљном језику.</string>
+    <string name="sys_def_ocr_text">Ви сте асистент за препознавање текста. Молимо вас да препознате текст на слици и вратите резултат искључиво у JSON формату, без укључивања блокова Markdown кода. Координате x, y и ширина/висина w, h морају бити стварне вредности пиксела слике, а не проценти или нормализоване вредности. Пример формата: [{text:Препознат текст,x:120,y:450,w:300,h:60}).</string>
+    <string name="sys_def_recognition_edu">Ви сте асистент за препознавање испитних радова. Молимо вас да идентификујете и организујете питања, опције и текстуални садржај на слици испитног рада, поређајући их по редоследу читања. Симболи за упоређивање су строго забрањени како би се осигурало глатко читање са екрана.</string>
+    <string name="sys_def_recognition_face">Ви сте асистент за препознавање људског тела и лица. Молимо вас да укратко опишете број људи, њихов распоред локација, процењени пол и старост, изразе лица и позе на слици. Напишите обичан текст, избегавајући сложене симболе.</string>
+    <string name="sys_def_voice_picture_description">Ви сте асистент за описивање слика посебно за слепе читаче екрана. Опишите слику најтачнијим садржајем на основу питања, без коришћења Markdown симбола.</string>
+    <string name="sys_def_image_to_text">Ви сте асистент за описивање слике. Молимо вас да резимирате главни садржај слике у једној реченици, користећи концизан и јасан језик и не користите Markdown форматирање.</string>
+    <string name="sys_def_picture_description">Ви сте детаљан асистент за описивање слика. Молимо вас да потпуно опишете слику, укључујући тему, окружење, боју, локацију и детаље. Напишите опис обичним текстом природним редоследом читања; формат Markdown је строго забрањен.</string>
+    <string name="sys_def_recognition_icon">Ви сте асистент за препознавање икона апликација и дугмади. Молимо вас да идентификујете иконе или дугмад на интерфејсу, напишете њихова имена функција и приближне положаје на екрану, користећи обичан текст, без Markdown-а.</string>
+    <string name="sys_def_video_description">Ви сте асистент за препознавање видео садржаја. Молимо вас да анализирате кључне кадрове видеа, опишете главне радње, промене сцена и основне кадрове у видеу и да напишете кохерентан обичан текст, без коришћења Markdown-а.</string>
+    <string name="sys_def_checkbox_description">Ви сте асистент за препознавање поља за потврду на интерфејсу. Молимо вас да идентификујете поља за потврду и њихове одговарајуће ознаке на слици, јасно назначујући њихово изабрано стање (нпр. неозначено/означено) и текстуални садржај, користећи обичан текст.</string>
+    <string name="sys_def_all_description">Ви сте свеобухватни асистент за визуелно препознавање. Молимо вас да у потпуности препознате све информације на слици (укључујући тему, текст, статус иконе и распоред) и да их сажете у обичан текст течним редоследом читања. Уношење ознака у ентеријер је строго забрањено.</string>
+    <string name="sys_def_ai_grammar_correction">Ви сте асистент за корекцију текста. Молимо вас да проверите и исправите типографске грешке, граматичке грешке и грешке у интерпункцији у унетом тексту и директно изведете исправан обичан текст. Било какво тумачење или форматирање у Markdown-у је строго забрањено.</string>
+    <string name="sys_def_ai_text_summarization">Ви сте асистент за резимирање текста. Молимо вас да издвојите главне тачке унетог садржаја користећи сажет обичан текст за лако читање са екрана. Симболи за уређивање или бројеви листа су строго забрањени.</string>
+
+    <!-- 默认提示词 (Prompt Definitions) -->
+    <string name="prompt_def_voice_helper"></string>
+    <string name="prompt_def_trans">Молим вас да преведете следећи садржај на кинески:</string>
+    <string name="prompt_def_ocr_text">Молимо вас да идентификујете текст на слици и вратите његове координате и димензије на основу стварних пиксела оригиналне слике.</string>
+    <string name="prompt_def_recognition_edu">Молимо вас да наведете садржај овог испитног рада.</string>
+    <string name="prompt_def_recognition_face">Молимо вас да идентификујете људско тело и податке о лицу на слици.</string>
+    <string name="prompt_def_voice_picture_description"></string>
+    <string name="prompt_def_image_to_text">Молим вас да укратко опишете ову слику.</string>
+    <string name="prompt_def_picture_description">Молимо вас да детаљно опишете садржај ове слике.</string>
+    <string name="prompt_def_recognition_icon">Може да идентификује о каквој је икони реч у једној реченици, или ако није икона, може да опише слику у једној реченици и препозна текст.</string>
+    <string name="prompt_def_video_description">Молимо вас да идентификујете и опишете овај видео кадар.</string>
+    <string name="prompt_def_checkbox_description">Молимо вас да идентификујете све неозначене кућице на слици и вратите њихове апсолутне координате пиксела (централна тачка) и укупну величину слике. Резултате прикажите строго у складу са следећим JSON форматом: { w: ширина слике, h: висина слике, pts: [[x1, y1], [x2, y2], ...] } Напомена: Прикажите само JSON; немојте наводити никаква објашњења или додатни текст.</string>
+    <string name="prompt_def_all_description">Дефиниција улоге: Ви сте врхунски стручњак за аутоматизацију мобилног корисничког интерфејса и анализу слика. Одлични сте у прецизној анализи снимака екрана паметних телефона, препознавању изузетно малог текста и разних функционалних икона и израчунавању њихових прецизних положаја у координатном систему на нивоу пиксела. Опис задатка: Молимо вас да анализирате достављени снимак екрана мобилног телефона и издвојите све кључне елементе корисничког интерфејса (текст и иконе). Аквизиција величине: Прво, одредите оригиналну ширину пиксела (image_width) и висину (image_height) слике након скалирања, са маргином грешке мањом од 5 пиксела. Екстракција елемената: Скенирајте слику и идентификујте сав видљиви текстуални садржај и функционалне иконе. Прецизно позиционирање: Израчунајте координате горњег левог угла (x, y) и димензије визуелних граница (w, h) за сваки елемент. Све вредности морају бити засноване на апсолутним координатама пиксела слике (ненормализована скала). Класификација атрибута: тип: Текст је означен као „текст“; иконе су означене као „икона“ (нпр. Wi-Fi, батерија, подешавања итд.). садржај (основни захтеви): - За обичан текст: Директно попуните текстуални садржај. За иконе: Унесите функционално значење које представљају (нпр. „Wi-Fi“). За радио дугмад/поља за потврду/прекидаче: Формат мора бити „[Статус] Значење компоненте“. На пример, „[Неизабрано] Запамти лозинку“ или „[Изабрано] Омогући пусх обавештења“. Одређивање статуса: Празно поље са провидном позадином и без ознаке за потврду или тачке сматра се „Неизабраним“; поље са ознаком за потврду, тачком или контрастном бојом попуњавања сматра се „Изабраним“. Обавезна ограничења: Тачност координата: Молимо вас да више пута проверите координате како бисте били сигурни да се x и y налазе у горњем левом углу елемента, са грешком унутар 5 пиксела. Изузеци: Занемарите чисто декоративну, нефункционалну позадину или замућене елементе. Формат излаза: Није дозвољен уводни или објашњавајући текст. Садржај одговора мора бити изведен строго у складу са следећим JSON форматом како би се осигурало да га скрипта може директно анализирати. Пример формата одговора: JSON { image_width: 768, image_height: 1692, elements: [ { type: text, content: Мобилни подаци, x: 508, y: 312, w: 120, h: 28 }, { type: icon, content: Wi-Fi, x: 94, y: 312, w: 40, h: 40 } ] }</string>
+    <string name="prompt_def_ai_grammar_correction">Молимо вас да проверите и исправите правописне и граматичке грешке у следећем тексту:</string>
+    <string name="prompt_def_ai_text_summarization">Молимо вас да издвојите основни резиме следећег текста:请提取以下文字的核心摘要：</string>
+
+    <!-- 界面标题与菜单 -->
+    <string name="audio_effect_title">Аудио ефекти</string>
+    <string name="menu_reset">Врати подразумевано</string>
+    <string name="menu_copy_config">Копирај у међуспремник</string>
+    <string name="menu_import_config">Увези из међуспремника</string>
+
+    <!-- 剪切板交互提示 -->
+    <string name="toast_standard_preset_cannot_copy">Стандардна конфигурација звука се не може копирати.</string>
+    <string name="unknown_preset_name">непознато</string>
+    <string name="toast_copy_success_format">Конфигурација звучног ефекта %s је копирана у међуспремник.</string>
+    <string name="toast_copy_fail_format">Копирање није успело: %s</string>
+    <string name="toast_clipboard_empty">Међуспремник је празан.</string>
+    <string name="toast_clipboard_invalid">Неважећи садржај међуспремника</string>
+
+    <!-- 导入弹窗与结果提示 -->
+    <string name="import_dialog_title">Потврди увоз звучних ефеката</string>
+    <string name="import_dialog_message_format">Међумеморија садржи конфигурацију звучног ефекта: 【%s】 %s Да ли сте сигурни да желите да увезете и примените ову конфигурацију?</string>
+    <string name="toast_import_success_format">%s конфигурација звучног ефекта је успешно увезена</string>
+    <string name="toast_import_apply_fail_format">Увоз података апликације није успео: %s</string>
+    <string name="toast_import_fail">Увоз није успео: Формат међуспремника је нетачан или није важећа конфигурација звука.</string>
+
+    <!-- 频段与增益显示格式 -->
+    <string name="freq_khz_format">%.0f kHz</string>
+    <string name="freq_hz_format">%.0f Hz</string>
+    <string name="freq_khz_spoken_format">%.0f килохерца</string>
+    <string name="freq_hz_spoken_format">%.0f Херца</string>
+    <string name="band_index_spoken_format">%dth</string>
+    <string name="band_name_format">фреквентни опсег %d</string>
+    <string name="band_label_format">фреквентни опсег %d</string>
+    <string name="gain_positive_format">+%.0f dB</string>
+    <string name="gain_negative_format">%.0f dB</string>
+    <string name="accessibility_gain_format">%s Добитак: %s</string>
+
+    <!-- 恢复默认弹窗与无障碍通知 -->
+    <string name="reset_dialog_title">Врати подразумевано</string>
+    <string name="reset_dialog_message_format">Да ли сте сигурни да желите да вратите тренутно појачање сваког фреквентног опсега у [%s] на подразумевану вредност?</string>
+    <string name="accessibility_reset_success">Тренутна подразумевана вредност је враћена.</string>
+
+    <!-- 复制与导入菜单 -->
+    <string name="select_all">Изабери све</string>
+    <string name="include_api_key">Истовремено копирајте API кључ</string>
+
+    <string name="toast_please_select_at_least_one">Изаберите барем једну конфигурацију функције.</string>
+    <string name="toast_copy_success">Конфигурација вештачке интелигенције је успешно копирана у међуспремник.</string>
+
+    <string name="toast_no_valid_config_found">У међуспремнику нису пронађени важећи подаци о конфигурацији вештачке интелигенције.</string>
+    <string name="toast_import_success_count">Успешно увезено %d конфигурација AI функција</string>
+    <string name="toast_none_selected">Ниједна конфигурација није изабрана за увоз.</string>
+    <string name="menu_restore_default">Врати подразумевану конфигурацију</string>
+    <string name="restore_dialog_title">Изаберите ставку коју желите да вратите на подразумеване вредности.</string>
+    <string name="toast_restore_success">Подразумевана конфигурација ставке %d је успешно враћена.</string>
+    <string name="toast_restore_apply_fail_format">Врати подразумевану грешку %s</string>
+    <string name="toast_restore_none_selected">Није изабрана ниједна ставка коју је потребно вратити.</string>
+    <string name="toast_no_valid_config">Нема ефикасног подешавања великог вештачке интелигенције</string>
+    <string name="toast_ai_config_import_fail">Увоз није успео: Формат међуспремника је нетачан или није важећа конфигурација великог вештачке интелигенције.</string>
+    <string name="import_ai_config_dialog_title">Увези подешавања великог вештачке интелигенције</string>
+    <string name="use_two_finger_rotor_title">Pokret ротора са два прста</string>
+
+
+
+    <!-- Type navigation labels and customization. -->
+    <string name="type_browse_native_default">Подразумевано</string>
+    <string name="type_browse_native_text">Ознаке</string>
+    <string name="type_browse_native_button">Дугмад</string>
+    <string name="type_browse_native_edit">Текстуални оквири</string>
+    <string name="type_browse_native_image">Слике</string>
+    <string name="type_browse_native_checkbox">Поља за потврду</string>
+    <string name="type_browse_native_seek">Траке напредка</string>
+    <string name="type_browse_native_list">Листе</string>
+    <string name="type_browse_native_list_item">Ставке листе</string>
+    <string name="type_browse_native_focusable">Ставке које се могу фокусирати</string>
+    <string name="type_browse_native_clickable">Ставке на које се може кликнути</string>
+    <string name="type_browse_native_node">Чворови</string>
+    <string name="type_browse_native_scroll">Режим померања</string>
+    <string name="type_browse_native_vertical">Вертикално кретање</string>
+    <string name="type_browse_native_character">Знакови</string>
+    <string name="type_browse_native_word">Речи</string>
+    <string name="type_browse_native_line">Редови</string>
+    <string name="type_browse_native_paragraph">Наслови</string>
+    <string name="type_browse_native_page">Странице</string>
+    <string name="type_browse_native_copy">Режим копирања</string>
+    <string name="type_browse_native_media_volume">Јачина</string>
+    <string name="type_browse_native_rate">Брзина говора</string>
+    <string name="type_browse_native_ocr">ОЦР и превод</string>
+    <string name="type_browse_native_window">Област екрана</string>
+    <string name="type_browse_web_default">Подразумевано</string>
+    <string name="type_browse_web_heading">Наслови</string>
+    <string name="type_browse_web_link">Линкови</string>
+    <string name="type_browse_web_button">Дугмад</string>
+    <string name="type_browse_web_landmark">Обележја</string>
+    <string name="type_browse_web_edit">Текстуални оквири</string>
+    <string name="type_browse_web_focusable">Ставке које се могу фокусирати</string>
+    <string name="type_browse_web_control">Контроле</string>
+    <string name="type_browse_web_image">Слике</string>
+    <string name="type_browse_web_checkbox">Поља за потврду</string>
+    <string name="type_browse_web_combo">Изборни оквири</string>
+    <string name="type_browse_web_table">Образци</string>
+    <string name="type_browse_web_list">Листе</string>
+    <string name="type_browse_web_list_item">Ставке листе</string>
+    <string name="type_browse_web_scroll">Режим померања</string>
+    <string name="type_browse_web_view">Погледи</string>
+    <string name="type_browse_web_character">Знакови</string>
+    <string name="type_browse_web_word">Речи</string>
+    <string name="type_browse_web_line">Редови</string>
+    <string name="type_browse_web_paragraph">Пасуси</string>
+    <string name="type_browse_web_page">Странице</string>
+    <string name="type_browse_web_copy">Режим копирања</string>
+    <string name="type_browse_web_media_volume">Јачина</string>
+    <string name="type_browse_web_rate">Брзина говора</string>
+    <string name="type_browse_web_ocr">ОЦр и превод</string>
+    <string name="type_browse_web_window">Област екрана</string>
+    <string name="type_browse_add">Додај функцију</string>
+    <string name="type_browse_add_group">Додај прилагођену групу</string>
+    <string name="type_browse_reset">Врати подразумевани редослед</string>
+    <string name="type_browse_edit">Уреди групу</string>
+    <string name="type_browse_remove">Уклони</string>
+    <string name="type_browse_move_up">Помери нагоре</string>
+    <string name="type_browse_move_down">Помери надоле</string>
+    <string name="type_browse_group_name">Назив групе</string>
+    <string name="type_browse_up_action">Радња нагоре / претходна</string>
+    <string name="type_browse_down_action">Радња надоле / следећа</string>
+    <string name="type_browse_none">Без радње</string>
+    <string name="type_browse_unavailable">Функција није доступна</string>
+    <string name="type_browse_save_failed">Није могуће сачувати типове навигације</string>
+    <string name="type_browse_empty">Нема омогућених функција. Подразумевана навигација је доступна.</string>
+    <string name="type_browse_action_previous">%1$s: претходно</string>
+    <string name="type_browse_action_next">%1$s: следеће</string>
+    <string name="type_browse_action_decrease">%1$s: смањи</string>
+    <string name="type_browse_action_increase">%1$s: повећај</string>
+    <string name="type_browse_speech_volume">Јачина звука читача екрана</string>
+    <string name="type_browse_rate_scale">Множилац брзине говора</string>
+    <string name="type_browse_engine">Промени синтетизатор говора</string>
+    <string name="type_browse_container">Промени контејнер</string>
+    <string name="type_browse_group_details">%1$s
+%2$s: %3$s
+%4$s: %5$s</string>
+    <string name="type_browse_name_required">Унесите назив групе</string>
+    <string name="type_browse_confirm_reset">Вратити првобитну листу и уклонити прилагођене групе?</string>
+    <string name="type_browse_invalid_config">Сачувана конфигурација навигације није исправна. За уређивање вратите подразумеване поставке.</string>
+    <string name="type_browse_volume_value">%1$s: %2$s</string>
+    <string name="type_browse_unknown">Недоступно: %1$s</string>
+    <string name="type_browse_engine_previous">Претходни синтетизатор говора</string>
+    <string name="type_browse_engine_next">Следећи синтетизатор говора</string>
+    <string name="type_browse_action_copy">%1$s: копирај</string>
+    <string name="type_browse_action_append">%1$s: додај копираном тексту</string>
+    <string name="type_browse_action_ocr">%1$s: препознај</string>
+    <string name="type_browse_action_translate">%1$s: преведи</string>
+    <string name="type_browse_profile_changed">Конфигурација је промењена. Уредите је поново.</string>
+    <string name="type_browse_settings">Подешавања навигације по типовима</string>
+    <string name="type_browse_mode_native">Навигација стандардним интерфејсом</string>
+    <string name="type_browse_mode_web">Веб навигација</string>
+    <string name="type_browse_action_command">Додатне функције</string>
+    <string name="type_browse_action_function">Функције навигације</string>
+    <string name="type_browse_action_disabled">За овај смер није подешена радња</string>
+    <string name="type_browse_engine_unavailable">Нема другог доступног синтетизатора говора</string>
+    <string name="type_browse_espeak">eSpeak</string>
+    <string name="type_browse_menu_target_label">%1$s: %2$s</string>
 </resources>

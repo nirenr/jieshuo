@@ -1,614 +1,801 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string-array name="gesture_help_items">
-        <item>"Parmak hareketi kullanım gereklilikleri: Tek parmak hareketleri düz olmalı, hareketler hızlıca yapılmalı ve birleşik hareketin ilk kısmı ekranın yarısından daha uzun olmalı, ikinci kısım ise, doğru olduğu sürece uzunluğu önemli değildir."</item>
-        <item>"Kombinasyon hareketi:
-  Önce yukarı, sonra aşağı, son odak
-  Önce aşağı, sonra yukarı ilk odak
-  Önce sol sonra sağ görev değiştirme
-  Sağ, sonra sola, geri
-  Önce yukarı sonra sağ işlem menüsü
-  Önce sağ sonra sağ fonksiyon menüsü
-  Önce yukarı sonra sol eklentiler
-  Önce aşağı sonra sol sesli yardımcı
-  Önce sola, sonra sola, Sözcük modu
-  Önce sağ, sonra üst, otomatik olarak sesli oku
-  Önce sola, sonra yukarı bildirim çubuğunu açın
-  Önce sağ, sonra aşağı uygulamalara liste olarak göz atın
-  Göz atmak için iki defa tıklayın
-  İki kez aşağı kaydırın "</item>
-        <item>"Tıkla Tara modu hareketi:
-  Odağı değiştirmek için tıklayın
-  Yukarı göz atın
-  Aşağıyı tarama modu "</item>
-        <item>"Odak tarama modu hareketleri:
- Yukarı one odak Aşağı sonraki odak"</item>
-        <item>"QQ WeChat arama Sola kaydırarak reddet sağa kaydırarak cevapla"</item>
-        <item>"Telefon QQ WeChat arama Sol kapatCevapla sağ"</item>
-        <item>"Liste
- sayfa yukarı alta soldan aşağı kaydır"</item>
-        <item>"Iletişim kutusu Iptal Cancel sol Tamam sağ"</item>
-        <item>"Aşama çubuğu kaydırıcı Azaltmak için sola kaydır artırmak için sağa kaydır"</item>
-        <item>"Yazma alanı Imleci ileri taşı Imleci geri taşı"</item>
-        <item>"Sözcük tarama modu hareketleri:
- Mevcut karakteri dinlemek için tıklayın Yukarı bir üst satır Aşağı bir alt satır Sol önceki karakter Sağ sonraki karakter Önce sol, sonra sağ son paragraf Sağ, sonra sol ilk paragraf Ilk sonra sağ, metni seç Önce sol sonra tekrar sol, çıkış"</item>
-        <item>"Metin seçme hareketleri:
- Bir kez dokun: mevcut karakteri oku. Yukarı kaydır: Önceki satıra git.
- Aşağı kaydır: Sonraki satıra git.
- Sola kaydır: Önceki karaktere git. Sağa kaydır: Sonraki karaktere git. Sola sonra yukarı kaydır: Önceki paragrafa git. Sağa sonra yukarı kaydır: Sonraki paragrafa git. Yukarı sonra sağa kaydır: Tüm seçimleri iptal et. Aşağı sonra sağa kaydır:  Seçileni kopyala. Yukarı sonra sola: Kopyalanana ekle. Sağa sonra aşağı:  Tüm metni kopyala."</item>
-        <item>"Gelişmiş tarama modu hareketleri Yukarı kaydır: önceki düğüme git. Aşağı kaydır: sonraki düğüme git. Sola kaydır: ana düğüme git. Sağa kaydır: alt düğüme git. Aşağı sonra sola: düğümden çıkış."</item>
-        <item>"Sesli yardımcı kılavuzu:
- Aç uygulama adı: Istenen uygulamayı açar Içerik gönder: QQ ve Wechat ile doğrudan içerik göndermeye izin verir Içerik ara: verilen cümleyi çevrimiçi olarak arar Düzenleme menüleri ve eklentiler sayesinde Sesli Yardımcı daha da geliştirilebilir."</item>
-    </string-array>
     <string-array name="help_items">
-        <item>"Temel gezinme işlevleri: Varsayılan olarak, yukarı kaydırmak önceki öğeye gider. Aşağı kaydırmak sonraki öğeye gider. Ancak bu özelliği hareket ayarlarından değiştirebilirsiniz."</item>
-        <item>"Main Ana menü:
- Varsayılan olarak, aşağı sonra sağ kaydırma ile menüyü açabilirsiniz, daha seçenek için sağa kaydırın. Menünün tamamını görmek isterseniz bunu ayarlardan değiştirebilirsiniz."</item>
-        <item>"Sesli yardımcı: Varsayılan olarak, sesli yardımcı önce aşağı sonra sol hareketiyle açılabilir. Uyarı tonu duyulduğunda komut konuşulur, konuşurken ekrana dokunmak, anlık tanıma yapmaya zorlar. Gelişmiş ayarlar, Sesli yardımcı ayarları, özel sesli yardımcı uzantılarında kullanılabilir."</item>
-        <item>"Eylem menüsü: Varsayılan olarak, yukarı sonra sağa hareketiyle eylem menüsü açılabilir, gelişmiş menü için sağa kaydırılır ve ilgili işlevi etkinleştirmek için çift tıklanır."</item>
-        <item>"Eklentiler: Varsayılan olarak,  yukarı sonra sol hareketi eklenti listesini açar, sonrasında sağa kaydırmak sesli komutlar listesine ulaşmanızı sağlar ve ilgili fonksiyon çift tıklanarak etkinleştirilebilir.
- Gelişmiş ayarlar, Sesli Yardımcı ayarları ve Sesli komut ayarları gibi kısımlarda daha fazla eklenti indirebileceğiniz kaynaklar bulabilirsiniz, burada bunları değiştirebilir, güncelleyebilir veya yenilerini indirebilirsiniz."</item>
-        <item>"Kopyala, kopya ekle, pano ve favoriler: Bu seçenekler eylem menüsünde bulunabilir. Kopyala, odağı panoya kopyalar. Kopya ekle, panodaki metne odaktan son kopyaladığınızı ekler, Pano, son kopyalanan içeriği kaydeder, metin kutusuna girmek için tıklayın, favorilerinize içerik eklemek için uzun basın, Favoriler, metin alanına girmek için tıklayın, düzenlemek için uzun basın, Gelişmiş ayarlarda, kaynak yönetimini yapabilir, favoriler ve pano gibi içerikleri düzenleyebilir veya silebilirsiniz."</item>
-        <item>"Uzun kopyala (Yalnızca premium kullanıcılar):
- Uzun kopya uzun liste içeriklerini kopyalayabilir. Eylem menüsünden uzun kopyala etkinleştirildikten sonra, listelerin uzunluğuna göre farklı bekleme süreleri olabilir.  Kopyalama tamamlandığında kopyalamanın sonlandığına dair uyarı alırsınız. Kopyalama esnasında, herhangibir hareket ile kopyalamanın durdurulmasını sağlayabilirsiniz."</item>
-        <item>"Tüm metni seç (Yalnızca premium kullanıcılar):
- Tüm metni seç, özellikle web sayfaları veya benzeri uzun içerikleri kopyalamak için uygundur. Tüm metni seç, içeriği sözcüklere,  cümlelere veya bölümlere ayırabilir. istediğiniz içeriğe ait seçim  kutusunu işaretleyin ve son olarak kopyalayın. Içerik listesinde, ilk seçmek istediğiniz öğeyi uzun tıklayabilir, sonrasında da son öğeyi uzun tıklayarak bu şekilde ardışık içerikleri kopyalayabilirsiniz."</item>
-        <item>"Gelişmiş düzenleme (üye işlevi): Hızlı konumlandırma veya değiştirme amacıyla düzenleme alanı veya yazım alanı olmayan yerlerdeki içerikleri sözcüklere, cümlelere, paragraflara ve tüm metne göre düzenleyebilirsiniz. Düzenlemek için düzenleme listesini böl öğesini tıklayın, girdiyi daha detaylı bölmek için uzun basın. Düzenleme kutularına tıklayarak girebilir, düzenleme kutusu olmayan yerleri yalnızca panoya kopyalayarak kaydedebilirsiniz."</item>
-        <item>"Liste taraması: tüm odakları liste olarak görüntüler,  ilgili odağı etkinleştirmek için tıklayın, özellikle web sayfalarında gezinirken yararlıdır."</item>
-        <item>"Okuma modu (üye işlevi): Web tarayıcısında açılan içerik ve makaleleri okuyabilir, istenmeyen içeriği filtreleyebilir ve sayfaları otomatik olarak değiştirebilirsiniz."</item>
-        <item>"Sanal ekran (üye işlevi):
- OCR ekran içeriğini tanır, sonuçları metinlerin konumuna göre görüntüler, ilgili odağı etkinleştirmek için görüntülenen metni tıklayın, odağı bölmek için sözcüklere uzun basın ve söz konusu sözcüğün konumunu etkinleştirmek için sözcükleri tıklayın. Android 7 veya üzeri etkinleştirmek için çift tıklayın, Android 6 altı sürümlerde etkinleştirmek için 3 kez tıklayın."</item>
-        <item>"Metin tanıma (üye işlevi):
- Ekrandaki içerik OCR ile tanınır, sonuçlar liste şeklinde görüntülenir. Listedeki ilgili odağı tıklayarak etkinleştirebilirsiniz. sözcüklere uzun basmak ilgili sonuçları görüntüler, ilgili sözcüğü tıklamak söz konusu öğe konumunu etkinleştirir. Android 6 altındaki cihazlarda tıklama işlemi desteklenmemektedir, yalnızca sonuçlar görüntülenebilir."</item>
-        <item>"Güvenlik resmi tanıma (üye işlevi):
- güvenlik kodu odağına dokunun, gelişmiş menü doğrulama kodu tanıma veya sesli yardımcı doğrulama kodu tanımayı seçerek güvenlik kodunu tanıtın. Ingilizce ve dijital doğrulama kodları tanınabilir ve tanınan kod otomatik olarak panoya kopyalanır."</item>
-        <item>"Jie shuo kamera (üye işlevi): Kamera metin, çevre, hayvanlar, bitkileri tanıyabilir, veya resim çekerken yönlendirme yapar. Ses açma tuşu resim çekmek, ses kısma tuşu ise mod değiştirmek için kullanılabilir."</item>
-        <item>"Liste öğeleri arasında hızlıca dolaşın: hareket ayarlarında, sol ve sağ kaydırma kısayol ayarlarından listede rahatça dolaşabilmek için sol ve sağ kaydırma kısayolarını etkinleştirin. Örneğin QQ mesaj listesindeki mesajlar arasında sağ veya sol kaydırma ile dolaşabilirsiniz."</item>
-        <item>"Bildirim karalisteleri/beyazlisteleri: Bildirim karalistesi, bir uygulamaya ait bildirimleri karalisteye alarak okunmasını engeller ve uygulamanın tüm bildirimlerini filtrelemek için bir yıldız ekler. Bildirim beyazlistesi, bildirim kapatılmış olsa bile, belirlenen içerikteki bildirimlerin okunmasını sağlar, bir yıldız eklemek, bir programın tüm bildirimlerine izin verildiğini gösterir."</item>
-        <item>"İçerik karalistesi: belirli bir odağın içeriği filtrelenebilir. genellikle erişilebilir olmayan talimatları filtreleyebilirsiniz. Verimlilik nedenleriyle, normal metinler desteklenmez."</item>
-        <item>"Web içerik filtreleme (üye işlevi): web sayfalarındaki gereksiz resim ek açıklamalarını ve uzun kullanılmayan içerikleri filtreler. Daha güçlü bir filtreleme, gereksiz web içeriklerini filtreleyebilir."</item>
-        <item>"Güçlü modu (üye işlevi): Güçlü mod, size daha işlevsel bir odak sağlar. WeChat Sports, WeChat Friends Circle, Taobao Footprint, Huawei Router gibi uygulamalarda daha iyi bir deneyim sunar."</item>
-        <item>"Sanal gezinme (üye işlevi): Sanal gezinme, gezinme listesinde bulunmayan öğelerin konumlarını listeye eklemeye yarar. Lütfen yalnızca değişmeyen konumları ekleyin. Tanım ekranında tanınan odak girdi ismini tıklayın ve eklemek için tıklayın. yalnızca Android 7 ve üzeri cihazlarda desteklenir."</item>
-        <item>"Özel hareketler:
-  Herhangi bir yerleşik veya genişletilmiş özelliğe hareket belirleyerek özelleştirebilirsiniz.
-  Bir hareket paketini içe aktararak hareketleri hızlıca değiştirin.
-  Hareket içe aktarıldıktan sonra, işlem sırasında ayarlanması gerekir ve hareket düzeni değişikliği etkili olabilir.
-  Ortak ayarlardaki işlem önerilerini bilmiyorsanız, hareketi değiştirmek için hareketi özelleştirin. "</item>
-        <item>"İki adımlı hareketler (üye işlevi):
-  İki adımlı bir hareket, geleneksel bir hareket işleminin tamamlanmasından sonra ikinci bir hareketi hızlı bir şekilde gerçekleştirmeyi sağlayan bir işlemdir.
-  Hareket ayarlarında, iki adımlı hareketlerde açılabilir veya özelleştirilebilir,
-  İki adımlı hareket açıldıktan sonra, ilk hareket işlemi tamamlandıktan sonra ikinci basamağı bekleyen yarım saniye gecikme olur.
-  İki aşamalı hareketleri kullanarak odaklanma hareketleri gibi verimlilik gerektiren hareketleri ayarlamayın. "</item>
-        <item>"Ses komutlarını kaydet:
-  Sesli yardımcıyı başlatın, komutun adını söyleyin açacağınız program adını girin mesela, işiniz bittiğinde kaydı bitir deyin, komut adını girmeniz istendiğinde, komuta vermek istediğiniz ismi söyleyin ve belirle deyin.
-  Kayıt işlemi sırasında tanınmayan bir talimat varsa, onu yeniden söyleyebilirsiniz. Kaydedilen komutlar Gelişmiş Ayarlar, Sesli Yardımcı Ayarları, Sesli Komut Ayarları'nda değiştirilebilir. "</item>
+        <item>
+        Temel gezinme işlemleri:\n
+        Varsayılan olarak, yukarı kaydırma önceki öğeye, aşağı kaydırma ise sonraki öğeye gider.\n
+        Ancak bu davranışı hareket ayarlarından değiştirebilirsiniz.</item>
+        <item>
+        Ana menü:\n
+        Varsayılan olarak, menüyü açmak için aşağı sonra sağa kaydırma hareketini kullanın. Daha fazla seçeneği görüntülemek için sağa kaydırın.\n
+        Ayarlardan özelleştirerek tüm menü öğelerini aynı anda görüntüleyebilirsiniz.</item>
+        <item>
+        Sesli asistan:\n
+        Varsayılan olarak sesli asistan, aşağı sonra sola kaydırma hareketiyle etkinleştirilir ve sesli uyarıdan sonra komut söylenir. Ekrana dokunmak anında tanımayı zorlar.\n
+        Gelişmiş ayarlar, Sesli asistan ve çeviri ayarları bölümünden özelleştirilebilir.</item>
+        <item>
+        Eylem menüsü:\n
+        Varsayılan olarak, yukarı sonra sağa kaydırma hareketi Eylem menüsünü açar. Sağa kaydırma menüyü genişletir ve çift tıklama odaklanılan menü seçeneğini etkinleştirir.</item>
+        <item>
+        Eklentiler\n
+        Varsayılan olarak, yukarı sonra sola kaydırma hareketi eklenti listesini açmak için kullanılır. Ardından sağa kaydırarak sesli komut listesini açabilir ve çift tıklayarak ilgili işlevi çalıştırabilirsiniz.\n
+        Daha fazla eklentiyi kaynak indirme bölümünde bulabilirsiniz.\n
+        Gelişmiş ayarlar, Sesli asistan ve çeviri ayarları, Sesli komut ayarları: yeni sesli komut oluşturma, düzenleme veya indirme.</item>
+        <item>
+        Kopyala, ek kopyala, pano ve favoriler:\n
+        Bu işlevleri Eylem menüsünde bulabilirsiniz.\n
+        Kopyala: Odaklanılan öğeyi panoya kopyalar.\n
+        Ek kopyala: Odaklanılan içeriği panodaki son öğeye ekler.\n
+        Pano: En son kopyalanan içeriği kaydeder. Metin kutusuna girmek için tıklayın, içeriği favorilere eklemek için uzun basın.\n
+        Favoriler: Metin kutusuna girmek için tıklayın, düzenlemek için uzun basın.\n
+        Gelişmiş ayarlar, Kaynak yöneticisi bölümünden pano ve favorileri silebilir veya yedekleyebilirsiniz.</item>
+        <item>
+        Liste kopyalama (üye işlevi):\n
+        Liste kopyalama, uzun liste içeriğini kopyalamanızı sağlar.\n
+        Liste kopyalama Eylem menüsünden etkinleştirildikten sonra, listenin uzunluğuna bağlı olarak farklı bir süre beklemeniz gerekir. Kopyalama tamamlandığında, liste kopyalama işleminin tamamlandığına dair bir bildirim gösterilir.\n
+        Liste kopyalama sırasında herhangi bir kaydırma hareketiyle işlemi zorla iptal edebilirsiniz.</item>
+        <item>
+        Tümünü seç (üye işlevi):\n
+        Tümünü seç, özellikle web sayfalarından veya uzun metinlerden belirli içerikleri kopyalamak için uygundur.\n
+        Tümünü seç, içeriği sözcük, cümle ve paragraf bazında bölümlere ayırabilir. İhtiyaç duyulan içerik, onay kutuları aracılığıyla seçilebilir ve son olarak kopyalanabilir.\n
+        İçerik listesinde, bir öğeye başlangıç noktası olarak uzun basabilir, ardından seçimin sonundaki öğeye uzun basarak birbiri ardına gelen birden fazla öğeyi hızlıca seçebilirsiniz.</item>
+        <item>
+        Ayrıntılı düzenleme modu (üye işlevi):\n
+        Hızlı konumlandırma ve düzenleme işlemlerini kolaylaştırmak için, odaklanılan içeriği metin kutusunda veya metin kutusu dışında sözcük, cümle, paragraf ya da tam metin bazında düzenleyebilirsiniz.\n
+        Ayrıntılı düzenleme modu listesindeki bir öğeye tıklayarak düzenleyebilir, öğeye uzun basarak daha ayrıntılı bölümlere ayırabilirsiniz.\n
+        Metin kutusuna tıklayarak düzenleme alanına girebilirsiniz. Metin kutusu olmayan alanlardaki içerik ise yalnızca kopyalanarak panoya kaydedilebilir.</item>
+        <item>
+        Liste tarama:\n
+        Tüm odak noktalarını bir liste halinde görüntüler. İlgili odak noktasını etkinleştirmek için üzerine tıklayabilirsiniz. Özellikle web sayfalarında kullanım için uygundur.</item>
+        <item>
+        Okuma modu (üye işlevi):\n
+        Tarayıcıda açılan web sayfalarındaki makaleleri okuyabilir, istenmeyen içerikleri filtreleyebilir ve sayfaları otomatik olarak çevirebilirsiniz.</item>
+        <item>
+        Sanal ekran (üye işlevi):\n
+        OCR, ekrandaki içeriği algılar ve sonucu metnin konumuna göre görüntüler. Sonuç metnine tıklayarak ilgili odağı etkinleştirir; odağı bölmek için sözcüğün üzerine uzun basar ve ilgili sözcüğün konumunu etkinleştirmek için sözcüğe tıklar.\n
+        Android 7 ve üzeri sürümlerde etkinleştirmek için iki kez, Android 6 ve altı sürümlerde ise üç kez tıklayın.</item>
+        <item>
+        Metin tanıma (üye işlevi):\n
+        Ekrandaki içerik OCR tarafından algılanır ve sonuçlar liste halinde görüntülenir. Sonuç listesindeki bir öğeye tıklayarak ilgili odağı etkinleştirebilir, uzun basarak sözcük bazında sonuçları görüntüleyebilir ve tek bir sözcüğe tıklayarak ilgili sözcüğün konumunu etkinleştirebilirsiniz.\n
+        Android 6 ve altındaki sürümlerde tıklama desteklenmez; yalnızca sonuçlar görüntülenebilir.</item>
+        <item>
+        Doğrulama kodu tanıma (üye işlevi):\n
+        Doğrulama kodu alanına dokunun, gelişmiş menüyü kullanın. Doğrulama kodunu tanıma veya sesli asistan üzerinden doğrulama kodunu tanıma özelliğini seçin. Bu özellik İngilizce harf veya rakamlardan oluşan doğrulama kodlarını tanıyabilir ve tanınan sonuç otomatik olarak panoya kopyalanır.</item>
+        <item>
+        Jieshuo kamera (üye işlevi):\n
+        Jieshuo kamera; metinleri, sahneleri, hayvanları ve bitkileri tanıyabilir veya kamera yönlendirmesi için kullanılabilir. Jieshuo kamera şu anda yalnızca arka kamerayı desteklemektedir. Fotoğraf çekmek için ses açma tuşu, mod değiştirmek için ise ses kısma tuşu kullanılır.</item>
+        <item>
+        Liste öğeleri arasında hızlıca gezinin:\n
+        Bu özelliği etkinleştirmek için şu adımları izleyin: Hareket ayarları, Varsayılan hareket ayarları, Kısayol hareketleri ayarları, Listelerde hızlı gezinmek için kısayol hareketlerini kullan seçeneğini etkinleştirebilirsiniz. Etkinleştirdikten sonra, örneğin QQ mesajları listesindeki mesajlara hızlıca göz atmak için sola veya sağa kaydırma hareketlerini kullanabilirsiniz.</item>
+        <item>
+        Bildirim kara ve beyaz listesi:\n
+        Bildirim kara listesi, belirtilen içeriği içeren bildirimleri filtreleyebilir. Uygulamaya ait tüm bildirimleri filtrelemek için yıldız işaretini girin.\n
+        Bildirim beyaz listesi, belirtilen içeriği içeren bildirimlerin okunmasına izin verir. Bildirim kapatılmış olsa bile bu bildirimler okunabilir. Yıldız işaretinin girilmesi, uygulamaya ait tüm bildirimlere izin verileceği anlamına gelir.\n
+        Anahtar sözcükler, düzenli ifadeleri destekler.</item>
+        <item>
+        İçerik kara listesi:\n
+        Belirtilen içeriğin odak içeriğini filtreleyebilirsiniz. Bu genellikle standart olmayan erişilebilirlik talimatlarını filtrelemek için kullanılır.\n
+        Performans açısından, düzenli ifadeler desteklenmemektedir.</item>
+        <item>
+        Web içeriği filtreleme (üye işlevi):\n
+        Sayfadaki gereksiz görsel açıklamalarını filtreleyerek uzun ve gereksiz talimatların görüntülenmesini engeller.\n
+        Daha güçlü filtreleme, gereksiz ve temel olmayan içerikleri daha fazla filtreleyebilir.</item>
+        <item>
+        Gelişmiş ayrıntılı odaklanma modu (üye işlevi):\n
+        Gelişmiş ayrıntılı odaklanma modu, daha fazla işlem odaklılığı sağlar.\n
+        WeChat Sports, WeChat Moments, Taobao Geçmişi, Huawei Router ve benzeri uygulamalarda daha iyi bir kullanım deneyimi sağladığı bilinmektedir.</item>
+        <item>
+        Sanal gezinme (üye işlevi):\n
+        Sanal gezinme, doğrudan tıklanamayan içeriklerin konumunu gezinme listesine ekleyebilir.\n
+        Lütfen yalnızca değiştirilemez konumun odağını ekleyin. Eklemek için, tanıma tıklaması sırasında algılanan odak giriş adının üzerine tıklamanız yeterlidir.\n
+        Yalnızca Android 7 ve üzeri sürümleri destekler.</item>
+        <item>
+        Özel hareketler:\n
+        Yerleşik veya genişletilmiş özelliklerin herhangi birini hareket olarak özelleştirebilirsiniz.\n
+        Bir hareket şemasını içe aktararak hareketleri hızlıca değiştirebilirsiniz.\n
+        Hareket içe aktarıldıktan sonra hareket ayarlarından yapılandırılması gerekir; ancak bundan sonra hareket şeması değişikliği geçerli olur.\n
+        Genel ayarlardaki işlem önerilerine aşina değilseniz, hareketi özelleştirerek değiştirebilirsiniz.</item>
+        <item>
+        İki adımlı hareketler (üye işlevi):\n
+        İki adımlı hareket, genel bir hareket işlemi tamamlandıktan hemen sonra ikinci bir hareketin hızlıca gerçekleştirilmesini sağlayan bir işlemdir.\n
+        Hareket ayarlarından, iki adımlı hareketler bölümünden etkinleştirilebilir veya özelleştirilebilir.\n
+        İki adımlı hareket etkinleştirildikten sonra, ilk hareket tamamlandıktan sonra ikinci adımı beklemek için yarım saniyelik bir gecikme olur.\n
+        Odak taşıma hareketleri gibi hız gerektiren hareketleri iki adımlı hareket olarak ayarlamayın.</item>
+        <item>
+        Sesli komutları kaydet:\n
+        Sesli asistanı başlatıp Kayıt komutu deyin. Ardından açmak istediğiniz uygulamaları sırayla söyleyin veya hızlı sesli komut oluşturmak için odak anahtar sözcüklerine tıklayın. Tüm komutları söyledikten sonra Kaydı sonlandır deyin. Komut adını girmeniz istendiğinde komutun adını söyleyin ve son olarak Onayla deyin.\n
+        Kayıt sırasında tanınmayan komutları yeniden söylemeniz yeterlidir.\n
+        Kaydedilen komutlar, Gelişmiş ayarlar, Sesli asistan ve çeviri ayarları, Sesli komut ayarları bölümünden değiştirilebilir.</item>
+        <item>
+        Sohbet mesajlarını otomatik oku:\n
+        Üye olmayan kullanıcılar, sohbet uygulamalarında yeni mesajları otomatik olarak okutabilir.\n
+        Üyeler ayrıca canlı yayın uygulamalarındaki mesajları da otomatik olarak okutabilir. Şu anda Douyin, Huoshan ve Now gibi uygulamalar desteklenmektedir.\n
+        İçerik okuma ayarları, Sohbet mesajlarını otomatik okuma ayarları bölümünden bu özelliği açıp kapatabilirsiniz.</item>
+
     </string-array>
-    <string-array name="voice_helper_help_items">
-        <item>Söylenen programı aç: aç uygulama adı</item>
-        <item>Söylenen uygulamayı yükle: Yükle uygulama adı</item>
-        <item>Söylenen uygulamayı kaldır: kaldır uygulama adı</item>
-        <item>Herşeyi oku: ekranın tamamını oku</item>
-        <item>Yüksek sesle oku: yüksek sesle oku ve imleci takip et</item>
-        <item>"Işık seviyesi: çevredeki ışık seviyesini oku."</item>
-        <item>Tıkla: odaklanılan öğeyi etkinleştir.</item>
-        <item>Belli öğeyi etkinleştir: belli isimdeki öğeyi etkinleştir</item>
-        <item>Odaklanılan öğeyi kopyala: Odaklanılan öğeyi panoya kopyala</item>
-        <item>Çevir: Şu anda odaklanılmış metni çevir.</item>
-        <item>Çevir dil adı: Odaklanılan metni belirli bir dile çevir</item>
-        <item>Seç: belirlenen metni seçer</item>
-        <item>Qq WeChat sohbet penceresinde bir mesaj gönder: Merhaba gönder</item>
-        <item>Metin Gir: Konuşulan metni metin kutusuna girer.</item>
-        <item>Uzun girdi: Uzun sesli yazdırma modu</item>
-        <item>Hava durumunu kontrol et: hava durumunu kontrol eder</item>
-        <item>Bileti kontrol et: Tren biletlerini kontrol eder.</item>
-        <item>Tarifi bul: söylenen yemek tarifini bulur.</item>
-        <item>Şaka yap: rastgele bir şaka yapar.</item>
-        <item>Yanıtı kopyala: söylenen komutun yanıtını kopyalar.</item>
-        <item>Keşfedilmeyi bekleyin daha çok özellik var.</item>
-    </string-array>
+
     <string-array name="code_help_items">
         <item>
-        解说多功能手势和插件以lua语法配合解说专有API实现一个手势多个功能。\n
-        如果对lua和androlua比较熟悉，还可以实现更多功能，本文档只讲述专有API部分。
+        Jieshuo\'nun çok işlevli hareketleri ve eklentileri, Lua sözdizimi ile Jieshuo\'ya özgü API\'leri kullanarak tek bir hareketin birden fazla işlev gerçekleştirmesini sağlar.\n
+        Lua ve AndroLua\'ya aşina olanlar daha fazla işlev gerçekleştirebilir. Bu belgede yalnızca özel API kısmı anlatılmaktadır.
         </item>
         <item>
-        基本概念，\n
-        service，辅助功能服务，是这个读屏服务的核心，各个功能都是以这个服务为核心。
+        Temel Kavramlar:\n
+        service: Erişilebilirlik hizmeti, bu ekran okuyucu hizmetinin çekirdeğidir; tüm işlevler bu hizmeti merkez alır.
         </item>
         <item>
-        参数类型说明，\n
-        node，当前焦点，也就是当前获得辅助功能焦点的节点，一般操作都是针对这个焦点的。\n
-        bool，布尔值，true或者false。\n
-        text，文字内容。
+        Parametre türü açıklaması:\n
+        node: Mevcut odak, yani şu anda erişilebilirlik odağına sahip olan düğümdür ve genel işlemler genellikle bu odak üzerinde gerçekleştirilir.\n
+        bool: Bool değeri, true veya false.\n
+        text: Metin içeriği.
         </item>
         <item>
-        return，返回，通知读屏你是否希望读屏执行该手势的默认操作。\n
-        返回true则拦截该手势，false返回上一层执行，如在单程序手势返回false，则由全局手势接管处理，全局手势返回false，由默认手势处理。
+        return: Bir değer döndürür ve ekran okuyucuya, bu hareketin varsayılan işlemini gerçekleştirmesini isteyip istemediğini bildirir.\n
+        true dönerse bu hareket engellenir, false dönerse işlem bir üst katmanda yürütülür. Örneğin, uygulamaya özgü harekete false dönerse, işlemi genel hareket devralır, genel hareket de false dönerse işlem varsayılan hareket tarafından yürütülür.
         </item>
         <item>
-        常用命令，\n
-        service.execute("命令",node)\n
-        这个命令就是解说为了简化开发内置的一些指令，如果执行成功返回true，失败返回false。
+        Sık kullanılan komutlar:\n
+        service.execute("komut",node)\n
+        Bu komut, Jieshuo\'nun geliştirmeyi basitleştirmek için içeriğe dahil ettiği bazı talimatlardır. Eğer başarıyla çalıştırılırsa true, başarısız olursa false değeri döner.
         </item>
         <item>
-        service.postExecute(时间,"命令",node)\n
-        延时执行命令，
+        service.postExecute(zaman,"komut",node)\n
+        Komutu gecikmeli olarak çalıştırır.
         </item>
         <item>
         text=service.getText(node)\n
-        获取指定节点的文字信息。
+        Belirtilen düğümün metin bilgisini alır.
         </item>
         <item>
         service.setText(node,text)\n
-        设置指定焦点输入框文字内容。
+        Belirtilen odaktaki metin kutusunun metin içeriğini ayarlar.
         </item>
         <item>
         service.setText(text)\n
-        设置当前界面焦点输入框文字内容。
+        Mevcut ekrandaki odaklanmış metin kutusunun metin içeriğini ayarlar.
         </item>
         <item>
         service.copy()\n
-        复制当前焦点的文字内容到剪切板。
+        Mevcut odaktaki metin içeriğini panoya kopyalar.
         </item>
         <item>
         service.appendCopy()\n
-        追加复制当前焦点的文字内容到剪切板。
+        Mevcut odaktaki metin içeriğini panoya ek kopyalar.
         </item>
         <item>
         service.copy(text)\n
-        复制指定的文字内容到剪切板。
+        Belirtilen metin içeriğini panoya kopyalar.
         </item>
         <item>
         service.appendCopy(text)\n
-        追加复制指定的文字内容到剪切板。
+        Belirtilen metin içeriğini panoya ek kopyalar.
         </item>
         <item>
         service.paste()\n
-        将剪切板内容粘贴到当前界面的输入框。
+        Panodaki içeriği mevcut ekrandaki metin kutusuna yapıştırır.
         </item>
         <item>
         service.paste(node)\n
-        将剪切板内容粘贴到指定的输入框。
+        Panodaki içeriği belirtilen metin kutusuna yapıştırır.
         </item>
         <item>
         service.toNext()\n
-        下一个焦点。
+        Bir sonraki odak.
         </item>
         <item>
         service.toNext(node,bool)\n
-        指定节点下一个焦点，bool为true查找子节点，为false不查找子节点。
+        Belirtilen düğümden sonraki odağı bulur. bool değeri true ise alt düğümler de aranır; false ise alt düğümler aranmaz.
         </item>
         <item>
         service.toPrevious()\n
-        上一个焦点。
+        Bir önceki odak.
         </item>
         <item>
         service.toPrevious(node,bool)\n
-        指定节点上一个焦点，bool为true查找子节点，为false不查找子节点。
+        Belirtilen düğümden önceki odağı bulur. bool değeri true ise alt düğümler de aranır, false ise alt düğümler aranmaz.
         </item>
         <item>
         service.toNextChar()\n
-        下一个字符。
+        Bir sonraki karakter.
         </item>
         <item>
         service.toPreviousChar()\n
-        上一个字符。
+        Bir önceki karakter.
         </item>
         <item>
         service.toNextLine()\n
-        下一行。
+        Bir sonraki satır.
         </item>
         <item>
         service.toPreviousLine()\n
-        上一行。
+        Bir önceki satır.
         </item>
         <item>
         service.toTextStart()\n
-        到文字开头。
+        Metnin başına git.
         </item>
         <item>
         service.toTextEnd()\n
-        到文字结尾。
+        Metnin sonuna git.
         </item>
         <item>
         service.toListViewStart()\n
-        到列表开头。
+        Listenin başına git.
         </item>
         <item>
         service.toListViewEnd()\n
-        到列表结尾。
+        Listenin sonuna git.
         </item>
         <item>
         service.getRootNodeInfo()\n
-        获取根节点。
+        Kök düğümü alır.
         </item>
         <item>
         service.ocr(node)\n
-        文字识别指定节点，仅会员可用。
+        Belirtilen düğüm üzerinde metin tanıma yapar. Yalnızca üyeler tarafından kullanılabilir.
         </item>
         <item>
         service.setTimerMode(bool)\n
-        开启或关闭计时器模式，bool为true开启，false为关闭。
+        Zamanlayıcı modunu açar veya kapatır. bool değeri true ise açılır, false ise kapatılır.
         </item>
         <item>
         service.setAutoReadEnabled(bool)\n
-        开启或关闭阅读模式，bool为true开启，false为关闭。
+        Okuma modunu açar veya kapatır. bool değeri true ise açılır, false ise kapatılır.
         </item>
         <item>
         service.setAutoNext(bool)\n
-        开启或关闭自动浏览模式，bool为true开启，false为关闭。
+        Otomatik tarama modunu açar veya kapatır. bool değeri true ise açılır, false ise kapatılır.
         </item>
         <item>
         bool=service.isEditView(node)\n
-        判断当前节点是否为编辑框。
+        Mevcut düğümün bir metin kutusu olup olmadığını kontrol eder.
         </item>
         <item>
         bool=service.isSeekBar(node)\n
-        判断当前节点是否为进度滑块。
+        Mevcut düğümün bir ilerleme kaydırıcısı olup olmadığını kontrol eder.
         </item>
         <item>
         bool=service.isListView(node)\n
-        判断当前节点是否为列表。
+        Mevcut düğümün bir liste olup olmadığını kontrol eder.
         </item>
         <item>
         bool=service.isInListView(node)\n
-        判断当前节点是否在列表中。
+        Mevcut düğümün bir listenin içinde olup olmadığını kontrol eder.
         </item>
         <item>
         bool=service.isInWebView(node)\n
-        判断当前节点是否在网页中。
+        Mevcut düğümün bir web sayfasının içinde olup olmadığını kontrol eder.
         </item>
         <item>
         bool=service.isClick(node)\n
-        判断当前节点是否可以点击。
+        Mevcut düğümün tıklanabilir olup olmadığını kontrol eder.
         </item>
         <item>
         service.toClick()\n
-        点击当前焦点，在安卓7以上优先使用模拟手点击焦点。
+        Mevcut odaktaki öğeye tıklar. Android 7 ve üzeri sürümlerde öncelikli olarak simüle edilmiş dokunma ile odaktaki öğeye tıklanır.
         </item>
         <item>
         service.toClick(node)\n
-        点击指定节点。
+        Belirtilen düğüme tıklar.
         </item>
         <item>
         service.toLongClick()\n
-        长当前焦点。
+        Mevcut odaktaki öğeye uzun basar.
         </item>
         <item>
         service.toLongClick(node)\n
-        长按指定节点。
+        Belirtilen düğüme uzun basar.
         </item>
         <item>
         service.toBack()\n
-        返回。
+        Geri git işlemini gerçekleştirir.
         </item>
         <item>
         service.toHome()\n
-        返回主屏幕。
+        Ana ekrana git işlemini gerçekleştirir.
         </item>
         <item>
         service.toNotification()\n
-        打开通知栏。
+        Bildirim çubuğunu aç işlemini gerçekleştirir.
         </item>
         <item>
         service.toParent()\n
-        打开最近任务列表。
+        Son kullanılan uygulamalar listesini aç işlemini gerçekleştirir.
         </item>
         <item>
         service.scrollBackward(node)\n
-        向后滚动。
+        Geriye doğru kaydırma işlemini gerçekleştirir.
         </item>
         <item>
         service.scrollForward(node)\n
-        向前滚动。
+        İleriye doğru kaydırma işlemini gerçekleştirir.
         </item>
         <item>
         service.loadGesturePackage(name)\n
-        载入手势方案。
+        Hareket şemasını etkinleştirir.
         </item>
         <item>
         service.click(x,y)\n
-        模拟人手点击屏幕指定位置，仅安卓7以上可用。
+        Ekranda belirtilen bir konuma tıklamayı simüle eder. Yalnızca Android 7 ve üzeri sürümlerde kullanılabilir.
         </item>
         <item>
         service.longClick(x,y)\n
-        模拟人手长按屏幕指定位置，仅安卓7以上可用。
+        Ekranda belirtilen bir konuma uzun basmayı simüle eder. Yalnızca Android 7 ve üzeri sürümlerde kullanılabilir.
         </item>
         <item>
         service.press(x,y,t)\n
-        模拟人手在屏幕指定位置按住指定时间，仅安卓7以上可用。
+        Ekranda belirtilen bir konuma, belirtilen süre boyunca basılı tutmayı simüle eder. Yalnızca Android 7 ve üzeri sürümlerde kullanılabilir.
         </item>
         <item>
         service.swipe(x1,y1,x2,y2,t)\n
-        模式人手从一个位置用指定时间滑动到另一个位置，仅安卓7以上可用。
+        Bir konumdan başka bir konuma, belirtilen süre içinde kaydırmayı simüle eder. Yalnızca Android 7 ve üzeri sürümlerde kullanılabilir.
         </item>
         <item>
-        代码控制语句。
+        Kod kontrol ifadeleri.
         </item>
         <item>
-        if 条件 then
-        要执行的代码\n
+        if koşul then
+        Çalıştırılacak kod\n
         end\n
-        满足指定条件执行中间的代码。\n
-        如，\n
+        Belirtilen koşul sağlanırsa, aradaki kod çalıştırılır.\n
+        Örneğin:\n
         if service.isEditView(node) then
-          service.execute("拆分编辑",node)\n
+          service.execute("Granular editing mode",node)\n
         return true\n
         end\n
-        这句代码意思是，当焦点为编辑框时打开拆分编辑。
+        Bu kodun anlamı, odak bir metin kutusundayken Ayrıntılı düzenleme modunu açmaktır.
         </item>
         <item>
-        for n=1,重复次数 do\n
-        要执行代码\n
+        for n=1, Tekrar sayısı do\n
+        Çalıştırılacak kod\n
         end\n
-        重复指定代码一定次数\n
-        如，\n
+        Belirtilen kodu belirli sayıda tekrarlar.\n
+        Örneğin:\n
         for n=1,10 do\n
         service.toBack()\n
         end\n
-        重复返回10次。
+        Geri git işlemini 10 kez tekrarlar.
         </item>
         <item>
-        定义函数，\n
-        function 函数名称(参数)\n
-        函数代码\n
+        İşlev tanımla:\n
+        function İşlev adı(Parametre)\n
+        İşlev kodu\n
         end
         </item>
         <item>
-        函数是代码的功能块，可以有效的重复利用代码。\n
-        如，下边是一个向列表添加数据的函数，在手势代码中，可以用于向一个列表添加重复的代码。\n
+        İşlev, kodun işlevsel bir bloğudur ve kodun tekrar kullanılmasını etkili bir şekilde sağlar.\n
+        Örneğin, aşağıda bir listeye veri ekleyen bir işlev bulunmaktadır. Hareket kodunda bu işlev, bir listeye tekrar eden kodları eklemek için kullanılabilir.\n
         function append(t1,t2)\n
         for k,v in ipairs(t2) do\n
         table.insert(t1,v)\n
-        end \n
-        end \n
-        点击列表={}\n
-        按钮列表={"%点击","%返回"}\n
-        for n=1,10 do\n
-        append(点击列表,按钮列表)\n
         end\n
-        向点击列表重复添加10次按钮列表的内容。
+        end\n
+        Listeye tıkla={}\n
+        Düğme listesi={"%Click","%Go back"}\n
+        for n=1,10 do\n
+        append(Listeye tıkla,Düğme listesi)\n
+        end\n
+        Düğme listesi içeriğini tıklama listesine 10 kez tekrar ekler.
         </item>
         <item>
-        function 滑动()\n
+        function kaydır()\n
         service.swipe(500,300,500,1000,1000)\n
         return true\n
         end\n
-        模拟手在屏幕上滑动，可以在手势代码中使用，\n
-        service.click({{">微信","%滑动"}})\n
-        打开微信模拟在屏幕从上向下滑动。
+        Ekranda kaydırma hareketini simüle eder. Hareket kodlarında kullanılabilir.\n
+        service.click({{">WeChat","%Direct swipe up"}})\n
+        WeChat uygulamasını açtıktan sonra ekranda yukarıdan aşağıya doğru bir kaydırma hareketini simüle eder.
         </item>
         <item>
-        自动点击，\n
-        service.click({按钮列表})\n
-        自动依次查找点击按钮列表的按钮，\n
-        按钮名称支持一些符号进行通配，\n
-        如前面加#(井号)，表示搜索的是自定义标签，\n
-        前边或后边加*(星号)表示前边或后边还有其他字符，\n
-        后边加#(井号)表示按钮次序，\n
-        后边加@(圈a)表示只在某一个程序查找，\n
-        加$(美元)表示执行完成后延时。\n
-        参数支持多个表，按顺序查找，\n
-        如果查找成功返回true，失败返回false。\n
-        完整说明见后边，
+        Otomatik tıklama:\n
+        service.click({Düğme listesi})\n
+        Düğme listesindeki düğmeleri otomatik olarak sırayla bulur ve tıklar.\n
+        Düğme adları, joker karakter olarak bazı sembollerin kullanımını destekler.\n
+        Başına # (diyez işareti) eklenmesi, özel bir etiketin arandığını belirtir.\n
+        Başına veya sonuna * (yıldız işareti) eklenmesi, önünde veya arkasında başka karakterlerin de bulunabileceğini belirtir.\n
+        Sonuna # (diyez işareti) eklenmesi, düğmenin sırasını belirtir.\n
+        Sonuna @ (et işareti) eklenmesi, aramanın yalnızca belirli bir uygulamada yapılacağını belirtir.\n
+        $ (dolar işareti) eklenmesi, işlem tamamlandıktan sonra gecikme uygulanacağını belirtir.\n
+        Parametre birden fazla tabloyu destekler, sırayla aranır.\n
+        Arama başarılı olursa true, başarısız olursa false değerini döndürür.\n
+        Ayrıntılı açıklama aşağıda yer almaktadır.
         </item>
         <item>
-        延时点击，\n
-        service.postClick(时间,{按钮列表})\n
-        延时一定时间执行点击，时间单位为毫秒，按钮列表定义与click相同，\n
-        没有返回值。
+        Gecikmeli tıklama:\n
+        service.postClick(Süre,{Düğme listesi})\n
+        Belirli bir süre bekledikten sonra tıklama işlemini gerçekleştirir. Süre birimi milisaniyedir. Düğme listesinin tanımı click komutuyla aynıdır.\n
+        Dönüş değeri yoktur.
         </item>
         <item>
-        service.plugin("插件名称",node)\n
-        执行一个插件，\n
-        返回插件自定义返回的值。
+        service.plugin("Eklenti adı",node)\n
+        Bir eklentiyi çalıştırır.\n
+        Eklentinin tanımladığı dönüş değerini döndürür.
         </item>
         <item>
-        解说手势以自动点击最为灵活，基础形式是
+        Jieshuo hareketleri içinde otomatik tıklama en esnek olanıdır. Temel biçimi şöyledir.
         </item>
         <item>
-        按钮列表={}\n
-        service.click(按钮列表)\n
+        Düğme listesi={}\n
+        service.click(Düğme listesi)\n
         return true
         </item>
         <item>
-        下边两行是固定的，自己只需要修改按钮列表即可，\n
-        按钮列表格式是用英文花括号或者叫大括号括起来的一些按钮名称和符号组成，
+        Aşağıdaki iki satır sabittir, yalnızca düğme listesini değiştirmeniz yeterlidir.\n
+        Düğme listesi biçimi, İngilizce süslü parantezler arasına alınan düğme adları ve sembollerden oluşur.
         </item>
         <item>
-        最简单的例子，
+        En basit örnek:
         </item>
         <item>
-        按钮列表={"确定"}\n
-        service.click(按钮列表)\n
+        Düğme listesi={"Tamam"}\n
+        service.click(Düğme listesi)\n
         return true
         </item>
         <item>
-        这个代码就能点击屏幕上的确定按钮，
+        Bu kod, ekrandaki Tamam düğmesine tıklayabilir.
         </item>
         <item>
-        按钮列表={\n
-        "确定",\n
-        "完成"\n
+        Düğme listesi={\n
+        "Tamam",\n
+        "Bitti"\n
         }
-        service.click(按钮列表)\n
+        service.click(Düğme listesi)\n
         return true
         </item>
         <item>
-        这是第一级花括号，这个是如果有确定点击确定，没有确定就点击完成，如果没有确定，就继续找完成，依次类推
+        Bu, birinci seviye süslü parantezdir. Eğer Tamam varsa ona tıklar; Tamam yoksa Bitti düğmesine tıklar. Bulamazsa listedeki sonraki düğmeyi aynı şekilde aramaya devam eder.
         </item>
         <item>
-        有时候我们需要连续点击一系列按钮实现一些功能，这也是自动点击的优势，
+        Bazen belirli bir işlevi gerçekleştirmek için art arda bir dizi düğmeye tıklamamız gerekir; bu da otomatik tıklamanın avantajlarından biridir.
         </item>
         <item>
-        按钮列表={\n
-        {"群资料卡","文件"}\n
+        Düğme listesi={\n
+        {"Grup bilgi kartı","Dosya"}\n
         }
-        service.click(按钮列表)\n
+        service.click(Düğme listesi)\n
         return true
         </item>
         <item>
-        这是二级花括号，在二级花括号中的按钮会被依次点击，直到某一个按钮不存在停止，
+        Bu, ikinci seviye süslü parantezdir. İkinci seviye süslü parantez içindeki düğmeler sırayla tıklanır; düğmelerden biri bulunamadığında işlem durur.
         </item>
         <item>
-        在花括号中嵌套括号可以实现连续点击，
+        Süslü parantezlerin içine başka parantezler yerleştirerek ardışık tıklama gerçekleştirilebilir.
         </item>
         <item>
-        在按钮列表中我们用一些符号来增强功能，
+        Düğme listesinde, işlevleri geliştirmek için bazı özel semboller kullanırız.
         </item>
         <item>
-        最常用的是 * 星号，英文星号，这个符号在按钮文字的前后，表示可以有其它内容
+        En sık kullanılan * yıldız işaretidir. Bu, İngilizce yıldız karakteridir. Bu sembol düğme metninin başına veya sonuna eklendiğinde, başka içeriklerin de bulunabileceğini ifade eder.
         </item>
         <item>
-        比如，在QQ主界面要点击，解说读屏交流群，而这个列表内容有时候后面会有99条未读之类内容，这时候就要写成，
+        Örneğin, QQ uygulamasının ana ekranında “Jieshuo Ekran Okuyucu Sohbet Grubu” öğesine tıklamak istiyorsunuz. Ancak bu liste öğesinin sonunda bazen “99 okunmamış mesaj” gibi ek bilgiler bulunabilir. Bu durumda ifade şu şekilde yazılmalıdır.
         </item>
         <item>
-        解说读屏交流群*
+        Jieshuo Ekran Okuyucu Sohbet Grubu*
         </item>
         <item>
-        # 井号，表示第几个结果，有时候一个界面有很多个名字一样的按钮，这时候需要用井号来说明点击第几个，
+        #  Diyez işareti, kaçıncı sonucun seçileceğini belirtir. Bazen aynı ekranda adı aynı olan birden fazla düğme bulunur. Bu durumda, hangi sıradaki düğmeye tıklanacağını belirtmek için diyez işareti kullanılır.
         </item>
         <item>
-        如，确定#1，表示第一个，也可以是负数，如确定#-1，表示最后一个。
+        Örneğin, Tamam#1 ilk öğeyi belirtir. Negatif sayılar da kullanılabilir; Tamam#-1 ise son öğeyi belirtir.
         </item>
         <item>
-        这个井号在文字开头表示要查找的是按钮的标签，而不是按钮的名字，比如有的按钮没有名字，可以自己添加标签，并使用标签查找，
+        Metnin başındaki diyez işareti, aranacak olanın düğmenin adı değil, etiketi olduğunu belirtir. Örneğin, bazı düğmelerin adı olmayabilir. Bu durumda kendiniz bir etiket ekleyebilir ve aramayı bu etiket üzerinden yapabilirsiniz.
         </item>
         <item>
-        符号中英文竖线|，表示或，也就是如果有竖线前边的点击前边的，没有就点击后边的，\n
-        就拿刚才确定和完成的例子，可以简写为，\n
-        确定|完成\n
-        点击 确定 或者 完成，
+        | Dikey çizgi sembolü, “veya” anlamına gelir. Yani dikey çizginin solundaki düğme varsa ona tıklanır; yoksa sağındaki düğmeye tıklanır.\n
+        Az önceki Tamam ve Bitti örneğini ele alırsak, şu şekilde kısaltılabilir:\n
+        Tamam|Bitti\n
+        Tamam veya Bitti düğmesine tıklar.
         </item>
         <item>
-        &amp; 表示和，也就是只有有&amp;符号后边内容的界面，才点击前边内容的按钮，
+        &amp; İşareti “ve” anlamına gelir. Yani yalnızca &amp; işaretinden sonraki içerik bulunan ekranda, önceki içeriğe ait düğmeye tıklanır.
         </item>
         <item>
-        确定&amp;*退出*\n
-        表示，只有这个界面有退出字样，比如确定退出吗，才点击确定，而没有退出两个字就不执行，
+        Tamam&amp;*Çıkış*\n
+        Bu, yalnızca ekranda “Çıkış” ifadesi bulunduğunda geçerlidir. Örneğin ekranda “Çıkmak istediğinizden emin misiniz?” yazıyorsa “Tamam” düğmesine tıklanır. Eğer ekranda “Çıkış” ifadesi yoksa bu işlem gerçekleştirilmez.
         </item>
         <item>
-        &amp;后边加叹号加关键字表示不包含后边内容时执行，\n
-        确定&amp;!*退出*\n
-        表示，只有这个界面没有退出字样时，才点击确定，而有退出两个字就不执行,和上一个情况相反，
+        &amp; İşaretinden sonra ünlem işareti ve bir anahtar sözcük eklenmesi, yalnızca ekranda bu anahtar sözcük bulunmadığında işlemin gerçekleştirileceği anlamına gelir.\n
+        Tamam&amp;!*Çıkış*\n
+        Bu, yalnızca ekranda “Çıkış” ifadesi bulunmadığında “Tamam” düğmesine tıklanacağı anlamına gelir. Eğer ekranda “Çıkış” ifadesi varsa işlem gerçekleştirilmez. Bu, bir önceki durumun tam tersidir.
         </item>
         <item>
-        &amp;符号在前表示检查当前焦点类型，\n
-        &amp;可编辑\n
-        &amp;可点击\n
-        &amp;列表\n
-        &amp;列表项目\n
-        &amp;编辑框\n
-        这个编辑框是弹出输入法的编辑框，
+        &amp; işareti başta kullanıldığında, mevcut odağın türünü kontrol etmeyi belirtir.\n
+        &amp;Düzenlenebilir\n
+        &amp;Tıklanabilir\n
+        &amp;Liste\n
+        &amp;Liste öğesi\n
+        &amp;Metin kutusu\n
+        Buradaki metin kutusu, klavyeyi açan metin giriş alanıdır.
         </item>
         <item>
-        $美元符号，这个符号在文字后边表示点击该按钮后等待多长时间，执行下一步操作，
+        $ Dolar işareti, düğme adının sonuna eklendiğinde; o düğmeye tıklandıktan sonra bir sonraki işlemi gerçekleştirmeden önce ne kadar bekleneceğini belirtir.
         </item>
         <item>
-        "群资料卡$2000","文件"\n
-        表示点击群资料卡卡后2秒点击文件，
+        "Grup bilgi kartı$2000","Dosya"\n
+        Bu, grup bilgi kartına tıklandıktan 2 saniye sonra Dosya düğmesine tıklanacağı anlamına gelir.
         </item>
         <item>
-        &lt; 小于号，在后边表示重复执行，重复点击按钮多少次，\n
-        如
-        下一曲&lt;10\n
-        就重复点击下一曲十次，
+        &lt; Küçüktür işareti bir ifadenin sonuna eklendiğinde, işlemin tekrar edileceğini; yani düğmeye kaç kez tıklanacağını belirtir.\n
+        Örneğin:\n
+        Sonraki medya&lt;10\n
+        Yani Sonraki medya düğmesine art arda 10 kez tıklanır.
         </item>
         <item>
-        小于号在前边表示只定位，不点击。\n
-        &lt;确定\n
-        找到确定但是不点击。
+        Küçüktür işareti, başta kullanıldığında yalnızca hedef öğeyi bulur ve üzerine odaklanır; ancak tıklamaz.\n
+        &lt;Tamam\n
+        Tamam düğmesini bul, ancak tıklama anlamına gelir.
         </item>
         <item>
-        > 大于号，大于号在后边表示，等待次数符，\n
-        "群资料卡","文件>10"\n
-        手机反应有快有慢，用这个符号可以等待一定时间，这个代码表示，点击群资料卡后等待十秒，十秒以内以内如果出现文件就立即点击，如果超时就停止执行，
+        > Büyüktür işareti, bir ifadenin sonuna eklendiğinde; bekleme sayısını belirten bir semboldür.\n
+        "Grup bilgi kartı","Dosya>10"\n
+        Telefonun tepki hızı bazen hızlı, bazen yavaş olabilir. Bu sembol, belirli bir süre beklemek için kullanılır. Bu kodun anlamı şudur: Grup bilgi kartına tıkladıktan sonra 10 saniye beklenir. Bu 10 saniye içinde Dosya düğmesi görünür görünmez hemen tıklanır. Eğer 10 saniye içinde görünmezse, işlem zaman aşımına uğrar ve yürütme durdurulur.
         </item>
         <item>
-        在开头的大于号可以打开程序，\n
-        >微信\n
-        打开微信，\n
+        Baştaki büyüktür işareti, bir uygulamayı açmak için kullanılabilir.\n
+        >WeChat\n
+        WeChat uygulamasını açar.\n
         >QQ\n
-        打开QQ，
+        QQ uygulamasını açar.
         </item>
         <item>
-        还有一些扩展符号，可以执行其它功能，\n
-        % 可以执行一些常用指令，\n
-        比如，\n
-        %复制\n
-        可以复制，\n
-        %全文朗读\n
-        可以全屏朗读，
+        Ayrıca başka işlevleri yerine getirebilen bazı ek semboller de vardır.\n
+        % İşareti, bazı sık kullanılan komutları çalıştırabilir.\n
+        Örneğin:\n
+        %Copy\n
+        Kopyalama yapabilir.\n
+        %Read everything\n
+        Ekrandaki tüm içeriği okuyabilir.
         </item>
         <item>
-        %还可以执行脚本中指定的函数，函数返回true表示继续执行，false停止继续执行，
+        % İşareti ayrıca, betik içinde tanımlanmış belirli bir işlevi da çalıştırabilir. İşlevi true döndürürse betiğin yürütülmesine devam edilir, false döndürürse yürütme durdurulur.\n
+        %Özel-İşlev-Adı şeklinde kullanılır.
         </item>
         <item>
-        []方括号包括的内容表示模拟直接点击，和使用辅助功能点击不同，直接点击可以解决一部分焦点不能点击的问题，\n
-        [播放]\n
-        模拟直接点击播放按钮，\n
-        [%点击]\n
-        模拟直接点击当前焦点
+        % ile çağrılan işlevleri parametre de alabilir. İşlevi true döndürürse betiğin yürütülmesine devam edilir, false döndürürse yürütme durdurulur.\n
+        %Özel-İşlev-Adı(parametre) şeklinde kullanılır.
         </item>
         <item>
-        [x,y]方括号包含两个数字表示模拟点击指定位置，可以用整数表示绝对位置，或者用小数表示相对位置，\n
+        [] Köşeli parantez içine alınan içerik, doğrudan tıklamayı simüle etmek anlamına gelir. Bu, erişilebilirlik hizmetiyle yapılan tıklamadan farklıdır. Doğrudan tıklama, bazı odak öğelerinin normal yöntemle tıklanamaması sorununu çözebilir.\n
+        [Oynat]\n
+        Oynat düğmesine doğrudan tıklamayı simüle eder.\n
+        [%Click]\n
+        Mevcut odağı doğrudan tıklamayı simüle eder.
+        </item>
+        <item>
+        [t] Köşeli parantez içinde bir sayı yazılması, mevcut odaktaki öğeye belirli bir süre boyunca uzun basmayı simüle etmek anlamına gelir. Parametre, milisaniye cinsinden süreyi ifade eder.\n
+        [6000]\n
+        Mevcut odaktaki öğeye 6000 milisaniye boyunca uzun basmayı simüle eder.
+        </item>
+        <item>
+        [x,y] Köşeli parantez içinde iki sayı bulunması, belirtilen ekrandaki konuma tıklamayı simüle etmek anlamına gelir. Sayılar tam sayı olarak verilirse mutlak koordinatları, ondalık sayı olarak verilirse göreli koordinatları ifade eder.\n
         [300,500]\n
-        模拟点击从左算300像素，从上算500像素的位置，\n
+        Ekranın sol kenarından 300 piksel, üst kenarından ise 500 piksel olan konuma tıklamayı simüle eder.\n
         [0.3,0.5]\n
-        模拟点击从左算 0.3 个屏幕宽度，从上算 0.5 个屏幕高度的位置，
+        Ekranın sol kenarından ekran genişliğinin 0,3 katı, üst kenarından ise ekran yüksekliğinin 0,5 katı olan konuma tıklamayı simüle eder.
         </item>
         <item>
-        [x,y,t]方括号包含三个数字表示模拟点击指定位置指定时间，前两个意思和上一个相同，第三个是以毫秒为单位的时间，\n
+        [x,y,t] Köşeli parantez içinde üç sayı bulunması, belirtilen konuma belirtilen süre boyunca tıklamayı simüle etmek anlamına gelir. İlk iki sayının anlamı bir öncekiyle aynıdır; üçüncü sayı ise milisaniye cinsinden tıklama süresini belirtir.\n
         [300,500,1000]\n
-        模拟点击从左算 300 像素，从上算 500 像素的位置，持续 1000 毫秒
+        Ekranın sol kenarından 300 piksel, üst kenarından ise 500 piksel olan konuma 1000 milisaniye süreyle tıklamayı simüle eder.
         </item>
         <item>
-        [x1,y1,x2,y2,t]方括号包含五个数字表示用指定时间模拟从x1，y1滑动到x2,y2位置，可以用整数表示绝对位置，或者用小数表示相对位置，\n
+        [x1,y1,n,a] Köşeli parantez içinde dört parametre bulunması, a uygulamasında belirtilen x1, y1 koordinatına n kez tıklamayı simüle etmeyi ifade eder. Koordinatlar tam sayıyla belirtilirse mutlak konumu, ondalık sayıyla belirtilirse göreli konumu temsil eder.\n
+        [300,500,100,Douyin]\n
+        Douyin uygulamasında, ekranın sol kenarından 300 piksel, üst kenarından ise 500 piksel olan konuma tıklamayı simüle eder ve 100 kez tekrarlar. Eğer işlem sırasında Douyin\'den çıkılırsa, tıklama işlemi iptal edilir.\n
+        a parametresi isteğe bağlı ön ekler alabilir.\n
+            @Uygulama-Adı o anda belirtilen uygulamanın açık olup olmadığını kontrol eder.\n
+            &amp;AnahtarSözcük mevcut ekranda belirtilen anahtar sözcüğü içerip içermediğini kontrol eder.\n
+            !AnahtarSözcük mevcut ekranda belirtilen anahtar sözcüğün bulunmadığını kontrol eder.
+        </item>
+        <item>
+        [x1,y1,x2,y2,t] Köşeli parantez içinde beş sayı bulunması, belirtilen sürede x1, y1 konumundan x2, y2 konumuna kaydırma hareketini simüle etmeyi belirtir. Tam sayı ile mutlak konum, ondalıklı sayı ile de göreli konum belirtilebilir.\n
         [300,500,300,800,1000]\n
-        模拟从左算 300 像素，从上算 500 像素的位置，用 1000 毫秒时间滑动到 300,800 的位置，
+        Ekranın sol kenarından 300 piksel, üst kenarından ise 500 piksel olan konumdan, 1000 milisaniye sürede 300, 800 konumuna kaydırma hareketini simüle eder.
         </item>
         <item>
-        模拟滑动还可以指定滑动次数\n
+        [x1,y1,x2,y2,t,n] Kaydırma simülasyonunda ayrıca kaydırma sayısı da belirtilebilir.\n
         [300,500,300,800,1000,10]\n
-        模拟从左算 300 像素，从上算 500 像素的位置，用 1000 毫秒时间滑动到 300,800 的位置，10 次,
+        Ekranın sol kenarından 300 piksel, üst kenarından ise 500 piksel olan konumdan, 1000 milisaniye sürede 300, 800 konumuna 10 kez kaydırma hareketini simüle eder.
         </item>
         <item>
-        在手势执行中有时会有一些不同情况出现，比如打开QQ，点击解说读屏交流群，点击群资料卡，点击文件，\n
-        如果有群公告，会在点击群资料卡那一步卡住，不能执行，\n
-        这时需要分支代码来执行这些突发情况，\n
-        我只是手写例子，可能会有错字导致不能执行，理解意思就可以了，
+        [x1,y1,x2,y2,t,n,a] Kaydırma simülasyonu ayrıca belirli bir uygulamayla da sınırlandırılabilir.\n
+        [300,500,300,800,1000,10,Douyin]\n
+        Douyin uygulamasında olduğu tespit edilirse, ekranın sol kenarından 300 piksel, üst kenarından ise 500 piksel olan konumundan 300, 800 konumuna 1000 milisaniye sürede kaydırmayı simüle eder ve 10 kez tekrarlar. Eğer işlem sırasında Douyin\'den çıkılırsa, kaydırma işlemi iptal edilir.\n
+        a parametresi isteğe bağlı ön ekler alabilir.\n
+            @Uygulama-Adı o anda belirtilen uygulamanın açık olup olmadığını kontrol eder.\n
+            &amp;AnahtarSözcük mevcut ekranda belirtilen anahtar sözcüğü içerip içermediğini kontrol eder.\n
+            !AnahtarSözcük mevcut ekranda belirtilen anahtar sözcüğün bulunmadığını kontrol eder.
         </item>
         <item>
-        按钮列表={\n
+        [x1,y1,x2,y2,r,g,b,d] Köşeli parantez içinde bulunan sekiz parametre, x1, y1, x2, y2 koordinatlarıyla tanımlanan dikdörtgen alan içerisinde r, g, b renk değerini arayıp bulunduğunda tıklamayı belirtir. d parametresi ise renk toleransını belirtir.\n
+        [300,300,800,800,128,128,128,10]\n
+        </item>
+        <item>
+        Hareket yürütme sırasında bazen farklı durumlar ortaya çıkabilir. Örneğin: QQ uygulamasını aç, Jieshuo Ekran Okuyucu Sohbet Grubu, Grup bilgi kartı, Dosyaya tıklamak gibi.\n
+        Eğer bir grup duyurusu varsa, grup bilgi kartına tıklama adımında takılır ve işlem devam edemez.\n
+        Bu durumda, bu tür beklenmedik durumları ele almak için dallanma kodu yazılması gerekir.\n
+        Bu sadece elle yazdığım bir örnektir. Yazım hataları olabileceği için bazı komutlar çalışmayabilir. Anlamını kavramanız yeterli.
+        </item>
+        <item>
+        Düğme listesi={\n
         {
             ">QQ",\n
-        "解说读屏交流群*",\n
+        "Jieshuo Ekran Okuyucu Sohbet Grubu*",\n
         {
-              "我已阅读群公告|我知道了"\n
+              "Grup duyurusunu okudum|Anladım"\n
         },\n
-        "群资料卡",\n
-        "文件"\n
+        "Grup bilgi kartı",\n
+        "Dosya"\n
         }
         }
         </item>
         <item>
-        因为QQ版本不同，确定群公告按钮也不一样，\n
-        可以看到，在点击解说读屏交流群后，多了一对花括号括起来按钮，这个括号中的按钮，有则执行，没有则跳过，不影响后边按钮的执行，\n
-        如果分支中有复杂操作，或者多种场景，我们还可以套入多个括号，
+        QQ uygulamasının sürümleri farklı olduğu için, grup duyurusunu onaylama düğmesi de farklılık gösterebilir.\n
+        Gördüğünüz gibi, “Jieshuo Ekran Okuyucu Sohbet Grubu”na tıklandıktan sonra süslü parantez içine alınmış ek bir düğme grubu eklenmiştir. Parantez içindeki düğmeler varsa yürütülür, yoksa atlanır. Bu durum, sonraki düğmelerin yürütülmesini etkilemez.\n
+        Eğer dallanma içinde daha karmaşık işlemler veya birden fazla senaryo varsa, iç içe birden fazla süslü parantez de kullanabiliriz.
         </item>
         <item>
-        按钮列表={\n
+        Düğme listesi={\n
         {
             ">QQ",\n
-        "解说读屏交流群*",\n
+        "Jieshuo Ekran Okuyucu Sohbet Grubu*",\n
         {
-             { "我已阅读群公告","确定"},\n
-        { "我知道了","确定"},\n
+             { "Grup duyurusunu okudum","Tamam"},\n
+        { "Anladım","Tamam"},\n
         },\n
-        "群资料卡",\n
-        "文件"\n
+        "Grup bilgi kartı",\n
+        "Dosya"\n
         }
         }
         </item>502
     </string-array>
+
+    <string-array name="gesture_help_items">
+        <item>
+        Hareketle işlem yapmanın temel unsurları:\n
+        Tekli hareketler düz olmalı ve hareketler hızlı gerçekleştirilmelidir.\n
+        Birleşik hareketin ilk kısmı ekran uzunluğunun yarısından daha uzun olmalı; ikinci kısmı ise doğru yönde olduğu sürece herhangi bir açıyla yapılabilir.</item>
+        <item>
+        Birleşik hareketler:\n
+        Önce yukarı, sonra aşağı kaydır: Listedeki ilk öğeye odaklan.\n
+        Önce aşağı, sonra yukarı kaydır: Listedeki son öğeye odaklan.\n
+        Önce sola, sonra sağa kaydır: Son uygulamalar.\n
+        Önce sağa, sonra sola kaydır: Geri git.\n
+        Önce yukarı, sonra sağa kaydır: Eylem menüsü.\n
+        Önce aşağı, sonra sağa kaydır: Ana menü.\n
+        Önce yukarı, sonra sola kaydır: Eklentiler.\n
+        Önce aşağı, sonra sola kaydır: Sesli asistan.\n
+        Önce sola, sonra aşağı kaydır: Metin inceleme modu.\n
+        Önce sağa, sonra yukarı kaydır: Otomatik tarama.\n
+        Önce sola, sonra yukarı kaydır: Bildirim çubuğu.\n
+        Önce sağa, sonra aşağı kaydır: Liste tarama.
+        </item>
+        <item>
+        Çok parmaklı hareketler (yalnızca Android 11 ve üzeri sürümlerde desteklenmektedir):\n
+        İki parmakla iki kez dokun: Oynat veya duraklat.\n
+        Üç parmakla aşağı kaydır: Bildirim çubuğu.\n
+        Üç parmakla yukarı kaydır: Ana ekran.\n
+        Üç parmakla sola kaydır: Son uygulamalar.\n
+        Üç parmakla sağa kaydır: Hızlı ayarlar.\n
+        Dört parmakla aşağı kaydır: Listedeki son öğeye odaklan.\n
+        Dört parmakla yukarı kaydır: Listedeki ilk öğeye odaklan.\n
+        Dört parmakla sola kaydır: Çok parmaklı hareketleri etkinleştir veya devre dışı bırak.\n
+        Dört parmakla sağa kaydır: Çift tıklamayı simüle et.\n
+        Üç parmakla iki kez dokun: Otomatik tarama.\n
+        Dört parmakla iki kez dokun: Okuma modu.
+        </item>
+        <item>
+        Dokunarak odak taşıma modu hareketleri:\n
+        Tek dokunma: Odağı taşı.\n
+        Yukarı kaydır: Yukarı gezinme modu.\n
+        Aşağı kaydır: Aşağı gezinme modu.
+        </item>
+        <item>
+        Odak tarama modu hareketleri:\n
+        Yukarı: Önceki odak.\n
+        Aşağı: Sonraki odak.
+        </item>
+        <item>
+        QQ ve WeChat gelen araması:\n
+        Sola kaydır: Reddet.\n
+        Sağa kaydır: Yanıtla.
+        </item>
+        <item>
+        Telefon, QQ veya WeChat görüşmesi:\n
+        Sola kaydır: Aramayı sonlandır.\n
+        Sağa kaydır: Hoparlörü aç.
+        </item>
+        <item>
+        Liste:\n
+        Sola kaydır: Önceki sayfaya geç.\n
+        Sağa kaydır: Sonraki sayfaya geç.
+        </item>
+        <item>
+        İletişim kutusu:\n
+        Sola kaydır: İptal.\n
+        Sağa kaydır: Tamam.
+        </item>
+        <item>
+        İlerleme çubuğu:\n
+        Sola kaydır: Azalt.\n
+        Sağa kaydır: Artır.
+        </item>
+        <item>
+        Metin kutusu:\n
+        Sola kaydır: İmleci sola taşı.\n
+        Sağa kaydır: İmleci sağa taşı.
+        </item>
+        <item>
+        Metin inceleme modu hareketleri:\n
+        Tek dokunma: Mevcut karakteri oku.\n
+        Yukarı kaydır: Önceki satır.\n
+        Aşağı kaydır: Sonraki satır.\n
+        Sola kaydır: Önceki karakter.\n
+        Sağa kaydır: Sonraki karakter.\n
+        Önce sola, sonra sağa kaydır: Önceki sözcük.\n
+        Önce sağa, sonra sola kaydır: Sonraki sözcük.\n
+        Önce sola, sonra yukarı kaydır: Önceki paragraf.\n
+        Önce sağa, sonra aşağı kaydır: Sonraki paragraf.\n
+        Önce yukarı, sonra sağa kaydır: Metin seç.\n
+        Önce sola, sonra aşağı kaydır: Metin inceleme modundan çık.
+        </item>
+        <item>
+        Metin seçme hareketleri:\n
+        Tek dokunma: Mevcut karakteri oku.\n
+        Yukarı kaydır: Önceki satır.\n
+        Aşağı kaydır: Sonraki satır.\n
+        Sola kaydır: Önceki karakter.\n
+        Sağa kaydır: Sonraki karakter.\n
+        Önce sola, sonra sağa kaydır: Önceki sözcük.\n
+        Önce sağa, sonra sola kaydır: Sonraki sözcük.\n
+        Önce sola, sonra yukarı kaydır: Önceki paragraf.\n
+        Önce sağa, sonra aşağı kaydır: Sonraki paragraf.\n
+        Önce yukarı, sonra sağa kaydır: Seçimi iptal et.\n
+        Önce aşağı, sonra sağa kaydır: Kopyala.\n
+        Önce yukarı, sonra sola kaydır: Ek kopyala.\n
+        Önce sağa, sonra yukarı kaydır: Tümünü kopyala.
+        </item>
+        <item>
+        Düğüm tarama modu hareketleri:\n
+        Yukarı kaydır: Önceki düğüm.\n
+        Aşağı kaydır: Sonraki düğüm.\n
+        Sola kaydır: Üst düğüme git.\n
+        Sağa kaydır: Alt düğüme git.\n
+        Önce sola, sonra yukarı kaydır: Düğüm tarama modundan çık.
+        </item>
+        <item>
+        Sesli asistan kullanım kılavuzu:\n
+        Uygulama adını söyle: Belirtilen uygulamayı açar.\n
+        İçeriği ekle ve gönder: QQ ve WeChat üzerinden doğrudan mesaj gönderebilirsiniz.\n
+        İçeriği ara: Belirtilen ifadeyi internette arar.\n
+        Sesli asistan, düzenleme menüleri ve eklentiler sayesinde genişletilebilir.
+        </item>
+    </string-array>
+    <string-array name="voice_helper_help_items">
+        <item>Uygulama adını söyle: Belirtilen uygulamayı açar</item>
+        <item>Uygulamayı yükle: Belirtilen uygulamayı yükler</item>
+        <item>Uygulamayı kaldır: Belirtilen uygulamayı kaldırır</item>
+        <item>Tüm ekranı oku: Mevcut ekrandaki tüm içeriği okur</item>
+        <item>Otomatik okuma: Sonraki odaktan itibaren tüm içeriği okur</item>
+        <item>Mevcut ortam ışığını oku: Mevcut ortam ışığını okur</item>
+        <item>Tıkla: Odaklanılan öğeyi etkinleştirir</item>
+        <item>Belirtilen öğeyi etkinleştir: Belirtilen ada sahip öğeyi etkinleştirir</item>
+        <item>Kopyala: Odaklanılan öğeyi panoya kopyalar</item>
+        <item>Çeviri: Odaklanılan metni çevirir</item>
+        <item>Dil adını çevir: Odaklanılan metni belirtilen bir dile çevir</item>
+        <item>Seçim modu: Belirtilen metni seçip kopyala</item>
+        <item>Merhaba gönder: QQ veya WeChat sohbet penceresinde mesaj gönder</item>
+        <item>Metin gir: Konuşulan metni metin kutusuna girer</item>
+        <item>Sesle yazdırma modu: Uzun süreli sesle yazdırma modu</item>
+        <item>Hava durumunu kontrol et: Hava durumunu kontrol eder</item>
+        <item>Bileti kontrol et: Tren biletlerini kontrol eder</item>
+        <item>Tarifi bul: Söylenen yemek tarifini bulur</item>
+        <item>Şaka anlat: Rastgele bir şaka anlatır</item>
+        <item>Yanıtı kopyala: Belirtilen komutun yanıtını kopyalar</item>
+        <item>Keşfetmeni bekleyen daha birçok özellik var</item>
+
+    </string-array>
+
 </resources>

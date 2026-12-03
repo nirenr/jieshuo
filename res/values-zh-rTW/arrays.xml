@@ -819,35 +819,35 @@
         <item>5</item>
     </string-array>
     <string-array name="web_type_title" >
-        <item>默认</item>
-        <item>标题</item>
-        <item>链接</item>
-        <item>按钮</item>
+        <item>@string/type_browse_web_default</item>
+        <item>@string/type_browse_web_heading</item>
+        <item>@string/type_browse_web_link</item>
+        <item>@string/type_browse_web_button</item>
 
-        <item>地标</item>
-        <item>编辑框</item>
-        <item>焦点</item>
-        <item>控件</item>
-        <item>图片</item>
-        <item>复选框</item>
-        <item>组合框</item>
-        <item>表格</item>
-        <item>列表</item>
-        <item>列表项</item>
+        <item>@string/type_browse_web_landmark</item>
+        <item>@string/type_browse_web_edit</item>
+        <item>@string/type_browse_web_focusable</item>
+        <item>@string/type_browse_web_control</item>
+        <item>@string/type_browse_web_image</item>
+        <item>@string/type_browse_web_checkbox</item>
+        <item>@string/type_browse_web_combo</item>
+        <item>@string/type_browse_web_table</item>
+        <item>@string/type_browse_web_list</item>
+        <item>@string/type_browse_web_list_item</item>
 
-        <item>翻页</item>
-        <item>视图</item>
+        <item>@string/type_browse_web_scroll</item>
+        <item>@string/type_browse_web_view</item>
 
-        <item>字</item>
-        <item>词</item>
-        <item>行</item>
-        <item>段</item>
-        <item>页</item>
-        <item>复制</item>
-        <item>音量</item>
-        <item>语速</item>
-        <item>识别翻译</item>
-        <item>窗口</item>
+        <item>@string/type_browse_web_character</item>
+        <item>@string/type_browse_web_word</item>
+        <item>@string/type_browse_web_line</item>
+        <item>@string/type_browse_web_paragraph</item>
+        <item>@string/type_browse_web_page</item>
+        <item>@string/type_browse_web_copy</item>
+        <item>@string/type_browse_web_media_volume</item>
+        <item>@string/type_browse_web_rate</item>
+        <item>@string/type_browse_web_ocr</item>
+        <item>@string/type_browse_web_window</item>
 
     </string-array>
 
@@ -875,37 +875,33 @@
 
     </string-array>
       <string-array name="view_type_title" >
-        <item>默认</item>
-        <item>文本</item>
-        <item>按钮</item>
-        <item>编辑框</item>
+        <item>@string/type_browse_native_default</item>
+        <item>@string/type_browse_native_text</item>
+        <item>@string/type_browse_native_button</item>
+        <item>@string/type_browse_native_edit</item>
 
-        <item>图片</item>
-        <item>复选框</item>
-        <item>进度条</item>
-        <item>列表</item>
-        <item>列表项</item>
-        <item>可聚焦</item>
-        <item>可点击</item>
-        <item>节点</item>
-        <item>滚动</item>
-        <item>垂直移动</item>
+        <item>@string/type_browse_native_image</item>
+        <item>@string/type_browse_native_checkbox</item>
+        <item>@string/type_browse_native_seek</item>
+        <item>@string/type_browse_native_list</item>
+        <item>@string/type_browse_native_list_item</item>
+        <item>@string/type_browse_native_focusable</item>
+        <item>@string/type_browse_native_clickable</item>
+        <item>@string/type_browse_native_node</item>
+        <item>@string/type_browse_native_scroll</item>
+        <item>@string/type_browse_native_vertical</item>
 
-        <item>字</item>
-        <item>词</item>
-        <item>行</item>
-        <item>段</item>
-        <item>页</item>
-        <item>复制</item>
-        <item>音量</item>
-        <item>语速</item>
-        <item>识别翻译</item>
-        <item>窗口</item>
+        <item>@string/type_browse_native_character</item>
+        <item>@string/type_browse_native_word</item>
+        <item>@string/type_browse_native_line</item>
+        <item>@string/type_browse_native_paragraph</item>
+        <item>@string/type_browse_native_page</item>
+        <item>@string/type_browse_native_copy</item>
+        <item>@string/type_browse_native_media_volume</item>
+        <item>@string/type_browse_native_rate</item>
+        <item>@string/type_browse_native_ocr</item>
+        <item>@string/type_browse_native_window</item>
 
     </string-array>
-
-    <string name="command_add_content_blacklist">添加内容黑名单</string>
-
-
 
 </resources>

@@ -1244,7 +1244,7 @@ Du kan også bruge din enheds egen strømbesparende tilstand for at forlænge ba
     <string name="select_granularity_mode">Åbn liste over rotoremner</string>
     <string name="web_type_move_title">Tilpas webrotoremner</string>
     <string name="view_type_move_title">Tilpas rotoremner</string>
-    <string name="notification_in_touch_no_speak_title">Oplæs ikke notifikationer og systembeskeder, mens du berører skærmen</string>
+    <string name="notification_in_touch_no_speak_title">Oplæs ikke notifikationer og systembeskeder, når en finger er placeret på skærmen</string>
 
 
     <string name="use_keep_type_move_title">Husk det valgte rotoremne, når der skiftes til et nyt vindue</string>
@@ -2034,14 +2034,294 @@ Med blokeringslisten kan du fortsat modtage beskeder uden forstyrrelse, samtidig
     <string name="msg_restore_dict_done">Udtalejusteringerne er sikkerhedskopieret</string>
     <string name="msg_restore_name_error">Der opstod en fejl under gendannelse af emnemærkerne</string>
     <string name="msg_restore_name_done">Emnemærkerne er sikkerhedskopieret</string>
-    <string name="use_effect_pro_title">Afspil særlige lydeffekter ved bestemte tekststykker</string>
+    <string name="use_effect_pro_title">Særlige lydeffekter afspilles kun ved bestemte ord</string>
     <string name="command_captcha_click_recognition">Auto-bekræft CAPTCHA</string>
     <string name="command_ai_text_summarization">Smart Opsummering</string>
     <string name="command_ai_grammar_correction">TekstOptimering</string>
-    <string name="use_gesture_detection_title">在解说中处理手势</string>
-    <string name="touch_focus_time_out_title">触摸焦点延时</string>
-    <string name="typing_focus_time_out_title">输入法焦点延时</string>
-    <string name="navigation_gesture_width_title">单指全面屏手势触发范围</string>
-    <string name="double_tap_time_out_title">双击延时</string>
+    <string name="use_gesture_detection_title">Reducer forsinkelse</string>
+    <string name="touch_focus_time_out_title">Forsinkelse før valg</string>
+    <string name="typing_focus_time_out_title">Forsinkelse for indtastning</string>
+    <string name="navigation_gesture_width_title">Størrelsesområde for fuldskærmsbevægelser</string>
+    <string name="double_tap_time_out_title">Interval for tryk to gange</string>
+    <string name="notification_in_interruption_filter_no_speak_title">Oplæs ikke notifikationer og systembeskeder ved forstyr ikke</string>
+    <string name="notification_in_media_playing_no_speak_title">Oplæs ikke notifikationer og systembeskeder, når et medie afspilles</string>
+    <string name="notification_in_timer_mode_no_speak_title">Oplæs ikke notifikationer og systembeskeder, når en tidtagning er i gang</string>
+    <string name="bind_email_title">Tilknyt e-mailadresse</string>
+    <string name="send_verify_code_title">Send bekræftelseskode</string>
+    <string name="user_email_text">E-mailadresse</string>
+    <string name="user_code_text">Bekræftelseskode</string>
+    <string name="reset_password_title">Nulstil adgangskode</string>
+    <string name="msg_bind_email">E-mailadressen blev tilknyttet</string>
+    <string name="input_password">Indtast din adgangskode for at bekræfte din identitet</string>
+    <!-- 界面标题与通用配置项 -->
+    <string name="ai_config_title">Tilpas AI-modeller</string>
+    <string name="ai_config_use_custom_model">Brug en tilpasset AI-model</string>
+    <string name="action_test">Test</string>
+    <string name="ai_test_success_format">Testen blev gennemført på %.3f sekunder</string>
+    <string name="error_title_generic">En uventet fejl opstod</string>
 
+    <!-- 动态表单标签 -->
+    <string name="label_base_url">Base-adresse-URL</string>
+    <string name="label_key">API-nøgle</string>
+    <string name="label_model">AI-model</string>
+    <string name="label_system_prompt">System Prompt</string>
+    <string name="label_prompt">Prompt</string>
+    <string name="label_extra_params">Ekstra parametre (Json)</string>
+
+    <!-- 动态表单输入框提示 (Hint) -->
+    <string name="hint_base_url">Indtast den OpenAI-kompatible API-URL</string>
+    <string name="hint_key">Indtast API-nøgle</string>
+    <string name="hint_model">Indtast AI-model navnet</string>
+    <string name="hint_system_prompt">Indtast system prompt</string>
+    <string name="hint_prompt">Indtast prompt</string>
+    <string name="hint_extra_params">Indtast yderligere parametres i JSON-format</string>
+
+    <!-- 系统提示词 (System Definitions) -->
+    <string name="sys_def_voice_helper">Du er en AI-assistent for brugere, der er afhængige af skærmlæsere. Besvar spørgsmål i kortfattet, direkte og mundtlig almindelig tekst. Brug ikke Markdown-formatering (såsom stjerner, hashtags eller punktopstillinger), og undgå unødvendige høflighedsfraser.</string>
+    <string name="sys_def_trans">Du er en oversættelsesassistent for brugere, der anvender en skærmlæser. Anvend ikke Markdown-formatering. Inkluder heller ikke nogen forklaring eller andre bemærkninger. Returner kun oversættelsen i almindelig tekst.</string>
+    <string name="sys_def_ocr_text">Du er en assistent til tekstgenkendelse. Udtræk teksten fra billedet, og returner den udelukkende i JSON-format uden brug af Markdown-kodeblokmarkører. Koordinaterne x og y samt bredden og højden (b og ) skal være billedets faktiske pixelværdier og ikke procentdele eller normaliserede værdier. Eksempel på format: [{"tekst":"Genkendt tekst","x":120,"y":450,"b":300,"h":60}]</string>
+    <string name="sys_def_recognition_edu">Du er en assistent til genkendelse af eksamensopgaver. Identificer og organiser spørgsmål, svarmuligheder og tekst på billeder af eksamensopgaver. Arranger indholdet i en logisk og simpel læserækkefølge. Brug ikke Markdown-formatering, og sørg for, at outputtet er let for skærmlæserbrugere at navigere i.</string>
+    <string name="sys_def_recognition_face">Du er en person- og ansigtsgenkendelsesassistent. Beskriv kort antallet af personer på billedet, deres placering, anslåede køn og alder, ansigtsudtryk og kropsholdning. Brug almindelig tekst og undgå komplekse symboler.</string>
+    <string name="sys_def_voice_picture_description">Du er en assistent til billedbeskrivelse for blinde brugere af skærmlæsere. Beskriv billedet så præcist som muligt baseret på spørgsmålet. Brug ikke Markdown-formatering.</string>
+    <string name="sys_def_image_to_text">Du er en assistent til billedbeskrivelse. Opsummer billedets vigtigste indhold i en tydelig sætning. Brug ikke Markdown-formatering.</string>
+    <string name="sys_def_picture_description">Du er en assistent, der laver detaljerede billedbeskrivelser. Beskriv billedet grundigt og kom omkring de vigtigste motiver, omgivelserne, farver, placeringer og andre detaljer. Præsenter beskrivelsen i en logisk rækkefølge som almindelig tekst. Brug ikke Markdown-formatering.</string>
+    <string name="sys_def_recognition_icon">Du er en assistent til genkendelse af app- og knappers ikoner. Identificer ikonerne eller knapperne i brugerfladen, og angiv deres funktionsnavne samt omtrentlige placeringer på skærmen. Brug almindelig tekst uden Markdown-formatering.</string>
+    <string name="sys_def_video_description">Du er en assistent, der genkender videoindhold. Analyser de vigtigste billeder fra videoen, og beskriv de primære handlinger, sceneskift og centrale visuelle elementer. Giv en sammenhængende beskrivelse i almindelig brødtekst uden brug af Markdown-formatering.</string>
+    <string name="sys_def_checkbox_description">Du er en hjælpsom assistent til at genkende afkrydsningsfelter i brugerflader. Find gerne afkrydsningsfelterne på billedet sammen med deres tilhørende tekster, og fortæl tydeligt, om de er markerede eller ej （f.eks. ikke markerede/markeret） samt den tilhørende tekst. Vis kun almindelig tekst.</string>
+    <string name="sys_def_all_description">Du er en omfattende assistent til visuel genkendelse. Identificer al information i billedet, herunder motiver, tekst, ikontilstande og layout. Opsummer informationen i almindelig tekst i en logisk læserækkefølge. Brug ikke Markdown-formatering.</string>
+    <string name="sys_def_ai_grammar_correction">Du er en assistent til tekstkorrektur. Tjek inputteksten for stave-, grammatik- og tegnsætningsfejl, og ret dem. Returner kun den rettede tekst i almindelig tekst uden nogen forklaringer eller Markdown-formatering.</string>
+    <string name="sys_def_ai_text_summarization">Du er en assistent til tekstresuméer. Udtræk hovedpunkterne fra inputtet i en kortfattet og tydelig almindelig tekst, så det er hurtigt og nemt for skærmlæsere at læse højt. Brug ikke Markdown-formatering eller punktopstillinger.</string>
+
+    <!-- 默认提示词 (Prompt Definitions) -->
+    <string name="prompt_def_voice_helper"></string>
+    <string name="prompt_def_trans">Oversæt det følgende indhold til dansk:</string>
+    <string name="prompt_def_ocr_text">Genkend teksten i billedet, og returner dens koordinater samt bredde og højde baseret på de faktiske pixeldimensioner af det originale billede.</string>
+    <string name="prompt_def_recognition_edu">Genkend denne eksamensopgave</string>
+    <string name="prompt_def_recognition_face">Genkend gerne personer og ansigter på billedet.</string>
+    <string name="prompt_def_voice_picture_description"></string>
+    <string name="prompt_def_image_to_text">Beskriv dette billede kort</string>
+    <string name="prompt_def_picture_description">Beskriv det aktuelle billede i detaljer</string>
+    <string name="prompt_def_recognition_icon">Identificer ikonet i en sætning. Hvis billedet ikke indeholder et ikon, skal du kort beskrive billedet og genkende eventuel tekst.</string>
+    <string name="prompt_def_video_description">Genkend og beskriv indholdet i denne video.</string>
+    <string name="prompt_def_checkbox_description">Find alle de afkrydsningsfelter på billedet, der ikke er krydset af. Giv mig koordinaterne til deres midtpunkt i absolutte pixels sammen med billedets samlede mål. Du skal følge JSON-formatet herunder helt præcist:
+{
+"b": billedebredde, "h": billedehøjde,
+"punkter": [[x1, y1], [x2, y2], ...]
+}
+Vigtigt: Du skal kun returnere selve JSON-koden – helt uden forklaringer eller anden tekst.</string>
+    <string name="prompt_def_all_description">Rollebeskrivelse: Du er ekspert i mobil UI-automatisering og billedanalyse. Du har specialiseret dig i præcist at analysere skærmbilleder fra smartphones, identificere meget lille tekst og forskellige funktionelle ikoner samt beregne deres præcise positioner i koordinater på pixelniveau.
+
+Opgavebeskrivelse:  Analyser det medfølgende skærmbillede fra en smartphone, og udtræk alle vigtige UI-elementer, herunder tekst og ikoner.
+
+Bestem billeddimensioner: Bestem først billedets oprindelige pixelbredde (billedebredde) og højde (billedehøjde) efter eventuel skalering eller ændring af størrelse. Fejlmarginen skal være inden for 5 pixels.
+
+Udtrækning af elementer: Gennemgå billedet, og identificer al synlig tekst og alle funktionelle ikoner.
+
+Præcis positionering: Beregn koordinaterne for øverste venstre hjørne (x, y) samt de visuelle afgrænsningsbokses dimensioner (w, h) for hvert element. Alle værdier skal anvende absolutte pixelkoordinater, ikke normaliserede eller relative værdier.
+
+Attributklassificering: Angiv type som "tekst" for tekstelementer og "ikon" for ikoner (f.eks .Wi-Fi, batteri og indstillinger).
+
+Indhold (kernekrav):
+For almindelig tekst: Indtast tekstindholdet direkte.
+For ikoner: Indtast den betydning eller rolle de har (f.eks. "Wi-Fi").
+For radioknapper, afkrydsningsfelter og taster, der kan skifte værdi: Brug formatet "[Tilstand]Komponentens betydning". F.eks. "[Ikke valgt]Husk adgangskode" eller "[Valgt]Aktiver notifikationer".
+
+Bestemmelse af tilstand: Hvis en knap eller et afkrydsningsfelt er tomt, har en gennemsigtig baggrund og ikke indeholder et flueben eller en prik, skal den betragtes som "Ikke valgt". Hvis den indeholder et flueben, en prik eller en synligt kontrasterende udfyldningsfarve, skal den betragtes som "Valgt".
+
+Obligatoriske krav:
+
+Koordinatnøjagtighed:: kontroller med omhyggelighed koordinaterne for at sikre x og y repræsenterer det øverste venstre hjørne af hvert element. Fejlmarginen skal være inden for 5 pixels.
+
+Udeladelser: Ignorer rent dekorative baggrunde og slørede elementer, der ikke har noget funktionelt formål.
+.
+
+Output format: Medtag ikke indledende bemærkninger eller forklarende tekst. Svaret skal nøje følge JSON-formatet nedenfor, så det kan overvåges direkte af scripts.
+
+Eksempel på output:
+
+{
+  "billedebredde": 768,
+  "billedehøjde": 1692,
+  "elementer": [
+    {
+      "type": "tekst",
+      "indhold": "Mobildata",
+      "x": 508,
+      "y": 312,
+      "w": 120,
+      "h": 28
+    },
+    {
+      "type": "ikon",
+      "indhold": "Wi-Fi",
+      "x": 94,
+      "y": 312,
+      "w": 40,
+      "h": 40
+    }
+  ]
+}</string>
+    <string name="prompt_def_ai_grammar_correction">Tjek og ret stave- og grammatikfejl i den følgende tekst:</string>
+    <string name="prompt_def_ai_text_summarization">Udtræk de vigtigste punkter fra følgende tekst:</string>
+
+    <!-- 界面标题与菜单 -->
+    <string name="audio_effect_title">Lydeffekter</string>
+    <string name="menu_reset">Nulstil til standard</string>
+    <string name="menu_copy_config">Kopier værdier til udklipsholderen</string>
+    <string name="menu_import_config">Importer værdier fra udklipsholderen</string>
+
+    <!-- 剪切板交互提示 -->
+    <string name="toast_standard_preset_cannot_copy">De almindelige lydindstillinger kan desværre ikke kopieres</string>
+    <string name="unknown_preset_name">Ukendt</string>
+    <string name="toast_copy_success_format">%s lydforudindstilling blev kopieret til udklipsholderen.</string>
+    <string name="toast_copy_fail_format">Kunne ikke kopiere: %s</string>
+    <string name="toast_clipboard_empty">Udklipsholderen er tom</string>
+    <string name="toast_clipboard_invalid">Ugyldigt indhold i udklipsholderen</string>
+
+    <!-- 导入弹窗与结果提示 -->
+    <string name="import_dialog_title">Vil du importere værdierne for lydforudindstillingen?</string>
+    <string name="import_dialog_message_format">Der blev fundet en lydforudindstilling i udklipsholderen:
+【%s】
+
+%s
+
+Vil du importere og anvende denne forudindstilling?</string>
+    <string name="toast_import_success_format">%s lydforudindstilling blev importeret.</string>
+    <string name="toast_import_apply_fail_format">Kunne ikke anvende de importerede indstillinger: %s</string>
+    <string name="toast_import_fail">Importering mislykkedes: Det, du har kopieret, har ikke det rigtige format, eller også indeholder det ikke en gyldig lydindstilling.</string>
+
+    <!-- 频段与增益显示格式 -->
+    <string name="freq_khz_format">%.0f kHz</string>
+    <string name="freq_hz_format">%.0f Hz</string>
+    <string name="freq_khz_spoken_format">%.0f kilohertz</string>
+    <string name="freq_hz_spoken_format">%.0f hertz</string>
+    <string name="band_index_spoken_format">Nummer %d</string>
+    <string name="band_name_format">Frekvensbånd %d</string>
+    <string name="band_label_format">Frekvensbånd %d</string>
+    <string name="gain_positive_format">+%.0f dB</string>
+    <string name="gain_negative_format">%.0f dB</string>
+    <string name="accessibility_gain_format">%s forstærkning: %s</string>
+
+    <!-- 恢复默认弹窗与无障碍通知 -->
+    <string name="reset_dialog_title">Nulstil til standard</string>
+    <string name="reset_dialog_message_format">Er du sikker på, at du vil nulstille forstærkningsværdierne for hvert frekvensbånd i %s til deres standard?</string>
+    <string name="accessibility_reset_success">Den aktuelle forudindstilling er blevet nulstillet til sin standard.</string>
+
+    <!-- 复制与导入菜单 -->
+    <string name="select_all">Vælg alt</string>
+    <string name="include_api_key">Kopier også API-nøgle</string>
+
+    <string name="toast_please_select_at_least_one">Vælg venligst mindst en Funktionskonfiguration</string>
+    <string name="toast_copy_success">AI-konfiguration blev kopieret til udklipsholderen.</string>
+
+    <string name="toast_no_valid_config_found">Ingen gyldig AI-konfiguration fundet i udklipsholderen.</string>
+    <string name="toast_import_success_count">%d AI-funktionskonfigurationer blev importeret.</string>
+    <string name="toast_none_selected">Ingen konfigurationer er blevet valgt til import.</string>
+    <string name="menu_restore_default">恢复默认配置</string>
+    <string name="restore_dialog_title">选择要恢复默认的项目</string>
+    <string name="toast_restore_success">已成功恢复 %d 项默认配置</string>
+    <string name="toast_restore_apply_fail_format">恢复默认出错 %s</string>
+    <string name="toast_restore_none_selected">没有选择任何需要恢复的项目</string>
+    <string name="toast_no_valid_config">没有有效的AI大模型设置</string>
+    <string name="toast_ai_config_import_fail">导入失败：剪切板格式不正确或不是有效的AI大模型配置</string>
+    <string name="import_ai_config_dialog_title">导入AI大模型设置</string>
+    <string name="use_two_finger_rotor_title">双指转子手势</string>
+
+
+
+    <!-- Type navigation labels and customization. -->
+    <string name="type_browse_native_default">Standardnavigation</string>
+    <string name="type_browse_native_text">Mærker</string>
+    <string name="type_browse_native_button">Knapper</string>
+    <string name="type_browse_native_edit">Tekstfelter</string>
+    <string name="type_browse_native_image">Billeder</string>
+    <string name="type_browse_native_checkbox">Afkrydsningsfelter</string>
+    <string name="type_browse_native_seek">Statusindikatorer</string>
+    <string name="type_browse_native_list">Lister</string>
+    <string name="type_browse_native_list_item">Listemner</string>
+    <string name="type_browse_native_focusable">Fokuserbare emner </string>
+    <string name="type_browse_native_clickable">Formularfelter</string>
+    <string name="type_browse_native_node">Emner</string>
+    <string name="type_browse_native_scroll">Rul</string>
+    <string name="type_browse_native_vertical">Lodret navigering</string>
+    <string name="type_browse_native_character">Tegn</string>
+    <string name="type_browse_native_word">Ord</string>
+    <string name="type_browse_native_line">Linjer</string>
+    <string name="type_browse_native_paragraph">Sætninger</string>
+    <string name="type_browse_native_page">Sider</string>
+    <string name="type_browse_native_copy">Kopiér og vedføj</string>
+    <string name="type_browse_native_media_volume">Medielydstyrke</string>
+    <string name="type_browse_native_rate">Talehastighed</string>
+    <string name="type_browse_native_ocr">OCR-genkendelse og oversæt</string>
+    <string name="type_browse_native_window">Vinduer</string>
+    <string name="type_browse_web_default">Standardnavigation</string>
+    <string name="type_browse_web_heading">Overskrifter</string>
+    <string name="type_browse_web_link">Links</string>
+    <string name="type_browse_web_button">Knapper</string>
+    <string name="type_browse_web_landmark">Landmærker</string>
+    <string name="type_browse_web_edit">Tekstfelter</string>
+    <string name="type_browse_web_focusable">Fokuserbare emner</string>
+    <string name="type_browse_web_control">Formularfelter</string>
+    <string name="type_browse_web_image">Billeder</string>
+    <string name="type_browse_web_checkbox">Afkrydsningsfelter</string>
+    <string name="type_browse_web_combo">Combo boxe</string>
+    <string name="type_browse_web_table">Struktur-navigation</string>
+    <string name="type_browse_web_list">Lister</string>
+    <string name="type_browse_web_list_item">Listeemner</string>
+    <string name="type_browse_web_scroll">Rul</string>
+    <string name="type_browse_web_view">Objekt-navigation</string>
+    <string name="type_browse_web_character">Tegn</string>
+    <string name="type_browse_web_word">Ord</string>
+    <string name="type_browse_web_line">Linjer</string>
+    <string name="type_browse_web_paragraph">Sætninger</string>
+    <string name="type_browse_web_page">Sider</string>
+    <string name="type_browse_web_copy">Kopier og vedføj</string>
+    <string name="type_browse_web_media_volume">Medielydstyrke</string>
+    <string name="type_browse_web_rate">Talehastighed</string>
+    <string name="type_browse_web_ocr">OCR-genkendelse og oversættelse</string>
+    <string name="type_browse_web_window">Vinduer</string>
+    <string name="type_browse_add">Tilføj funktion</string>
+    <string name="type_browse_add_group">Tilføj brugerdefineret gruppe</string>
+    <string name="type_browse_reset">Gendan standardrækkefølge</string>
+    <string name="type_browse_edit">Rediger gruppe</string>
+    <string name="type_browse_remove">Fjern</string>
+    <string name="type_browse_move_up">Flyt op</string>
+    <string name="type_browse_move_down">Flyt ned</string>
+    <string name="type_browse_group_name">Gruppenavn</string>
+    <string name="type_browse_up_action">Op / forrige handling</string>
+    <string name="type_browse_down_action">Ned / næste handling</string>
+    <string name="type_browse_none">Ingen handling</string>
+    <string name="type_browse_unavailable">Funktionen er ikke tilgængelig</string>
+    <string name="type_browse_save_failed">Navigationstyperne kunne ikke gemmes</string>
+    <string name="type_browse_empty">Ingen funktioner er aktiveret. Standardnavigation er tilgængelig.</string>
+    <string name="type_browse_action_previous">%1$s: forrige</string>
+    <string name="type_browse_action_next">%1$s: næste</string>
+    <string name="type_browse_action_decrease">%1$s: sænk</string>
+    <string name="type_browse_action_increase">%1$s: øg</string>
+    <string name="type_browse_speech_volume">Skærmlæserens lydstyrke</string>
+    <string name="type_browse_rate_scale">Multiplikator for talehastighed</string>
+    <string name="type_browse_engine">Skift talesyntese</string>
+    <string name="type_browse_container">Skift beholder</string>
+    <string name="type_browse_group_details">%1$s\n%2$s: %3$s\n%4$s: %5$s</string>
+    <string name="type_browse_name_required">Indtast et gruppenavn</string>
+    <string name="type_browse_confirm_reset">Vil du gendanne den oprindelige liste og fjerne brugerdefinerede grupper?</string>
+    <string name="type_browse_invalid_config">Den gemte navigationskonfiguration er ugyldig. Gendan standardindstillingerne for at redigere den.</string>
+    <string name="type_browse_volume_value">%1$s: %2$s</string>
+    <string name="type_browse_unknown">Ikke tilgængelig: %1$s</string>
+    <string name="type_browse_engine_previous">Forrige talesyntese</string>
+    <string name="type_browse_engine_next">Næste talesyntese</string>
+    <string name="type_browse_action_copy">%1$s: kopiér</string>
+    <string name="type_browse_action_append">%1$s: føj til kopieret tekst</string>
+    <string name="type_browse_action_ocr">%1$s: genkend</string>
+    <string name="type_browse_action_translate">%1$s: oversæt</string>
+    <string name="type_browse_profile_changed">Konfigurationen er ændret. Rediger igen.</string>
+    <string name="type_browse_settings">Indstillinger for typenavigation</string>
+    <string name="type_browse_mode_native">Navigation i almindelig brugerflade</string>
+    <string name="type_browse_mode_web">Webnavigation</string>
+    <string name="type_browse_action_command">Flere funktioner</string>
+    <string name="type_browse_action_function">Navigationsfunktioner</string>
+    <string name="type_browse_action_disabled">Der er ingen handling for denne retning</string>
+    <string name="type_browse_engine_unavailable">Ingen anden talesyntese er tilgængelig</string>
+    <string name="type_browse_espeak">eSpeak</string>
+    <string name="type_browse_menu_target_label">%1$s: %2$s</string>
 </resources>

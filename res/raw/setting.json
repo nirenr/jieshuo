@@ -99,6 +99,54 @@
     [
       "timer_tts_setting.xml",
       "use_timer_stream_type_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "notification_tts_setting_title",
+      "use_timer_stream_type_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "reader_tts_setting_title",
+      "use_timer_stream_type_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "auto_list_tts_setting_title",
+      "use_timer_stream_type_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "auto_read_tts_setting_title",
+      "use_timer_stream_type_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "char_mode_tts_setting_title",
+      "use_timer_stream_type_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "incall_tts_setting_title",
+      "use_timer_stream_type_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "helper_tts_setting_title",
+      "use_timer_stream_type_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "node_tts_setting_title",
+      "use_timer_stream_type_title"
     ]
   ],
   "tts_speed_title": [
@@ -124,6 +172,54 @@
     ],
     [
       "general_setting.xml",
+      "tts_speed_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "notification_tts_setting_title",
+      "tts_speed_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "reader_tts_setting_title",
+      "tts_speed_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "auto_list_tts_setting_title",
+      "tts_speed_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "auto_read_tts_setting_title",
+      "tts_speed_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "char_mode_tts_setting_title",
+      "tts_speed_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "incall_tts_setting_title",
+      "tts_speed_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "helper_tts_setting_title",
+      "tts_speed_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "node_tts_setting_title",
       "tts_speed_title"
     ]
   ],
@@ -1165,6 +1261,54 @@
     [
       "system_tts_setting.xml",
       "tts_scale_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "notification_tts_setting_title",
+      "tts_scale_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "reader_tts_setting_title",
+      "tts_scale_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "auto_list_tts_setting_title",
+      "tts_scale_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "auto_read_tts_setting_title",
+      "tts_scale_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "char_mode_tts_setting_title",
+      "tts_scale_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "incall_tts_setting_title",
+      "tts_scale_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "helper_tts_setting_title",
+      "tts_scale_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "node_tts_setting_title",
+      "tts_scale_title"
     ]
   ],
   "view_label_settings_title": [
@@ -1793,6 +1937,54 @@
     [
       "timer_tts_setting.xml",
       "command_set_tts_engine"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "notification_tts_setting_title",
+      "command_set_tts_engine"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "reader_tts_setting_title",
+      "command_set_tts_engine"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "auto_list_tts_setting_title",
+      "command_set_tts_engine"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "auto_read_tts_setting_title",
+      "command_set_tts_engine"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "char_mode_tts_setting_title",
+      "command_set_tts_engine"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "incall_tts_setting_title",
+      "command_set_tts_engine"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "helper_tts_setting_title",
+      "command_set_tts_engine"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "node_tts_setting_title",
+      "command_set_tts_engine"
     ]
   ],
   "use_right_up_double_fling_gesture_title": [
@@ -2140,6 +2332,54 @@
     [
       "system_tts_setting.xml",
       "tts_pitch_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "notification_tts_setting_title",
+      "tts_pitch_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "reader_tts_setting_title",
+      "tts_pitch_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "auto_list_tts_setting_title",
+      "tts_pitch_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "auto_read_tts_setting_title",
+      "tts_pitch_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "char_mode_tts_setting_title",
+      "tts_pitch_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "incall_tts_setting_title",
+      "tts_pitch_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "helper_tts_setting_title",
+      "tts_pitch_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "node_tts_setting_title",
+      "tts_pitch_title"
     ]
   ],
   "use_click_button_gesture_title": [
@@ -2257,6 +2497,54 @@
     ],
     [
       "general_setting.xml",
+      "tts_volume_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "notification_tts_setting_title",
+      "tts_volume_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "reader_tts_setting_title",
+      "tts_volume_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "auto_list_tts_setting_title",
+      "tts_volume_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "auto_read_tts_setting_title",
+      "tts_volume_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "char_mode_tts_setting_title",
+      "tts_volume_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "incall_tts_setting_title",
+      "tts_volume_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "helper_tts_setting_title",
+      "tts_volume_title"
+    ],
+    [
+      "voice_setting.xml",
+      "more_tts_setting_title",
+      "node_tts_setting_title",
       "tts_volume_title"
     ]
   ],
@@ -2397,6 +2685,13 @@
     [
       "advanced_setting.xml",
       "action_settings_title"
+    ]
+  ],
+  "ocr_level_title": [
+    [
+      "advanced_setting.xml",
+      "ocr_setting",
+      "ocr_level_title"
     ]
   ],
   "use_left_double_fling_gesture_title": [
@@ -3031,7 +3326,6 @@
       "navigation_gesture_width_title"
     ]
   ],
-
   "voice_helper_setting_title": [
     [
       "advanced_setting.xml",
@@ -3728,6 +4022,585 @@
       "content_setting.xml",
       "content_filter_settings_title",
       "use_supper_filter_title"
+    ]
+  ],
+  "ai_config_title": [
+    [
+      "advanced_setting.xml",
+      "ai_config_title"
+    ]
+  ],
+  "use_two_finger_rotor_title": [
+    [
+      "advanced_setting.xml",
+      "action_settings_title",
+      "use_two_finger_rotor_title"
+    ]
+  ],
+  "timer_run_title": [
+    [
+      "advanced_setting.xml",
+      "timer_run_title"
+    ]
+  ],
+  "command_trans": [
+    [
+      "help_feed_setting.xml",
+      "command_trans"
+    ]
+  ],
+  "notification_in_interruption_filter_no_speak_title": [
+    [
+      "notification_setting.xml",
+      "notification_in_interruption_filter_no_speak_title"
+    ]
+  ],
+  "notification_in_media_playing_no_speak_title": [
+    [
+      "notification_setting.xml",
+      "notification_in_media_playing_no_speak_title"
+    ]
+  ],
+  "notification_in_timer_mode_no_speak_title": [
+    [
+      "notification_setting.xml",
+      "notification_in_timer_mode_no_speak_title"
+    ]
+  ],
+  "voice_cmd_search": [
+    [
+      "setting.xml",
+      "voice_cmd_search"
+    ]
+  ],
+  "audio_effect_title": [
+    [
+      "voice_setting.xml",
+      "audio_effect_title"
+    ]
+  ],
+  "wallpaper_title": [
+    [
+      "advanced_setting.xml",
+      "wallpaper_title"
+    ]
+  ],
+  "notification_listener_title": [
+    [
+      "notification_setting.xml",
+      "notification_listener_title"
+    ]
+  ],
+  "cur_timer_speak_title": [
+    [
+      "timer_setting.xml",
+      "cur_timer_speak_title"
+    ]
+  ],
+  "stat_info": [
+    [
+      "help_feed_setting.xml",
+      "stat_info"
+    ]
+  ],
+  "buy_with_alipay": [
+    [
+      "user_setting.xml",
+      "buy_with_alipay"
+    ]
+  ],
+  "buy_with_unipay": [
+    [
+      "user_setting.xml",
+      "buy_with_unipay"
+    ]
+  ],
+  "buy_with_paypal": [
+    [
+      "user_setting.xml",
+      "buy_with_paypal"
+    ]
+  ],
+  "login_title": [
+    [
+      "user_setting.xml",
+      "login_title"
+    ]
+  ],
+  "reg_title": [
+    [
+      "user_setting.xml",
+      "reg_title"
+    ]
+  ],
+  "import_voice_title": [
+    [
+      "voice_setting.xml",
+      "tts_settings_label",
+      "import_voice_title"
+    ]
+  ],
+  "espeak_variant": [
+    [
+      "voice_setting.xml",
+      "tts_settings_label",
+      "espeak_variant"
+    ]
+  ],
+  "espeak_speak_punctuation": [
+    [
+      "voice_setting.xml",
+      "tts_settings_label",
+      "espeak_speak_punctuation"
+    ]
+  ],
+  "setting_default_rate": [
+    [
+      "voice_setting.xml",
+      "tts_settings_label",
+      "setting_default_rate"
+    ]
+  ],
+  "setting_default_pitch": [
+    [
+      "voice_setting.xml",
+      "tts_settings_label",
+      "setting_default_pitch"
+    ]
+  ],
+  "espeak_pitch_range": [
+    [
+      "voice_setting.xml",
+      "tts_settings_label",
+      "espeak_pitch_range"
+    ]
+  ],
+  "espeak_volume": [
+    [
+      "voice_setting.xml",
+      "tts_settings_label",
+      "espeak_volume"
+    ]
+  ],
+  "speak": [
+    [
+      "voice_setting.xml",
+      "tts_settings_label",
+      "speak"
+    ]
+  ],
+  "edit": [
+    [
+      "voice_setting.xml",
+      "tts_settings_label",
+      "edit"
+    ]
+  ],
+  "type_browse_mode_native": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_settings": [
+    [
+      "type_browse_native.xml"
+    ],
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_add": [
+    [
+      "type_browse_native.xml",
+      "type_browse_add"
+    ],
+    [
+      "type_browse_web.xml",
+      "type_browse_add"
+    ]
+  ],
+  "type_browse_add_group": [
+    [
+      "type_browse_native.xml",
+      "type_browse_add_group"
+    ],
+    [
+      "type_browse_web.xml",
+      "type_browse_add_group"
+    ]
+  ],
+  "type_browse_reset": [
+    [
+      "type_browse_native.xml",
+      "type_browse_reset"
+    ],
+    [
+      "type_browse_web.xml",
+      "type_browse_reset"
+    ]
+  ],
+  "type_browse_group_name": [
+    [
+      "type_browse_native.xml"
+    ],
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_up_action": [
+    [
+      "type_browse_native.xml"
+    ],
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_down_action": [
+    [
+      "type_browse_native.xml"
+    ],
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_action_command": [
+    [
+      "type_browse_native.xml"
+    ],
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_action_function": [
+    [
+      "type_browse_native.xml"
+    ],
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_edit": [
+    [
+      "type_browse_native.xml"
+    ],
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_remove": [
+    [
+      "type_browse_native.xml"
+    ],
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_move_up": [
+    [
+      "type_browse_native.xml"
+    ],
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_move_down": [
+    [
+      "type_browse_native.xml"
+    ],
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_native_default": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_text": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_button": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_edit": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_image": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_checkbox": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_seek": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_list": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_list_item": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_focusable": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_clickable": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_node": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_scroll": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_vertical": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_character": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_word": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_line": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_paragraph": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_page": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_copy": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_media_volume": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_rate": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_ocr": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_native_window": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "actions": [
+    [
+      "type_browse_native.xml"
+    ]
+  ],
+  "type_browse_speech_volume": [
+    [
+      "type_browse_native.xml"
+    ],
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_rate_scale": [
+    [
+      "type_browse_native.xml"
+    ],
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_engine": [
+    [
+      "type_browse_native.xml"
+    ],
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_container": [
+    [
+      "type_browse_native.xml"
+    ],
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_mode_web": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_default": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_heading": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_link": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_button": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_landmark": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_edit": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_focusable": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_control": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_image": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_checkbox": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_combo": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_table": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_list": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_list_item": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_scroll": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_view": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_character": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_word": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_line": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_paragraph": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_page": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_copy": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_media_volume": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_rate": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_ocr": [
+    [
+      "type_browse_web.xml"
+    ]
+  ],
+  "type_browse_web_window": [
+    [
+      "type_browse_web.xml"
     ]
   ]
 }
