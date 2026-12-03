@@ -1,5 +1,6 @@
-<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="解说用户教程：31个主题，含功能设置、手势、菜单、插件、指令、工具与超级语音。按步骤学习，按需要查阅。"><title>解说用户教程 · 离线阅读</title><style>
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="解说用户教程：32个主题，含功能设置、手势、菜单、插件、指令、工具、超级语音与 AI 开发技能。按步骤学习，按需要查阅。" name="description"/><title>解说用户教程 · 离线阅读</title><style>
 :root {color-scheme:light;--ink:#152d39;--muted:#516573;--line:#d6e0e5;--paper:#fff;--bg:#f3f6f8;--accent:#005e66;--tint:#e5f3f2;--navw:288px}
 *{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif;font-size:16px;line-height:1.85}
 a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.48}
@@ -20,13 +21,15 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 @media(max-width:1000px){:root{--navw:248px}.main{padding:24px}.paper{padding:28px}.chapter h1{font-size:27px}.topbar{padding:20px 24px}}
 @media(max-width:720px){.topbar{display:block;padding:18px 20px}.brand{font-size:21px}.badge{display:inline-block;margin-top:12px}.layout{display:block}.sidebar{position:relative;max-height:none;border-right:0;border-bottom:1px solid var(--line);padding:18px 20px}.main{padding:20px 12px}.paper{padding:25px 19px}.chapter h1{font-size:24px}.chapter h2{font-size:20px}.chapter h3{font-size:17px}.toc ol{columns:1}.only-mobile{display:inline-block}.mobile-nav-button{width:100%;margin-top:10px}body.js #chapter-nav.closed{display:none}.meta-strip{padding:0 7px}.chapter pre{padding:15px}.chapter-nav{font-size:13px}.chapter-nav button{padding:8px 11px}th,td{padding:9px 10px}.footer{padding:0 7px}}
 @media print{body{background:#fff;font-size:11pt}.topbar,.sidebar,.meta-strip,.toc,.chapter-nav,.footer,.skip{display:none!important}.layout{display:block}.main,.paper{padding:0;border:0;box-shadow:none}.chapter h1{font-size:21pt}.chapter h2{font-size:16pt;break-after:avoid}.chapter h3{break-after:avoid}.table-scroll{overflow:visible}pre,table{break-inside:auto}a{color:inherit}button{display:none}}
+
+.skill-copy{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 1rem}.skill-copy span{font-size:13px;color:var(--muted)}
 </style></head>
 <body><a class="skip" href="#reader-main">跳到正文</a>
-<header class="topbar"><div class="brand">解说 · 使用教程<small>功能设置、手势、菜单与扩展</small></div><span class="badge">31 个主题 · 离线可查</span></header>
-<div class="layout"><aside class="sidebar" aria-label="教程目录与查找"><label for="search" class="search-label">全文搜索</label><input id="search" type="search" placeholder="如：超级语音、通知、复制" autocomplete="off" aria-describedby="search-status"><div class="search-row"><button type="button" id="clear-search">清除搜索</button><span style="font-size:12px;color:var(--muted)">Ctrl / ⌘ + K</span></div><p id="search-status" role="status" aria-live="polite">31 个主题 · 在所有章节中查找</p><ul id="search-results" class="search-results" hidden aria-label="搜索结果"></ul><button id="toggle-nav" class="only-mobile mobile-nav-button" type="button" aria-controls="chapter-nav" aria-expanded="true">收起主题目录</button><nav id="chapter-nav" aria-label="主题目录"><section class="nav-group"><h2>阅读入口</h2><ul><li><a class="chapter-link" href="#doc-00" data-doc="doc-00">总目录与阅读说明</a></li></ul></section><section class="nav-group"><h2>开始与功能设置</h2><ul><li><a class="chapter-link" href="#doc-01" data-doc="doc-01">初始设置</a></li><li><a class="chapter-link" href="#doc-02" data-doc="doc-02">权限说明</a></li><li><a class="chapter-link" href="#doc-03" data-doc="doc-03">常用设置</a></li><li><a class="chapter-link" href="#doc-04" data-doc="doc-04">语音设置</a></li><li><a class="chapter-link" href="#doc-05" data-doc="doc-05">反馈设置</a></li><li><a class="chapter-link" href="#doc-06" data-doc="doc-06">操作设置</a></li><li><a class="chapter-link" href="#doc-07" data-doc="doc-07">内容设置</a></li><li><a class="chapter-link" href="#doc-08" data-doc="doc-08">通知设置</a></li><li><a class="chapter-link" href="#doc-09" data-doc="doc-09">高级设置</a></li></ul></section><section class="nav-group"><h2>手势与菜单</h2><ul><li><a class="chapter-link" href="#doc-10" data-doc="doc-10">手势</a></li><li><a class="chapter-link" href="#doc-11" data-doc="doc-11">手势菜单</a></li><li><a class="chapter-link" href="#doc-12" data-doc="doc-12">主菜单</a></li><li><a class="chapter-link" href="#doc-13" data-doc="doc-13">操作菜单</a></li><li><a class="chapter-link" href="#doc-14" data-doc="doc-14">高级菜单</a></li></ul></section><section class="nav-group"><h2>阅读与文字处理</h2><ul><li><a class="chapter-link" href="#doc-15" data-doc="doc-15">拆分浏览</a></li><li><a class="chapter-link" href="#doc-16" data-doc="doc-16">拆分编辑</a></li><li><a class="chapter-link" href="#doc-17" data-doc="doc-17">列表浏览</a></li><li><a class="chapter-link" href="#doc-18" data-doc="doc-18">全文选取</a></li></ul></section><section class="nav-group"><h2>插件、指令与语音</h2><ul><li><a class="chapter-link" href="#doc-19" data-doc="doc-19">指令</a></li><li><a class="chapter-link" href="#doc-20" data-doc="doc-20">指令语法速查</a></li><li><a class="chapter-link" href="#doc-21" data-doc="doc-21">插件</a></li><li><a class="chapter-link" href="#doc-22" data-doc="doc-22">工具</a></li><li><a class="chapter-link" href="#doc-23" data-doc="doc-23">语音助手</a></li><li><a class="chapter-link" href="#doc-24" data-doc="doc-24">语音指令</a></li><li><a class="chapter-link" href="#doc-25" data-doc="doc-25">超级语音指令</a></li></ul></section><section class="nav-group"><h2>识别、定时与备份</h2><ul><li><a class="chapter-link" href="#doc-26" data-doc="doc-26">识别与AI配置</a></li><li><a class="chapter-link" href="#doc-27" data-doc="doc-27">计时器与定时播报</a></li><li><a class="chapter-link" href="#doc-28" data-doc="doc-28">资源管理与备份</a></li></ul></section><section class="nav-group"><h2>功能速查与排错</h2><ul><li><a class="chapter-link" href="#doc-29" data-doc="doc-29">功能速查</a></li><li><a class="chapter-link" href="#doc-30" data-doc="doc-30">常见问题</a></li></ul></section></nav></aside>
-<main id="reader-main" class="main" tabindex="-1"><div class="meta-strip"><span id="chapter-position">第 1 / 31 篇 · README.md</span><button type="button" id="print">打印当前章节</button></div><div class="paper"><details id="toc" class="toc"><summary>本章标题导航</summary><ol id="toc-list"></ol></details><article id="doc-00" class="chapter" aria-label="总目录与阅读说明"><h1 id="doc-00-h0" tabindex="-1">解说使用教程</h1>
+<header class="topbar"><div class="brand">解说 · 使用教程<small>功能设置、手势、菜单与扩展</small></div><span class="badge">32 个主题 · 离线可查</span></header>
+<div class="layout"><aside aria-label="教程目录与查找" class="sidebar"><label class="search-label" for="search">全文搜索</label><input aria-describedby="search-status" autocomplete="off" id="search" placeholder="如：Skill、超级语音、通知、复制" type="search"/><div class="search-row"><button id="clear-search" type="button">清除搜索</button><span style="font-size:12px;color:var(--muted)">Ctrl / ⌘ + K</span></div><p aria-live="polite" id="search-status" role="status">32 个主题 · 在所有章节中查找</p><ul aria-label="搜索结果" class="search-results" hidden="" id="search-results"></ul><button aria-controls="chapter-nav" aria-expanded="true" class="only-mobile mobile-nav-button" id="toggle-nav" type="button">收起主题目录</button><nav aria-label="主题目录" id="chapter-nav"><section class="nav-group"><h2>阅读入口</h2><ul><li><a class="chapter-link" data-doc="doc-00" href="#doc-00">总目录与阅读说明</a></li></ul></section><section class="nav-group"><h2>开始与功能设置</h2><ul><li><a class="chapter-link" data-doc="doc-01" href="#doc-01">初始设置</a></li><li><a class="chapter-link" data-doc="doc-02" href="#doc-02">权限说明</a></li><li><a class="chapter-link" data-doc="doc-03" href="#doc-03">常用设置</a></li><li><a class="chapter-link" data-doc="doc-04" href="#doc-04">语音设置</a></li><li><a class="chapter-link" data-doc="doc-05" href="#doc-05">反馈设置</a></li><li><a class="chapter-link" data-doc="doc-06" href="#doc-06">操作设置</a></li><li><a class="chapter-link" data-doc="doc-07" href="#doc-07">内容设置</a></li><li><a class="chapter-link" data-doc="doc-08" href="#doc-08">通知设置</a></li><li><a class="chapter-link" data-doc="doc-09" href="#doc-09">高级设置</a></li></ul></section><section class="nav-group"><h2>手势与菜单</h2><ul><li><a class="chapter-link" data-doc="doc-10" href="#doc-10">手势</a></li><li><a class="chapter-link" data-doc="doc-11" href="#doc-11">手势菜单</a></li><li><a class="chapter-link" data-doc="doc-12" href="#doc-12">主菜单</a></li><li><a class="chapter-link" data-doc="doc-13" href="#doc-13">操作菜单</a></li><li><a class="chapter-link" data-doc="doc-14" href="#doc-14">高级菜单</a></li></ul></section><section class="nav-group"><h2>阅读与文字处理</h2><ul><li><a class="chapter-link" data-doc="doc-15" href="#doc-15">拆分浏览</a></li><li><a class="chapter-link" data-doc="doc-16" href="#doc-16">拆分编辑</a></li><li><a class="chapter-link" data-doc="doc-17" href="#doc-17">列表浏览</a></li><li><a class="chapter-link" data-doc="doc-18" href="#doc-18">全文选取</a></li></ul></section><section class="nav-group"><h2>插件、指令与语音</h2><ul><li><a class="chapter-link" data-doc="doc-19" href="#doc-19">指令</a></li><li><a class="chapter-link" data-doc="doc-20" href="#doc-20">指令语法速查</a></li><li><a class="chapter-link" data-doc="doc-21" href="#doc-21">插件</a></li><li><a class="chapter-link" data-doc="doc-22" href="#doc-22">工具</a></li><li><a class="chapter-link" data-doc="doc-23" href="#doc-23">语音助手</a></li><li><a class="chapter-link" data-doc="doc-24" href="#doc-24">语音指令</a></li><li><a class="chapter-link" data-doc="doc-25" href="#doc-25">超级语音指令</a></li><li><a class="chapter-link" data-doc="doc-31" href="#doc-31">使用 AI 开发技能</a></li></ul></section><section class="nav-group"><h2>识别、定时与备份</h2><ul><li><a class="chapter-link" data-doc="doc-26" href="#doc-26">识别与AI配置</a></li><li><a class="chapter-link" data-doc="doc-27" href="#doc-27">计时器与定时播报</a></li><li><a class="chapter-link" data-doc="doc-28" href="#doc-28">资源管理与备份</a></li></ul></section><section class="nav-group"><h2>功能速查与排错</h2><ul><li><a class="chapter-link" data-doc="doc-29" href="#doc-29">功能速查</a></li><li><a class="chapter-link" data-doc="doc-30" href="#doc-30">常见问题</a></li></ul></section></nav></aside>
+<main class="main" id="reader-main" tabindex="-1"><div class="meta-strip"><span id="chapter-position">第 1 / 32 篇 · README.md</span><button id="print" type="button">打印当前章节</button></div><div class="paper"><details class="toc" id="toc"><summary>本章标题导航</summary><ol id="toc-list"></ol></details><article aria-label="总目录与阅读说明" class="chapter" id="doc-00"><h1 id="doc-00-h0" tabindex="-1">解说使用教程</h1>
 <p>这套教程介绍解说的功能设置、手势、菜单、文字处理、插件、指令、工具和语音助手。每个主题单独成篇，可以按需要选择阅读。</p>
-<p>第一次使用，请从<a href="#doc-01">初始设置</a>开始；想快速找到某项功能，请看<a href="#doc-29">功能速查</a>；遇到问题，请看<a href="#doc-30">常见问题</a>。</p>
+<p>第一次使用，请从<a href="#doc-01">初始设置</a>开始；想快速找到某项功能，请看<a href="#doc-29">功能速查</a>；遇到问题，请看<a href="#doc-30">常见问题</a>。想让 AI 帮你制作插件、指令、手势功能或工具，请看<a href="#doc-31">使用 AI 开发技能</a>。</p>
 <h2 id="doc-00-h1" tabindex="-1">一、怎样阅读</h2>
 <ul>
 <li><strong>按主题查阅</strong>：选择下面的篇目。每篇顶部都有“返回目录”和相关教程链接。</li>
@@ -35,7 +38,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </ul>
 <p>不同 Android 版本、账户权限和个人配置，可能影响选项是否显示。遇到名称或位置略有差别时，以当前界面为准，必要时使用设置搜索或完整功能列表。</p>
 <h2 id="doc-00-h2" tabindex="-1">二、功能设置</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">教程</th>
@@ -80,7 +83,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </tr>
 </tbody></table>
 </div><h2 id="doc-00-h3" tabindex="-1">三、手势与菜单</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">教程</th>
@@ -110,7 +113,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </tbody></table>
 </div><p>手势可能受到当前编辑模式、应用专属方案或两步手势影响。练习前先确认自己的移动方向和当前方案，避免只记动作而忽略使用场景。</p>
 <h2 id="doc-00-h4" tabindex="-1">四、阅读与文字处理</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">教程</th>
@@ -136,7 +139,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </tbody></table>
 </div><p>阅读或编辑时，注意当前处理的是原输入框，还是复制出来的文字副本。完成修改后，应回到目标位置检查结果。</p>
 <h2 id="doc-00-h5" tabindex="-1">五、插件、指令、工具与语音</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">教程</th>
@@ -171,10 +174,10 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <td><a href="#doc-25">超级语音指令</a></td>
 <td>使用超级语音项目，以及自定义口令和参数练习</td>
 </tr>
-</tbody></table>
-</div><p>使用别人提供的插件、工具或超级语音项目，通常不需要自己编写内容。想自行制作时，再阅读各篇的进阶部分。</p>
+<tr><td><a href="#doc-31">使用 AI 开发技能</a></td><td>在线引用或安装 Skill，让 AI 协助制作、修改和测试扩展功能</td></tr></tbody></table>
+</div><p>使用别人提供的插件、工具或超级语音项目，通常不需要自己编写内容。想自行制作时，再阅读各篇的进阶部分，也可以通过<a href="#doc-31">使用 AI 开发技能</a>请 AI 协助。</p>
 <h2 id="doc-00-h6" tabindex="-1">六、其他功能与查找</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">教程</th>
@@ -214,8 +217,8 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>从一条简单的朗读指令开始，确认能够运行后，再增加与其他应用有关的步骤。大幅调整之前，先阅读资源管理与备份。</p>
 <h2 id="doc-00-h11" tabindex="-1">八、练习时的小建议</h2>
 <p>每次只改一项设置，并用熟悉的页面测试。插件和指令练习从自己的空白笔记、普通页面或朗读示例开始；涉及发送、删除和覆盖时，先确认操作目标。</p>
-<p>本套文件共 <strong>31 篇</strong>，包含总目录和功能速查。压缩包用于保存和阅读教程，不是解说的配置导入包。</p>
-</article><article id="doc-01" class="chapter" aria-label="初始设置"><h1 id="doc-01-h0" tabindex="-1">初始设置</h1>
+<p>本套文件共 <strong>32 篇</strong>，包含总目录和功能速查。压缩包用于保存和阅读教程，不是解说的配置导入包。</p>
+</article><article aria-label="初始设置" class="chapter" id="doc-01"><h1 id="doc-01-h0" tabindex="-1">初始设置</h1>
 <p><a href="#doc-00">返回目录</a> · 相关：<a href="#doc-02">权限说明</a>、<a href="#doc-04">语音设置</a>、<a href="#doc-10">手势</a></p>
 <p>第一次使用解说，可以按“开启读屏、调整声音、熟悉手势、检查后台”的顺序完成设置。先让基本操作稳定，再添加自定义手势和扩展功能。</p>
 <h2 id="doc-01-h1" tabindex="-1">一、运行设置向导</h2>
@@ -260,7 +263,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>希望主要内容和通知使用相同声音，可以开启“使用单一语音库”；希望用不同声音区分两类信息，可以分别配置主、副语音库。</p>
 <h2 id="doc-01-h10" tabindex="-1">五、检查权限与后台运行</h2>
 <p>设置向导页面提供多个检查入口。根据自己要使用的功能处理即可。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">检查项</th>
@@ -311,7 +314,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <li>想使用语音操作：阅读<a href="#doc-23">语音助手</a>和<a href="#doc-24">语音指令</a>。</li>
 <li>不知道功能在哪里：使用<a href="#doc-29">功能速查</a>。</li>
 </ul>
-</article><article id="doc-02" class="chapter" aria-label="权限说明"><h1 id="doc-02-h0" tabindex="-1">权限说明</h1>
+</article><article aria-label="权限说明" class="chapter" id="doc-02"><h1 id="doc-02-h0" tabindex="-1">权限说明</h1>
 <p><a href="#doc-00">返回目录</a> · 相关：<a href="#doc-01">初始设置</a>、<a href="#doc-08">通知设置</a></p>
 <p>权限让解说能够完成相应操作。基本读屏、语音输入、拍照识别和资源导入需要的权限不同，可按实际使用的功能逐项检查。</p>
 <p>常用检查入口是 <strong>常用设置 → 设置向导</strong>。部分特殊权限需要进入系统设置页面处理，页面名称以本机显示为准。</p>
@@ -349,7 +352,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>即使系统允许读取，解说仍会根据朗读时机、黑白名单、关键字以及触摸、通话、媒体播放等条件决定是否朗读。</p>
 <p>通知有显示却不朗读时，要分别检查这三个层面。详细规则见<a href="#doc-08">通知设置</a>。</p>
 <h2 id="doc-02-h9" tabindex="-1">六、麦克风与相机</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">权限</th>
@@ -370,7 +373,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </tbody></table>
 </div><p>屏幕文字识别与拍照识别的输入来源不同。屏幕识别失败时，还应检查截图授权和所选识别方式，而不是只检查相机权限。</p>
 <h2 id="doc-02-h10" tabindex="-1">七、电话、联系人和位置</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">权限</th>
@@ -410,7 +413,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <h2 id="doc-02-h13" tabindex="-1">十、排查权限问题的方法</h2>
 <p>先明确失败的是哪项功能，再检查对应权限。例如“工具无法保存”先查文件管理，“语音没有识别内容”先查麦克风。授权后返回原功能重新测试。</p>
 <p>不要仅凭“权限已经全部允许”跳过检查：特殊权限、后台管理和解说的功能开关可能位于不同页面。</p>
-</article><article id="doc-03" class="chapter" aria-label="常用设置"><h1 id="doc-03-h0" tabindex="-1">常用设置</h1>
+</article><article aria-label="常用设置" class="chapter" id="doc-03"><h1 id="doc-03-h0" tabindex="-1">常用设置</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-29">功能速查</a> · <a href="#doc-04">语音设置</a> · <a href="#doc-06">操作设置</a></p>
 <h2 id="doc-03-h1" tabindex="-1">一、常用设置有什么用</h2>
 <p><strong>入口：解说设置 → 常用设置。</strong></p>
@@ -458,7 +461,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>例如，想在手机放进口袋后听消息、操作屏幕时少受打扰，可以先试“仅关屏”。选好后，不必再切常用页面这个简化开关。完整说明见<a href="#doc-08">通知设置</a>。</p>
 <h2 id="doc-03-h9" tabindex="-1">七、使用左右手势切换焦点</h2>
 <p>这一项决定默认浏览时的方向分工：</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">状态</th>
@@ -499,7 +502,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>检查单应用手势、按类型浏览，以及当前是否正在编辑文字。具体见<a href="#doc-06">操作设置</a>。</p>
 <p><strong>切回默认后，原来下载的方案找不到了？</strong></p>
 <p>先到“操作设置 → 手势方案”重新选择。切换当前方案通常不会删除已安装方案。</p>
-</article><article id="doc-04" class="chapter" aria-label="语音设置"><h1 id="doc-04-h0" tabindex="-1">语音设置</h1>
+</article><article aria-label="语音设置" class="chapter" id="doc-04"><h1 id="doc-04-h0" tabindex="-1">语音设置</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-29">功能速查</a> · <a href="#doc-07">内容设置</a> · <a href="#doc-08">通知设置</a></p>
 <h2 id="doc-04-h1" tabindex="-1">一、语音设置管什么</h2>
 <p><strong>入口：解说设置 → 语音设置。</strong></p>
@@ -525,7 +528,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>开启后，通常的主、副朗读内容共用主语音方式；关闭后可以分别使用主、副语音。是否采用单一声音取决于个人听觉习惯。</p>
 <p>另外，报时、阅读等场景还可能单独选了声音。如果只有某类内容听起来不同，请继续检查“更多语音库设置”。</p>
 <h2 id="doc-04-h6" tabindex="-1">三、主、副语音库中的参数</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -598,7 +601,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>手机贴近脸部、手机套遮挡、手指挡住传感器，都可能触发中止。先移开遮挡再测试。它与“高级设置 → 口袋防误触模式”用途不同：前者主要中止声音，后者影响触摸操作。</p>
 <h2 id="doc-04-h10" tabindex="-1">四、按使用场景设置声音</h2>
 <p>入口：<strong>语音设置 → 更多语音库设置</strong>。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">场景</th>
@@ -673,7 +676,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>为某个符号指定自己容易理解的读法。进入“自定义符号设置”填写原符号与读法，再开启“朗读自定义符号”。</p>
 <p>修改后，用包含该符号的短句试听。它改变听到的读法，不会修改原应用里的文字。</p>
 <h3 id="doc-04-h19" tabindex="-1">Emoji 朗读模式</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">模式</th>
@@ -711,7 +714,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <h3 id="doc-04-h23" tabindex="-1">读出必要的符号</h3>
 <p>让部分必要符号参与朗读。阅读网址、标点或带符号文本时可按需要开启，再检查是否增加了过多提示。</p>
 <h2 id="doc-04-h24" tabindex="-1">七、其他语音选项</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -764,7 +767,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>检查主语音、副语音和该场景是否独立设置了声音；再确认当前情景模式是否与刚才调整时相同。</p>
 <h3 id="doc-04-h29" tabindex="-1">有提示音，却不读文字</h3>
 <p>提示音和文字合成是不同功能。请检查语音库，不要只调整反馈音量。</p>
-</article><article id="doc-05" class="chapter" aria-label="反馈设置"><h1 id="doc-05-h0" tabindex="-1">反馈设置</h1>
+</article><article aria-label="反馈设置" class="chapter" id="doc-05"><h1 id="doc-05-h0" tabindex="-1">反馈设置</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-29">功能速查</a> · <a href="#doc-04">语音设置</a> · <a href="#doc-06">操作设置</a></p>
 <h2 id="doc-05-h1" tabindex="-1">一、反馈设置有什么用</h2>
 <p><strong>入口：解说设置 → 反馈设置。</strong></p>
@@ -790,7 +793,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <h3 id="doc-05-h7" tabindex="-1">音效方案设置</h3>
 <p>为当前方案中的不同事件选择声音。例如焦点、点击、长按、滚动、窗口变化、开关屏、识别、计时、电量、复制和粘贴等。</p>
 <p>当前使用“默认”方案时，该入口可能不可编辑。需要定制时，先选一个可编辑的方案。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选择</th>
@@ -860,7 +863,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p><strong>方案设置打不开：</strong> 先确认是否仍在使用不可直接编辑的默认方案。</p>
 <p><strong>有提示音，没有文字朗读：</strong> 到语音设置检查语音库和输出通道。</p>
 <p><strong>震动强弱不明显：</strong> 确认震动反馈已开启，再比较各档；实际效果受手机震动硬件影响。</p>
-</article><article id="doc-06" class="chapter" aria-label="操作设置"><h1 id="doc-06-h0" tabindex="-1">操作设置</h1>
+</article><article aria-label="操作设置" class="chapter" id="doc-06"><h1 id="doc-06-h0" tabindex="-1">操作设置</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-29">功能速查</a> · <a href="#doc-10">手势</a> · <a href="#doc-11">手势菜单</a></p>
 <h2 id="doc-06-h1" tabindex="-1">一、操作设置管什么</h2>
 <p><strong>入口：解说设置 → 操作设置。</strong></p>
@@ -871,7 +874,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>当你使用默认方案，或某个自定义手势仍选择“默认功能”时，这组设置决定它的行为。</p>
 <h3 id="doc-06-h3" tabindex="-1">默认手势风格</h3>
 <p>先选择最习惯的焦点方向，再决定是否使用按类型浏览。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">浏览方式</th>
@@ -921,7 +924,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>切换页面后继续保留当前浏览类别。开启后，如果新页面只找到少量内容，先检查是否仍停留在“链接”“按钮”等特定类型。</p>
 <h2 id="doc-06-h7" tabindex="-1">三、默认快捷手势的作用</h2>
 <p>“左右快捷手势设置”控制快捷方向在不同界面中的用途。选择左右移动焦点的风格后，快捷方向会相应调整。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -981,7 +984,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>它与“高级设置 → 在解说中处理手势”是两个不同选项，后者适用于 Android 13 及以上的对应功能。</p>
 <h3 id="doc-06-h10" tabindex="-1">使用边缘手势</h3>
 <p>允许从屏幕边缘向内滑动。开启主开关后，再进入“边缘手势设置”选择用途。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">子项</th>
@@ -1035,7 +1038,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>总开关、具体分组和第二步绑定都要检查。第二步仍为“无操作”时，不会产生你期待的功能。操作较慢时可适当增加等待时长。</p>
 <h2 id="doc-06-h12" tabindex="-1">五、手势方案与文字操作</h2>
 <h3 id="doc-06-h13" tabindex="-1">手势方案相关入口</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">入口</th>
@@ -1086,7 +1089,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </ol>
 <p>某应用一打开就失去触摸朗读时，先检查是否误加入游戏模式。</p>
 <h2 id="doc-06-h18" tabindex="-1">七、焦点移动设置</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -1137,7 +1140,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <h3 id="doc-06-h21" tabindex="-1">抬起即激活</h3>
 <p>手指到达目标后抬起即可激活。停留时间较长时，会按超时或长按设置处理。</p>
 <p>相关选项：</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -1176,7 +1179,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>入口：<strong>操作设置 → 音量快捷键设置</strong>。</p>
 <p>开启“使用音量快捷键”后，音量键可以用于短按、长按、组合按和多次点击操作。触摸状态、锁屏状态、编辑框以及单应用配置都可能改变结果。</p>
 <h3 id="doc-06-h25" tabindex="-1">需要检查的基础绑定</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">设置位置</th>
@@ -1214,7 +1217,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </tbody></table>
 </div><p>手机系统也可能使用音量组合键作为辅助功能快捷方式。设置后务必实测自己的暂停和恢复方法。</p>
 <h3 id="doc-06-h26" tabindex="-1">其他音量键选项</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -1282,14 +1285,14 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p><strong>单击或抬手经常误触：</strong> 先关闭这两种激活方式，再逐项调整长按延时。</p>
 <p><strong>输入法弹出后手势失效：</strong> 到高级设置检查输入法出现时暂停触摸浏览、暂停读屏手势两个选项。</p>
 <p><strong>某项变灰：</strong> 阅读旁边的系统、账户或依赖提示，再检查对应主开关。</p>
-</article><article id="doc-07" class="chapter" aria-label="内容设置"><h1 id="doc-07-h0" tabindex="-1">内容设置</h1>
+</article><article aria-label="内容设置" class="chapter" id="doc-07"><h1 id="doc-07-h0" tabindex="-1">内容设置</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-29">功能速查</a> · <a href="#doc-04">语音设置</a> · <a href="#doc-08">通知设置</a></p>
 <h2 id="doc-07-h1" tabindex="-1">一、内容设置有什么用</h2>
 <p><strong>入口：解说设置 → 内容设置。</strong></p>
 <p>这里决定朗读时附加哪些信息、哪些变化自动读出，以及怎样过滤、命名或修正内容。</p>
 <p>语速和音色到语音设置调整；当前聊天窗口的新消息与通知栏收到的消息，也使用不同的设置。</p>
 <h2 id="doc-07-h2" tabindex="-1">二、内容提示设置</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -1319,7 +1322,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </tbody></table>
 </div><p>只想调整屏幕键盘的键名、候选或上屏文字时，应到<a href="#doc-09">高级设置</a>中的输入法设置。</p>
 <h2 id="doc-07-h3" tabindex="-1">三、列表提示设置</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -1372,7 +1375,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <h3 id="doc-07-h10" tabindex="-1">先读出焦点状态</h3>
 <p>优先听到选中、勾选等状态，再听内容。适合经常操作复选框或选项列表时使用。</p>
 <h2 id="doc-07-h11" tabindex="-1">五、内容改变朗读设置</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -1418,7 +1421,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </ol>
 <p><strong>本节处理当前聊天窗口里的变化；后台推送到通知栏的消息由<a href="#doc-08">通知设置</a>处理。</strong></p>
 <h2 id="doc-07-h18" tabindex="-1">七、开关屏提示</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -1448,7 +1451,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </tbody></table>
 </div><p>这些设置控制屏幕状态变化时读什么。它们与“仅开屏/仅关屏读通知”不同，也不等于每隔一段时间自动报时。定时报时见<a href="#doc-27">计时器与定时播报</a>。</p>
 <h2 id="doc-07-h19" tabindex="-1">八、来电播报</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -1491,7 +1494,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <h3 id="doc-07-h22" tabindex="-1">内容黑名单</h3>
 <p>为某个应用过滤无用或错误的朗读内容。它不会卸载应用，也不会删除屏幕上的文字。</p>
 <p>自动朗读内容黑名单使用相同的简单匹配思路：</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">匹配方式</th>
@@ -1553,13 +1556,13 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p><strong>聊天消息没有自动读：</strong> 检查总开关、应用选择、黑名单和消息场景的语音库；也可能是该聊天界面不支持。</p>
 <p><strong>某些文字突然不读了：</strong> 回看近期添加的内容黑名单、词典和朗读净化规则，逐项撤回比较。</p>
 <p><strong>来电只读号码不读姓名：</strong> 检查通讯录权限和联系人记录，不要只调整语速。</p>
-</article><article id="doc-08" class="chapter" aria-label="通知设置"><h1 id="doc-08-h0" tabindex="-1">通知设置</h1>
+</article><article aria-label="通知设置" class="chapter" id="doc-08"><h1 id="doc-08-h0" tabindex="-1">通知设置</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-29">功能速查</a> · <a href="#doc-04">语音设置</a> · <a href="#doc-02">权限说明</a></p>
 <h2 id="doc-08-h1" tabindex="-1">一、通知设置有什么用</h2>
 <p><strong>入口：解说设置 → 通知设置。</strong></p>
 <p>这里决定哪些通知会读出来、在什么时候读，以及哪些内容需要过滤。它控制解说的通知朗读，不会直接替你关闭原应用的通知权限。</p>
 <p>先分清消息从哪里来：</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">类型</th>
@@ -1591,7 +1594,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </div><p>应用没有提供相应通知时，仅打开朗读开关无法取得这条信息。</p>
 <h2 id="doc-08-h2" tabindex="-1">二、选择通知栏朗读时机</h2>
 <p>进入“朗读通知栏通知”，选择需要的模式：</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">模式</th>
@@ -1625,7 +1628,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>用于听应用主动向读屏提供的状态信息。能否收到，取决于应用是否支持相应反馈。</p>
 <p>它与“内容设置 → 朗读焦点内容改变”不同。遇到重复提示时，应先辨认来自哪一种功能。</p>
 <h2 id="doc-08-h6" tabindex="-1">四、通知免打扰</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -1682,7 +1685,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </ol>
 <p>点击已有关键词可以编辑，长按可删除。外层应用列表可以管理这一应用的整组规则。</p>
 <h3 id="doc-08-h14" tabindex="-1">常用规则</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">写法</th>
@@ -1754,7 +1757,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>检查是否同时开启了当前聊天窗口自动朗读和通知栏朗读，或原应用自己也在播报。按使用习惯保留需要的途径。</p>
 <h3 id="doc-08-h22" tabindex="-1">关屏不响，开屏却能响</h3>
 <p>检查通知模式、锁屏状态、后台运行，以及通知场景的声音。不要只反复提高主语音音量。</p>
-</article><article id="doc-09" class="chapter" aria-label="高级设置"><h1 id="doc-09-h0" tabindex="-1">高级设置</h1>
+</article><article aria-label="高级设置" class="chapter" id="doc-09"><h1 id="doc-09-h0" tabindex="-1">高级设置</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-29">功能速查</a> · <a href="#doc-06">操作设置</a> · <a href="#doc-28">资源管理与备份</a></p>
 <h2 id="doc-09-h1" tabindex="-1">一、高级设置有什么用</h2>
 <p><strong>入口：解说设置 → 高级设置。</strong></p>
@@ -1765,7 +1768,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>建议先学习<a href="#doc-23">语音助手</a>，再按需要阅读<a href="#doc-24">语音指令</a>和<a href="#doc-25">超级语音指令</a>。</p>
 <h2 id="doc-09-h3" tabindex="-1">三、文字识别设置</h2>
 <p>OCR 指从图片中提取文字。普通读屏无法取得屏幕文字，或需要阅读图片、扫描件时，可以使用相关识别功能。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -1844,7 +1847,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <h2 id="doc-09-h6" tabindex="-1">六、高级操作设置</h2>
 <h3 id="doc-09-h7" tabindex="-1">在解说中处理手势</h3>
 <p>提供另一种手势处理方式，适用于 Android 13 及以上的对应能力。开启后可以进一步调整触摸和双击的时间窗口。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -1877,7 +1880,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>根据距离传感器状态减少意外触摸。“仅在锁屏界面使用口袋防误触”可把作用范围限制在锁屏时。</p>
 <p>误判时先移开手机套或手指的遮挡，再验证。它与语音库中的“使用距离感应器”不同，后者主要用于中止朗读。</p>
 <h3 id="doc-09-h12" tabindex="-1">暂停后的反馈恢复</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -1911,7 +1914,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>如果只想让某个游戏直接接收触摸，可以先使用“操作设置 → 游戏模式”，避免影响所有应用。</p>
 <h2 id="doc-09-h14" tabindex="-1">七、输入法设置</h2>
 <p>不同输入法支持的反馈不同。配置后应在自己的输入法中测试。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -1972,7 +1975,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </ol>
 <p>公共场合使用“朗读密码”时，应确认声音的输出位置，并按自己的需要决定是否关闭。</p>
 <h2 id="doc-09-h16" tabindex="-1">八、菜单设置</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -2027,7 +2030,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>这与报时的间隔设置不同。创建、编辑和取消方法见<a href="#doc-27">计时器与定时播报</a>。</p>
 <h2 id="doc-09-h21" tabindex="-1">十一、情景模式</h2>
 <p>情景模式保存不同使用习惯，适合建立“日常”“阅读”“安静环境”等配置。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">操作</th>
@@ -2065,7 +2068,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </ol>
 <p>切换时可能短暂重新加载声音和反馈。发现语速、手势或通知规则一起变化时，先检查当前模式。</p>
 <h2 id="doc-09-h23" tabindex="-1">十二、资源管理、备份与恢复</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">入口</th>
@@ -2103,7 +2106,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <h3 id="doc-09-h27" tabindex="-1">后台保护</h3>
 <p>帮助服务在后台保持工作。它不能代替手机的自启动、后台运行和电池优化设置。锁屏后读屏经常停止时，结合<a href="#doc-01">初始设置</a>检查。</p>
 <h2 id="doc-09-h28" tabindex="-1">十四、其他选项</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -2156,8 +2159,8 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p><strong>自动识别太频繁：</strong> 先关闭自动识别，需要时手动调用，再决定是否更换引擎或缩小识别区域。</p>
 <p><strong>暂停后开屏不恢复：</strong> 检查“仅通过通知栏恢复反馈”，以及开屏恢复是否启用。</p>
 <p><strong>设置变灰：</strong> 阅读提示，检查系统版本、主开关和账户条件。不要同时重置所有设置。</p>
-</article><article id="doc-10" class="chapter" aria-label="手势"><h1 id="doc-10-h0" tabindex="-1">手势：默认动作、模式变化与自定义方案</h1>
-<p><a href="#doc-00">返回目录</a> · <a href="#doc-06">操作设置</a> · <a href="#doc-11">手势菜单</a></p>
+</article><article aria-label="手势" class="chapter" id="doc-10"><h1 id="doc-10-h0" tabindex="-1">手势：默认动作、模式变化与自定义方案</h1>
+<p><a href="#doc-00">返回目录</a> · <a href="#doc-06">操作设置</a> · <a href="#doc-11">手势菜单</a> · <a href="#doc-31">使用 AI 开发技能</a></p>
 <p>本篇帮助你先掌握默认手势，再学会按自己的习惯调整。手势的作用会受到默认手势风格、当前焦点、逐字/选择/编辑模式、输入法、两步手势和应用专属方案影响。下表的“默认”适用于未改过相应动作、未进入特殊模式的情况；已经使用自定义方案时，请结合设置页中的当前动作阅读。</p>
 <h2 id="doc-10-h1" tabindex="-1">1. 先认识三种操作</h2>
 <ul>
@@ -2168,7 +2171,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>先在熟悉的页面练习“上、下、先下后右、先右后左”，确认焦点、主菜单和返回都能工作，再修改方案。查看菜单入口请见<a href="#doc-11">手势菜单</a>。</p>
 <h2 id="doc-10-h2" tabindex="-1">2. 默认单指手势速查</h2>
 <p>适用前提：默认风格为“上/下切换焦点，左/右快捷手势”，未启用会覆盖当前手势的方案或两步动作。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">手势</th>
@@ -2269,7 +2272,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>如果第 2 或第 5 步没有出现菜单，先检查是否处于选择模式，以及两步手势是否正在等待第二步。</p>
 <h2 id="doc-10-h4" tabindex="-1">3. 默认手势风格如何改变方向</h2>
 <p>入口：<strong>程序设置 → 操作设置 → 默认手势设置 → 默认手势风格</strong>。这里有 10 种风格，可归纳为下面 5 组，每组都有“上下导航”和“左右导航”两种方向。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">风格组</th>
@@ -2307,7 +2310,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <h2 id="doc-10-h5" tabindex="-1">4. 多指手势</h2>
 <p>多指配置受“使用多指手势”及 Android 版本影响。设置界面对低于 Android 11 的多指项目显示不支持提示；Android 12 及以上的方案编辑页可能不显示四个双指滑动项目，双指滑动还受到穿透滚动的影响。</p>
 <p>下面列出支持相应多指操作、且没有自定义覆盖时的常用动作：</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">手势</th>
@@ -2412,7 +2415,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <h2 id="doc-10-h12" tabindex="-1">7. 两步手势配置和例子</h2>
 <p>在操作设置启用“两步手势”，再配置允许作为第一步的手势、等待时间和第二步动作。部分设置可能需要相应会员功能，请以界面提示为准。第一步完成后程序等待第二步；超时才继续第一步的原动作，因此“菜单慢一点弹出”可能是正常的等待过程。</p>
 <p>“先下后右”这一组常用的默认第二步动作如下。要使用它们，需开启两步手势总开关和对应第一步，并满足界面的使用条件：</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">第一手势</th>
@@ -2452,11 +2455,11 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <li><strong>边缘动作和普通手势冲突</strong>：见<a href="#doc-11">手势菜单</a>的边缘宽度、单指/双指菜单说明。</li>
 <li><strong>项目变灰或提示会员</strong>：先听取当前界面的使用条件。有些项目需要相应会员功能，有些还需要合适的系统版本或附加设置。</li>
 </ul>
-</article><article id="doc-11" class="chapter" aria-label="手势菜单"><h1 id="doc-11-h0" tabindex="-1">手势菜单：入口、边缘菜单与应用快捷菜单</h1>
+</article><article aria-label="手势菜单" class="chapter" id="doc-11"><h1 id="doc-11-h0" tabindex="-1">手势菜单：入口、边缘菜单与应用快捷菜单</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-10">手势</a> · <a href="#doc-12">主菜单</a> · <a href="#doc-13">操作菜单</a> · <a href="#doc-14">高级菜单</a></p>
 <p>“手势菜单”在使用中可能指“通过手势打开的菜单”，也可能指“从屏幕边缘滑出的菜单”。主菜单、操作菜单、高级菜单、应用快捷菜单和边缘菜单各有用途，操作方式也不完全相同。本篇把这些入口放在一起说明，详细功能见各专文。</p>
 <h2 id="doc-11-h1" tabindex="-1">1. 先选对菜单</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">我想做什么</th>
@@ -2504,7 +2507,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>入口：<strong>操作设置 → 默认手势设置 → 边缘手势</strong>。常用项目包括启用边缘手势、边缘宽度、左右侧动作、左右侧长滑动作、使用单指边缘菜单、双指边缘菜单、左右菜单自定义，以及“在左边缘菜单中使用单应用快捷菜单”。</p>
 <h3 id="doc-11-h4" tabindex="-1">普通边缘动作</h3>
 <p>没有用菜单接管时，从左边缘向屏内滑入执行左边缘动作，从右边缘向内滑入执行右边缘动作。默认动作为：</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">动作</th>
@@ -2541,7 +2544,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <h2 id="doc-11-h6" tabindex="-1">4. 默认左、右边缘菜单的作用</h2>
 <p>下面按默认菜单顺序列出。自定义菜单或应用快捷菜单启用后，项目和顺序会变化。</p>
 <h3 id="doc-11-h7" tabindex="-1">左边缘：浏览与全局工具</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">菜单项</th>
@@ -2610,7 +2613,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </tr>
 </tbody></table>
 </div><h3 id="doc-11-h8" tabindex="-1">右边缘：当前焦点与文字处理</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">菜单项</th>
@@ -2702,12 +2705,12 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <li><strong>菜单显示动作但执行无效</strong>：当前焦点可能不支持该操作，或绑定的插件/工具/功能文件已移动、删除。</li>
 <li><strong>返回手势进入文字选区</strong>：当前处于文本导航模式，先结束选择或逐字模式。</li>
 </ul>
-</article><article id="doc-12" class="chapter" aria-label="主菜单"><h1 id="doc-12-h0" tabindex="-1">主菜单：读屏功能的集中入口</h1>
+</article><article aria-label="主菜单" class="chapter" id="doc-12"><h1 id="doc-12-h0" tabindex="-1">主菜单：读屏功能的集中入口</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-11">手势菜单</a> · <a href="#doc-13">操作菜单</a> · <a href="#doc-14">高级菜单</a></p>
 <p>主菜单集中提供阅读、文本处理、语音助手、插件、工具和设置入口。普通默认手势是<strong>先下后右</strong>；也可以把“主菜单”绑定到自己的手势或快捷键。涉及当前文字的动作通常处理打开菜单前选中的内容。</p>
 <h2 id="doc-12-h1" tabindex="-1">1. 默认单列主菜单</h2>
 <p>未自定义、未启用多列菜单时，基础项目有 7 项：</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">项目</th>
@@ -2756,7 +2759,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>在单列主菜单选择“更多”，会进入多列菜单；多列菜单默认是 4 列。再次选择“更多”，进入可执行功能的完整列表。完整列表比下面 28 项更多，查找某个功能时可配合<a href="#doc-29">功能速查</a>使用。</p>
 <p>“使用多列菜单”开启后，第一次打开主菜单就直接显示多列形式。主菜单和多列菜单分别支持自定义项目，不是修改其中一个就自动修改另一个。</p>
 <h3 id="doc-12-h3" tabindex="-1">多列菜单默认 28 项</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">项目</th>
@@ -2889,7 +2892,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>如果已开启“在操作菜单显示焦点自定义操作”或“在操作菜单显示链接提取进度调节等扩展功能”，相应入口会转移或呈现在操作菜单中。先听按钮名称再激活，不要只记底部固定位置。</p>
 <p>“选择进度”可按百分比选择，或输入控件允许范围内的数值；只有目标控件提供相应无障碍操作时才能生效。</p>
 <h2 id="doc-12-h5" tabindex="-1">4. 四种阅读入口怎么选</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">需求</th>
@@ -2944,7 +2947,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <li><strong>点列表项打开了原页面按钮</strong>：这是列表浏览的设计，详情见<a href="#doc-17">列表浏览</a>。</li>
 <li><strong>快捷菜单没有出现</strong>：检查当前应用是否有手势配置与可执行项目，见<a href="#doc-11">手势菜单</a>。</li>
 </ul>
-</article><article id="doc-13" class="chapter" aria-label="操作菜单"><h1 id="doc-13-h0" tabindex="-1">操作菜单：复制、粘贴、选取和编辑当前焦点</h1>
+</article><article aria-label="操作菜单" class="chapter" id="doc-13"><h1 id="doc-13-h0" tabindex="-1">操作菜单：复制、粘贴、选取和编辑当前焦点</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-12">主菜单</a> · <a href="#doc-14">高级菜单</a> · <a href="#doc-16">拆分编辑</a> · <a href="#doc-18">全文选取</a></p>
 <p>操作菜单处理<strong>打开菜单前选中的内容</strong>。默认普通手势是<strong>先上后右</strong>；也可从主菜单的更多进入，或把“操作菜单”绑定到其他手势。若当前处于逐字/选择模式，这个默认手势可能用于开始或结束选区，请先确认当前模式。</p>
 <h2 id="doc-13-h1" tabindex="-1">1. 基本流程</h2>
@@ -2956,7 +2959,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </ol>
 <p>选定动作后，菜单会关闭，再处理原先选中的目标。短暂等待即可；如果原应用已经刷新或切换页面，请取消后重新定位目标，再打开菜单。</p>
 <h2 id="doc-13-h2" tabindex="-1">2. 基础项目逐项说明</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">项目</th>
@@ -3072,7 +3075,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <li><strong>选取只能看到另一种界面</strong>：不同版本和可用功能可能使用不同选取界面；按当前显示的按钮操作即可。</li>
 <li><strong>菜单没有链接或进度</strong>：检查两个可选开关，以及目标控件是否提供对应数据。</li>
 </ul>
-</article><article id="doc-14" class="chapter" aria-label="高级菜单"><h1 id="doc-14-h0" tabindex="-1">高级菜单：识别、图像理解、翻译与文本处理</h1>
+</article><article aria-label="高级菜单" class="chapter" id="doc-14"><h1 id="doc-14-h0" tabindex="-1">高级菜单：识别、图像理解、翻译与文本处理</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-13">操作菜单</a> · <a href="#doc-09">高级设置</a> · <a href="#doc-22">工具</a></p>
 <p>高级菜单包含翻译、文字/图片识别、语音询问、全文总结和智能改错等能力。入口是<strong>操作菜单 → 高级菜单</strong>，也可从主菜单的更多或自定义功能入口打开。</p>
 <p>下面介绍高级菜单中的 <strong>21 项功能</strong>。不同版本、当前账号和识别设置可能影响可用项目；寻找功能时优先按名称查找，不必记固定序号。</p>
@@ -3084,7 +3087,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </ul>
 <p>同一页面中，“图片描述”与“图片描述全屏”可能得到不同结果，因为它们处理的画面范围不同。当前应用若禁止截图、图片区域为空，或屏幕尚未加载完成，识别结果也会受影响。</p>
 <h2 id="doc-14-h2" tabindex="-1">2. 21 个菜单项目</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">顺序</th>
@@ -3252,14 +3255,14 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <li><strong>全文总结漏掉未显示内容</strong>：它总结的是当前能取得的页面文字。先展开正文并等待加载，必要时分段总结。</li>
 <li><strong>改错后原文没变</strong>：目标可能不可编辑、已失效，或修正文稿已经被复制而没有直接写回；检查修正文稿及剪切板。</li>
 </ul>
-</article><article id="doc-15" class="chapter" aria-label="拆分浏览"><h1 id="doc-15-h0" tabindex="-1">拆分浏览：把一段文字拆开听清</h1>
+</article><article aria-label="拆分浏览" class="chapter" id="doc-15"><h1 id="doc-15-h0" tabindex="-1">拆分浏览：把一段文字拆开听清</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-12">主菜单</a> · <a href="#doc-16">拆分编辑</a> · <a href="#doc-18">全文选取</a></p>
 <p>拆分浏览把文字分成较小的项目，方便逐段、逐句、逐词或逐字朗读。它主要用于阅读，不会因为激活一个文字项目就点击原应用控件。</p>
 <h2 id="doc-15-h1" tabindex="-1">1. 从哪里进入，处理哪些文字</h2>
 <p>常用入口是：<strong>主菜单 → 拆分浏览</strong>，或把“拆分浏览”绑定到手势/快捷键。通过这个命令进入时，读取打开前当前焦点的文字。</p>
 <p>从其他文字工具进入时，拆分浏览也可能显示该工具提供的文本。因此先确认阅读范围：想处理一条消息，先把焦点停到该消息；想处理当前页面汇总内容，可使用<a href="#doc-18">全文浏览和全文选取</a>相关入口。</p>
 <h2 id="doc-15-h2" tabindex="-1">2. 各按钮的作用</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">按钮</th>
@@ -3326,11 +3329,11 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <li><strong>编辑后原应用没变化</strong>：这是文本副本入口；改用有原编辑节点的拆分编辑流程。</li>
 <li><strong>页面变了，文字还是旧的</strong>：这是打开时取得的文本快照，关闭后重新获取。</li>
 </ul>
-</article><article id="doc-16" class="chapter" aria-label="拆分编辑"><h1 id="doc-16-h0" tabindex="-1">拆分编辑：按段、句、词、字修改文字</h1>
+</article><article aria-label="拆分编辑" class="chapter" id="doc-16"><h1 id="doc-16-h0" tabindex="-1">拆分编辑：按段、句、词、字修改文字</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-13">操作菜单</a> · <a href="#doc-15">拆分浏览</a> · <a href="#doc-18">全文选取</a></p>
 <p>拆分编辑把长文本拆成较短的条目，逐条编辑、选择、复制、删除和替换。最需要分清的是：<strong>编辑的是原输入框内容，还是独立的文字副本</strong>。从原输入框进入时，通常可以把修改写回输入框；从阅读、识别或全文汇总界面进入时，通常需要复制或导出结果。</p>
 <h2 id="doc-16-h1" tabindex="-1">1. 选择正确入口</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">入口</th>
@@ -3382,7 +3385,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </ol>
 <p>第 4 步保存的是当前片段，第 6 步提交的才是整段内容。仅在小编辑框确认后直接退出，不代表原应用已经收到修改。</p>
 <h2 id="doc-16-h3" tabindex="-1">3. 拆分粒度与定位</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">按钮/操作</th>
@@ -3428,7 +3431,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>小编辑框中的“导入文件”把选中的笔记内容插入当前光标位置；主编辑器“更多 → 导入文件”则会把文件内容载入为新的编辑文本。两者一个是插入，一个是替换当前编辑内容，使用前先辨认所在界面。</p>
 <h2 id="doc-16-h5" tabindex="-1">5. 多选模式</h2>
 <p>选择“多选”后，界面切换为可勾选条目。此时激活项目主要用于勾选，不直接打开小编辑框。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">多选按钮</th>
@@ -3502,7 +3505,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <li><strong>导入后原编辑内容消失</strong>：主编辑器导入会加载文件替换当前文本；小编辑框导入才是插入。</li>
 <li><strong>文本修改后返回键不好退出</strong>：程序对已经变化的文本限制了直接取消，使用界面的取消按钮处理保存选择。</li>
 </ul>
-</article><article id="doc-17" class="chapter" aria-label="列表浏览"><h1 id="doc-17-h0" tabindex="-1">列表浏览：集中查找并操作当前页面节点</h1>
+</article><article aria-label="列表浏览" class="chapter" id="doc-17"><h1 id="doc-17-h0" tabindex="-1">列表浏览：集中查找并操作当前页面节点</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-12">主菜单</a> · <a href="#doc-15">拆分浏览</a> · <a href="#doc-18">全文选取</a></p>
 <p>列表浏览把当前窗口里能取得的文字项目集中显示，并支持关键字筛选、翻页和刷新。这里的条目对应原页面上的文字或控件：<strong>激活条目后会关闭列表、回到原页面对应项目并尝试点击</strong>。如果只想逐句听文本，应使用拆分浏览；两种模式的激活结果不同。</p>
 <h2 id="doc-17-h1" tabindex="-1">1. 入口与适用场景</h2>
@@ -3526,7 +3529,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </ol>
 <p>筛选使用不区分大小写的包含匹配：输入部分名称也能匹配；它不是正则表达式搜索。</p>
 <h2 id="doc-17-h3" tabindex="-1">3. 按钮的实际作用</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">按钮</th>
@@ -3589,11 +3592,11 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <li><strong>关键字突然不见了</strong>：关闭后可能清除；刷新或翻页时通常会尽量保留。重新打开后先检查关键字输入框。</li>
 <li><strong>选取出的文字比结果列表多</strong>：选取使用的是完整汇总文本副本，详见第 5 节。</li>
 </ul>
-</article><article id="doc-18" class="chapter" aria-label="全文选取"><h1 id="doc-18-h0" tabindex="-1">全文选取：选择、复制和导出页面文字</h1>
+</article><article aria-label="全文选取" class="chapter" id="doc-18"><h1 id="doc-18-h0" tabindex="-1">全文选取：选择、复制和导出页面文字</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-12">主菜单</a> · <a href="#doc-13">操作菜单</a> · <a href="#doc-16">拆分编辑</a></p>
 <p>“全文选取”先把当前页面可取得的文字汇总，再按段、句、词或字拆成可多选项目。它操作的是文字副本，不是让原应用自动选中整篇文章，也不保证包含尚未加载或未向无障碍服务提供的内容。</p>
 <h2 id="doc-18-h1" tabindex="-1">1. 先分清四个入口</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">入口</th>
@@ -3634,7 +3637,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </ol>
 <p>复制按原文顺序拼接选中的片段，而不是按勾选先后顺序。没有选任何项目时，复制得到空内容；不要把这一状态误认为复制全部。</p>
 <h2 id="doc-18-h3" tabindex="-1">3. 各按钮和长按操作</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">操作</th>
@@ -3689,7 +3692,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </div><p>先选拆分粒度，再勾选项目。切换粒度会重建列表，不应假定之前的选择范围一直保留。</p>
 <h2 id="doc-18-h4" tabindex="-1">4. 使用“全选”后确认选中状态</h2>
 <p>有些选取界面的“全选”会反转每一项的选中状态。遇到这种情况，可按下面的变化理解：</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">点击前</th>
@@ -3745,12 +3748,12 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <li><strong>只想复制一条消息</strong>：先聚焦消息，再使用操作菜单里的选取或复制。</li>
 <li><strong>原文没有出现选区或变化</strong>：选取在独立副本上进行，这是预期行为。</li>
 </ul>
-</article><article id="doc-19" class="chapter" aria-label="指令"><h1 id="doc-19-h0" tabindex="-1">指令：把多步操作保存下来</h1>
-<p><a href="#doc-00">返回目录</a> · <a href="#doc-20">指令语法速查</a> · <a href="#doc-24">语音指令</a> · <a href="#doc-21">插件</a></p>
+</article><article aria-label="指令" class="chapter" id="doc-19"><h1 id="doc-19-h0" tabindex="-1">指令：把多步操作保存下来</h1>
+<p><a href="#doc-00">返回目录</a> · <a href="#doc-20">指令语法速查</a> · <a href="#doc-24">语音指令</a> · <a href="#doc-21">插件</a> · <a href="#doc-31">使用 AI 开发技能</a></p>
 <h2 id="doc-19-h1" tabindex="-1">1. 指令适合做什么</h2>
 <p>普通指令把一组操作保存成可以重复执行的流程。例如打开某个应用、查找按钮、进入一个页面，或者调用一个插件并朗读完成提示。</p>
 <p>使用时有三个相近名称：</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">名称</th>
@@ -3800,7 +3803,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>先完成这个不依赖目标应用的练习，再增加按钮点击和多步流程。如果连这一条也始终不能运行，先确认当前版本的指令功能是否可用，检查是否保存、符号是否正确，并记录错误提示寻求支持。</p>
 <p>文件名不必添加 <code>.txt</code>。名称也是语音调用时要匹配的内容，建议使用简短、明确、便于识别的词语。</p>
 <h2 id="doc-19-h6" tabindex="-1">4. 编辑器里的选项有什么作用</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -3857,7 +3860,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p><strong><code>&gt;10</code> 表示查找尝试次数，不是固定等待 10 秒。</strong> 当间隔为 500 毫秒时，总等待时间与默认间隔不同。找到目标后通常就会继续，不必等到所有次数用完。</p>
 <p><strong><code>$1000</code> 表示执行后等待。</strong> 它不会让当前这一行先停一秒再开始。如果页面需要更多加载时间，通常应增加前一步的等待，或增加当前目标的查找次数。</p>
 <h2 id="doc-19-h9" tabindex="-1">6. 怎样把按钮找准确</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">写法</th>
@@ -3968,7 +3971,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>“复制为解说口令”是一种方便交换指令内容的方式，详见<a href="#doc-24">语音指令</a>。它与插件包不是同一种文件。</p>
 <h2 id="doc-19-h19" tabindex="-1">11. 怎样逐步排查失败</h2>
 <p>建议按“简单反馈 → 单步查找 → 两步流程 → 完整流程”的顺序测试。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">现象</th>
@@ -4005,14 +4008,14 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </tr>
 </tbody></table>
 </div><p>自动操作异常时，用“全部停止”取消正在进行的点击流程，再回到明确起点。若仍无法解决，保存一份失败指令，记录版本、起点、预期结果和实际错误，便于获得针对性的帮助。</p>
-</article><article id="doc-20" class="chapter" aria-label="指令语法速查"><h1 id="doc-20-h0" tabindex="-1">指令语法速查：匹配、等待与组合</h1>
-<p><a href="#doc-00">返回目录</a> · <a href="#doc-19">指令入门</a> · <a href="#doc-24">语音指令</a> · <a href="#doc-25">超级语音指令</a></p>
+</article><article aria-label="指令语法速查" class="chapter" id="doc-20"><h1 id="doc-20-h0" tabindex="-1">指令语法速查：匹配、等待与组合</h1>
+<p><a href="#doc-00">返回目录</a> · <a href="#doc-19">指令入门</a> · <a href="#doc-24">语音指令</a> · <a href="#doc-25">超级语音指令</a> · <a href="#doc-31">使用 AI 开发技能</a></p>
 <h2 id="doc-20-h1" tabindex="-1">1. 怎样使用这份速查</h2>
 <p>本篇适用于普通指令的步骤文字，以及进阶 Lua 项目中 <code>service.click()</code> 的操作字符串。</p>
 <p>刚开始编写时，先完成<a href="#doc-19">指令入门</a>里的单句朗读练习，再查阅本篇。示例中的“设置”“搜索”等名称需要换成手机上的实际名称。</p>
 <p>所有控制符号均使用英文半角字符。普通指令中的每一行都可能被当成操作，不要直接把教程里的解释句、序号或注释写进指令内容。</p>
 <h2 id="doc-20-h2" tabindex="-1">2. 行、空行和分支</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">写法</th>
@@ -4040,7 +4043,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>普通按钮行未使用 <code>&gt;</code>、<code>&lt;</code>、<code>$</code>、<code>%</code> 时，会获得默认的 <code>&gt;15</code> 等待重试。例如 <code>搜索</code> 可理解为带默认尝试次数的查找步骤。加入控制符号后，最好把重试和间隔明确写全，如 <code>搜索&gt;15$500</code>。</p>
 <h2 id="doc-20-h3" tabindex="-1">3. 按文字、标签和控件 ID 查找</h2>
 <h3 id="doc-20-h4" tabindex="-1">3.1 文字匹配</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">写法</th>
@@ -4071,7 +4074,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </div><p>例如，按钮有时读作“搜索，双击激活”，先判断后半句是应用文字还是读屏附加提示。不要把读屏附加的控件提示全部写进按钮名称；可以先试 <code>&lt;*搜索*#1</code> 定位，再核对实际焦点。</p>
 <p>星号用于名称的首尾，不是任意位置的通配符。<code>搜*索</code> 不能当成“搜索中间允许任意文字”的写法。</p>
 <h3 id="doc-20-h5" tabindex="-1">3.2 自定义标签、ID 和结构路径</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">写法</th>
@@ -4094,7 +4097,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </div><p>初学时优先使用文字和自定义标签。控件 ID 与结构路径需要先取得准确的信息；应用更新、页面布局变化后可能失效。</p>
 <p>开头的 <code>#</code> 表示标签，结尾的 <code>#数字</code> 表示结果序号，两者含义不同。例如 <code>#搜索入口#1</code> 表示选择自定义标签为“搜索入口”的第一个结果。</p>
 <h2 id="doc-20-h6" tabindex="-1">4. 同名结果选第几个</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">后缀</th>
@@ -4129,7 +4132,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p>结果顺序取决于页面提供的控件排列，不一定等于肉眼看到的上下顺序。页面更新后，应重新确认。</p>
 <h2 id="doc-20-h7" tabindex="-1">5. 限定应用和页面条件</h2>
 <h3 id="doc-20-h8" tabindex="-1">5.1 只在指定应用使用</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">后缀</th>
@@ -4158,7 +4161,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </code></pre>
 <p>应用限定填写的是应用显示名称。它与控件 ID 中的包名不是同一种内容。<code>@*</code> 也不能保证读到应用没有提供给读屏的信息。</p>
 <h3 id="doc-20-h9" tabindex="-1">5.2 页面符合条件才执行</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">写法</th>
@@ -4188,7 +4191,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </tbody></table>
 </div><p>这些条件适合区分同名按钮。例如多个条目都叫“查看”，可以结合其所在区域的其他文字定位。复杂页面应先用“只定位、不点击”方式测试。</p>
 <h3 id="doc-20-h10" tabindex="-1">5.3 检查当前焦点类型</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">写法</th>
@@ -4230,7 +4233,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </tbody></table>
 </div><p>“勾选”和“选中”不是所有应用都采用同一种状态。遇到条件不符合预期，先确认控件实际提供的状态。</p>
 <h2 id="doc-20-h11" tabindex="-1">6. 查找次数、重复次数与等待</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">写法</th>
@@ -4286,7 +4289,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 </code></pre>
 <p>依次表示重复次数、查找尝试次数、间隔。复杂组合不容易仅凭阅读判断所有页面变化，先分别测试，再组合。</p>
 <h2 id="doc-20-h14" tabindex="-1">7. 调用内置功能、应用和扩展</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">写法</th>
@@ -4342,7 +4345,7 @@ a{color:var(--accent);text-underline-offset:3px}a:hover{text-decoration-thicknes
 <p><code>%输入/…</code> 不应当作“追加输入”使用。需要保留已有内容时，先确认输入模式，或者在自己的进阶项目中明确处理文本。</p>
 <p>调用其他指令时，避免出现“甲调用乙、乙又调用甲”，也不要让一条指令调用自身。</p>
 <h2 id="doc-20-h15" tabindex="-1">8. 模拟点击和坐标操作</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">写法</th>
@@ -4425,12 +4428,12 @@ service.speak(text)
 </code></pre>
 <p>即使页面没有“教程可选项”，也允许继续后面；如果找到了，只定位，不点击。</p>
 <p>先把这些小练习分别保存成独立指令。每个都能按预期运行后，再把用到的规则加入自己的完整流程。</p>
-</article><article id="doc-21" class="chapter" aria-label="插件"><h1 id="doc-21-h0" tabindex="-1">插件：安装、使用与管理</h1>
-<p><a href="#doc-00">返回目录</a> · <a href="#doc-19">指令</a> · <a href="#doc-22">工具</a> · <a href="#doc-25">超级语音指令</a></p>
+</article><article aria-label="插件" class="chapter" id="doc-21"><h1 id="doc-21-h0" tabindex="-1">插件：安装、使用与管理</h1>
+<p><a href="#doc-00">返回目录</a> · <a href="#doc-19">指令</a> · <a href="#doc-22">工具</a> · <a href="#doc-25">超级语音指令</a> · <a href="#doc-31">使用 AI 开发技能</a></p>
 <h2 id="doc-21-h1" tabindex="-1">1. 插件能帮你做什么</h2>
 <p>插件用来扩展解说的功能。例如处理当前焦点的文字、提供某个应用的快捷操作，或者把几步操作组合起来。每个插件的具体用途、支持的应用和触发条件不同，安装后先阅读插件附带的说明。</p>
 <p>几个容易混淆的名称，可以这样区分：</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">类型</th>
@@ -4504,7 +4507,7 @@ service.speak(text)
 </ul>
 <p>例如，自己制作的“读出焦点练习”项目应能直接找到 <code>读出焦点练习/main.lua</code>。若实际是“读出焦点练习/另一个目录/main.lua”，外层项目可能不会按预期显示。</p>
 <h2 id="doc-21-h9" tabindex="-1">4. 管理页面的各个选项</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">操作</th>
@@ -4634,8 +4637,8 @@ return true
 <pre><code class="language-lua">service.plugin("读出焦点练习", node)
 </code></pre>
 <p>这与普通指令中的 <code>%插件/读出焦点练习</code> 是两种不同的写法，分别用于 Lua 代码和逐行指令文件。</p>
-</article><article id="doc-22" class="chapter" aria-label="工具"><h1 id="doc-22-h0" tabindex="-1">扩展工具教程</h1>
-<p><a href="#doc-00">返回目录</a> · 相关：<a href="#doc-21">插件</a>、<a href="#doc-23">语音助手</a>、<a href="#doc-28">资源管理与备份</a></p>
+</article><article aria-label="工具" class="chapter" id="doc-22"><h1 id="doc-22-h0" tabindex="-1">扩展工具教程</h1>
+<p><a href="#doc-00">返回目录</a> · 相关：<a href="#doc-21">插件</a>、<a href="#doc-23">语音助手</a>、<a href="#doc-28">资源管理与备份</a> · <a href="#doc-31">使用 AI 开发技能</a></p>
 <h2 id="doc-22-h1" tabindex="-1">一、扩展工具有什么用</h2>
 <p>扩展工具可以在解说中打开独立的功能页面，例如信息展示、笔记、查询或专用操作界面。使用已安装的工具，不需要自己编写程序。</p>
 <p>入口：<strong>解说主页 → 扩展工具</strong>。</p>
@@ -4663,7 +4666,7 @@ return true
 <p>不要只改变压缩包后缀来安装工具。文件内容和目录结构也需要符合工具的要求。</p>
 <h2 id="doc-22-h6" tabindex="-1">四、管理工具</h2>
 <p>长按一个工具，可以查看针对该项目的操作。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">操作</th>
@@ -4750,10 +4753,10 @@ activity.setContentView(text)
 <p>确认已经保存，退出工具后重新打开，并检查是否修改了同名的另一份项目。</p>
 <h3 id="doc-22-h16" tabindex="-1">手动能打开，语音不能打开</h3>
 <p>检查识别文字、工具名称、语音助手的工具开关以及同名口令冲突。此时通常不需要先删除并重新安装工具。</p>
-</article><article id="doc-23" class="chapter" aria-label="语音助手"><h1 id="doc-23-h0" tabindex="-1">语音助手：启动、设置与日常操作</h1>
+</article><article aria-label="语音助手" class="chapter" id="doc-23"><h1 id="doc-23-h0" tabindex="-1">语音助手：启动、设置与日常操作</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-04">语音设置</a> · <a href="#doc-24">语音指令</a> · <a href="#doc-25">超级语音指令</a></p>
 <h2 id="doc-23-h1" tabindex="-1">1. 先分清几种语音功能</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">功能</th>
@@ -4789,7 +4792,7 @@ activity.setContentView(text)
 </ol>
 <p>进入连续交互后，可以说“再见”退出。单次启动识别与连续交互是两种使用状态；如果助手不断继续听取下一句话，先用“再见”结束当前交互。</p>
 <h2 id="doc-23-h3" tabindex="-1">3. 常用口令</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">说法</th>
@@ -4842,7 +4845,7 @@ activity.setContentView(text)
 <h2 id="doc-23-h4" tabindex="-1">4. 设置入口</h2>
 <p>打开“高级设置 → 语音助手设置”。如果你使用了不同配置方案，当前选项可能随方案变化。调整后回到实际页面测试，确认效果符合预期。</p>
 <h3 id="doc-23-h5" tabindex="-1">4.1 识别方式与交互方式</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">设置</th>
@@ -4884,7 +4887,7 @@ activity.setContentView(text)
 </div><p>“默认”使用解说提供的默认识别方式；其他选项是否可用，还取决于设备、识别服务、网络和账号条件。不要把识别引擎与朗读语音库混在一起。</p>
 <h3 id="doc-23-h6" tabindex="-1">4.2 语音助手能力设置</h3>
 <p>这些开关决定助手可以尝试哪些操作。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">开关</th>
@@ -4949,7 +4952,7 @@ activity.setContentView(text)
 <p><strong>主要用来对话：</strong> 如果直接说某个词总是点击控件或打开应用，可以关闭“直接点击说出的焦点关键字”或“直接打开说出的软件名称”，减少与页面操作的冲突。</p>
 <p><strong>正在检查新扩展：</strong> 暂时关闭可能抢先处理口令的其他扩展能力，先确认新项目能单独工作；测试后再恢复自己的常用设置。</p>
 <h3 id="doc-23-h8" tabindex="-1">4.3 翻译与搜索</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">设置</th>
@@ -4997,7 +5000,7 @@ activity.setContentView(text)
 <p>“自动复制翻译结果”针对翻译结果，不代表所有助手回答都会复制。</p>
 <p>搜索口令可能优先利用当前应用中的搜索框和按钮；没有合适的页面搜索入口时，可能转到网页搜索。执行后看清自己现在位于应用内还是浏览器中。</p>
 <h3 id="doc-23-h9" tabindex="-1">4.4 编辑框与媒体声音</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">设置</th>
@@ -5058,7 +5061,7 @@ activity.setContentView(text)
 </ol>
 <p>文字方式成功、语音方式失败时，重点检查识别语言、引擎、同音字和标点。两种方式都失败时，重点检查名称、能力开关、项目条件和功能是否可用。</p>
 <h2 id="doc-23-h17" tabindex="-1">8. 常见问题</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">现象</th>
@@ -5095,8 +5098,8 @@ activity.setContentView(text)
 </tr>
 </tbody></table>
 </div><p>确认执行结果时，优先看页面、焦点或完成提示。仅听到一句“好的”，不能说明目标操作一定已经完成。</p>
-</article><article id="doc-24" class="chapter" aria-label="语音指令"><h1 id="doc-24-h0" tabindex="-1">语音指令：用一句话运行自己的流程</h1>
-<p><a href="#doc-00">返回目录</a> · <a href="#doc-23">语音助手</a> · <a href="#doc-19">指令</a> · <a href="#doc-25">超级语音指令</a></p>
+</article><article aria-label="语音指令" class="chapter" id="doc-24"><h1 id="doc-24-h0" tabindex="-1">语音指令：用一句话运行自己的流程</h1>
+<p><a href="#doc-00">返回目录</a> · <a href="#doc-23">语音助手</a> · <a href="#doc-19">指令</a> · <a href="#doc-25">超级语音指令</a> · <a href="#doc-31">使用 AI 开发技能</a></p>
 <h2 id="doc-24-h1" tabindex="-1">1. 什么是普通语音指令</h2>
 <p>普通语音指令由“名称”和“操作内容”组成。名称是说给语音助手的口令，内容是要依次执行的步骤。</p>
 <p>例如，一条名为“教程问候”的指令，内容为：</p>
@@ -5189,7 +5192,7 @@ activity.setContentView(text)
 <li>不同起点执行结果不一致：明确起始页面，必要时拆成多条指令。</li>
 </ul>
 <h2 id="doc-24-h15" tabindex="-1">7. 管理和修改</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">操作</th>
@@ -5251,7 +5254,7 @@ activity.setContentView(text)
 <p>如果界面提示“非会员使用的语音指令不能超过十条”，先确认当前账号权益和保存的指令数量，再按提示处理。不同入口或版本可能有各自的可用条件，以实际界面说明为准。</p>
 <p>整理前先备份重要指令。不要为了试用新项目，直接删除自己仍会使用的流程。</p>
 <h2 id="doc-24-h20" tabindex="-1">11. 排错顺序</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">现象</th>
@@ -5296,13 +5299,13 @@ activity.setContentView(text)
 </tr>
 </tbody></table>
 </div><p>每次验证都回到相同起点，用页面变化或明确的朗读提示确认结果。把问题分成“名称能否命中”和“流程能否完成”两部分，通常更容易找到原因。</p>
-</article><article id="doc-25" class="chapter" aria-label="超级语音指令"><h1 id="doc-25-h0" tabindex="-1">超级语音指令：使用整句话完成操作</h1>
-<p><a href="#doc-00">返回目录</a> · <a href="#doc-23">语音助手</a> · <a href="#doc-24">语音指令</a> · <a href="#doc-21">插件</a></p>
+</article><article aria-label="超级语音指令" class="chapter" id="doc-25"><h1 id="doc-25-h0" tabindex="-1">超级语音指令：使用整句话完成操作</h1>
+<p><a href="#doc-00">返回目录</a> · <a href="#doc-23">语音助手</a> · <a href="#doc-24">语音指令</a> · <a href="#doc-21">插件</a> · <a href="#doc-31">使用 AI 开发技能</a></p>
 <h2 id="doc-25-h1" tabindex="-1">1. 超级语音指令适合做什么</h2>
 <p>超级语音指令是一类语音扩展项目。它可以判断你说的一整句话，按不同说法执行操作，还可以取出句子中变化的内容。</p>
 <p>例如，可以自己做一个“复述练习”项目：说“复述练习今天完成阅读”，它复述“今天完成阅读”；下次换成另一段话，也能继续使用。</p>
 <p>它与普通语音指令的区别是：</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">类型</th>
@@ -5346,7 +5349,7 @@ activity.setContentView(text)
 <h3 id="doc-25-h6" tabindex="-1">导入后不显示</h3>
 <p>检查导入是否完成，文件包类型是否正确。自己整理项目文件时，项目目录下应直接包含入口文件 <code>main.lua</code>，例如 <code>助手/教程问好/main.lua</code>；多套一层目录可能导致项目不出现在预期位置。</p>
 <h2 id="doc-25-h7" tabindex="-1">4. 管理页面的选项</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">操作</th>
@@ -5408,7 +5411,7 @@ activity.setContentView(text)
 <p>要临时停用所有超级语音项目，使用能力总开关。只整理某一个项目时，先备份再删除；自己编写的项目也可以加入启停条件，见后面的进阶说明。</p>
 <p>项目按名称顺序排列，发生重叠时，前面已接收这句话的项目可能使后面的项目不再处理。减少触发词重叠，比单纯调整名称顺序更容易长期维护。</p>
 <h2 id="doc-25-h9" tabindex="-1">6. 使用者常见问题</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">现象</th>
@@ -5447,7 +5450,7 @@ activity.setContentView(text)
 </div><p>如果无法解决，记录项目名称、解说版本、完整句子、起始页面和实际提示，反馈给项目作者。若连简单问好项目也不能运行，先确认当前版本的功能可用条件。</p>
 <h2 id="doc-25-h10" tabindex="-1">7. 进阶准备：认识项目中的几个名称</h2>
 <p>自己编写超级语音项目时，主要会用到：</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">名称</th>
@@ -5594,7 +5597,7 @@ return true
 <p>这些调用应放在明确的命中条件之后，避免每次说任何话都执行。若被调用的流程包含等待，启动调用不代表所有步骤已经完成，应通过完成提示或回调确认结果。</p>
 <h2 id="doc-25-h24" tabindex="-1">13. 模式、引号和转义</h2>
 <p>几个常用的 Lua 模式写法：</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">写法</th>
@@ -5646,7 +5649,7 @@ service.speak(message)
 </code></pre>
 <p>这样仍保留项目，但不接收句子。恢复时再把备份内容放回去。</p>
 <h2 id="doc-25-h26" tabindex="-1">15. 编写时常见错误</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">现象</th>
@@ -5687,10 +5690,223 @@ service.speak(message)
 </tr>
 </tbody></table>
 </div><p>把每个项目的触发词、参数格式和退出方法写在自己的说明里。项目多了之后，这份使用说明比只记住文件名更方便查找和维护。</p>
-</article><article id="doc-26" class="chapter" aria-label="识别与AI配置"><h1 id="doc-26-h0" tabindex="-1">识别与 AI 配置</h1>
+</article><article aria-label="使用 AI 开发技能" class="chapter" id="doc-31"><h1 id="doc-31-h0" tabindex="-1">使用 AI 开发技能（Skill）</h1>
+<p><a href="#doc-00">返回目录</a> · <a href="#doc-21">插件</a> · <a href="#doc-19">指令</a> · <a href="#doc-10">手势</a> · <a href="#doc-22">工具</a> · <a href="#doc-25">超级语音指令</a></p>
+<p>想制作自己的解说插件、指令或工具，但不会编写代码？可以把解说开发技能交给 AI，让它根据解说的开发资料、规则和模板协助制作。你只需要描述想实现的功能，再按 AI 给出的安装方法在手机上测试。</p>
+<h2 id="doc-31-h1" tabindex="-1">一、Skill 是什么，有什么用</h2>
+<p>解说开发 Skill（技能名 <code>develop-jieshuo</code>）是一套供 AI 查阅和使用的开发指南。它不是解说插件，也不是语音库，不需要在解说的 AI 大模型设置中填写，更不需要把技能 ZIP 导入解说。</p>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">想实现的功能</th>
+<th scope="col">可以让 AI 帮你做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>插件</td>
+<td>制作处理当前焦点、朗读或文字处理的插件</td>
+</tr>
+<tr>
+<td>普通指令</td>
+<td>编写按步骤运行的操作流程、匹配、等待或重试</td>
+</tr>
+<tr>
+<td>手势</td>
+<td>将已有功能绑定到手势，或制作方案内的功能脚本</td>
+</tr>
+<tr>
+<td>扩展工具</td>
+<td>制作带按钮、输入框等独立界面的工具</td>
+</tr>
+<tr>
+<td>普通语音指令</td>
+<td>编写通过准确名称触发的指令</td>
+</tr>
+<tr>
+<td>超级语音指令</td>
+<td>制作识别整句话、提取参数并执行操作的项目</td>
+</tr>
+</tbody>
+</table></div>
+<p>Skill 能帮助 AI 查找正确的写法，但不能保证每个生成的作品都适合你的解说版本，也不会自动连接你的手机、安装项目或代替真机测试。</p>
+<h2 id="doc-31-h2" tabindex="-1">二、在线使用：不需要安装 Skill</h2>
+<p>适合能够打开网页的 AI。即使 AI 没有专门的技能功能，也可以把下面的资料网址发给它。</p>
+<ol>
+<li>打开 <a href="https://jieshuo.ltd/ai/">解说 AI 开发中心</a>。</li>
+<li>打开你常用的 AI，例如 ChatGPT、Claude、Gemini、DeepSeek 或豆包。是否能够读取外部链接，以当前 AI 的功能为准。</li>
+<li>复制下面的提示词，发送给 AI；可以把最后一行的需求改成自己想实现的功能。</li>
+<li>请 AI 实际读取资料并说明使用了哪些参考文件，再生成完整作品。仅看到网址或声称读过，并不代表成功获取了资料。</li>
+</ol>
+<h3 id="doc-31-h3" tabindex="-1">可直接复制的提示词</h3>
+<pre id="skill-prompt"><code class="language-text">请使用解说开发 Skill 帮我编写解说读屏软件的扩展功能。
+技能入口：https://jieshuo.ltd/ai/skills/develop-jieshuo/SKILL.md
+核心开发资料：https://jieshuo.ltd/ai/ai-reference.txt
+资料索引：https://jieshuo.ltd/ai/llms.txt
+请实际读取上述资料，按本次需求查阅对应接口、语法和模板。
+不要编造接口、项目格式或测试结果；如果无法打开资料，请明确告知我。
+请给出完整文件、安装或手势绑定步骤、测试方法和失败时的提示。
+我的需求：制作一个读出当前焦点文字的插件，没有文字时给出提示。
+</code></pre><div class="skill-copy" hidden=""><button aria-describedby="skill-copy-status" id="copy-skill-prompt" type="button">复制完整提示词</button> <span aria-live="polite" id="skill-copy-status" role="status"></span></div>
+<p>如果 AI 只能读取一个网址，可优先发送 <a href="https://jieshuo.ltd/ai/ai-reference.txt">核心开发资料</a>。需要更详细的开发规则时，打开 <a href="https://jieshuo.ltd/ai/skills/develop-jieshuo/SKILL.md">技能入口 SKILL.md</a> 或 <a href="https://jieshuo.ltd/ai/llms.txt">资料索引 llms.txt</a>，让 AI 按需要继续查阅对应文件。</p>
+<p>发送网页链接是在线查阅资料，不代表已经安装了 Skill。没有联网或网页读取能力的 AI，请使用下一节的方法。</p>
+<h2 id="doc-31-h4" tabindex="-1">三、下载并安装 Skill</h2>
+<p><a href="https://jieshuo.ltd/ai/skills/develop-jieshuo.zip">下载解说开发 Skill（develop-jieshuo.zip）</a>。</p>
+<p>下载的是给 AI 使用的资料包。安装到支持 Skill 的 AI 后，可以重复使用；不需要每次把所有文档复制到聊天中。安装方式和可用性取决于平台、账户及工作区设置。</p>
+<h3 id="doc-31-h5" tabindex="-1">ChatGPT</h3>
+<ol>
+<li>使用支持自定义技能的 ChatGPT 界面，打开侧边栏的“插件（Plugins）”。</li>
+<li>在插件目录打开“技能（Skills）”，选择“添加”。</li>
+<li>选择“从电脑上传”，选中 <code>develop-jieshuo.zip</code>。</li>
+<li>完成上传、审核或启用后，在聊天中说：“使用解说开发技能（develop-jieshuo），帮我制作一个插件。”</li>
+</ol>
+<p>如果没有“技能”选项，或者上传受到限制，请使用在线方式或手动上传资料。菜单位置可能随版本变化。详见 <a href="https://help.openai.com/zh-hans-cn/articles/20001066-skills-in-chatgpt">ChatGPT 技能使用帮助</a>。</p>
+<h3 id="doc-31-h6" tabindex="-1">Claude</h3>
+<ol>
+<li>在 Claude 设置中开启代码执行与文件创建（如果需要），工作区用户还要确认管理员允许使用技能。</li>
+<li>进入“自定义（Customize）→ 技能（Skills）”，选择添加或创建技能，再选择上传技能。</li>
+<li>上传 <code>develop-jieshuo.zip</code>，在技能列表中启用它。</li>
+<li>开始聊天，提出解说开发需求。</li>
+</ol>
+<p>详见 <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">Claude 技能使用帮助</a>。</p>
+<h3 id="doc-31-h7" tabindex="-1">Codex 和 Claude Code</h3>
+<p>如果使用这些电脑端开发工具，解压 ZIP 后保留整个 <code>develop-jieshuo</code> 文件夹（其中有 <code>SKILL.md</code>、<code>references</code>、<code>assets</code> 和 <code>scripts</code>），放入对应技能目录：</p>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">工具</th>
+<th scope="col">当前项目使用</th>
+<th scope="col">当前用户的所有项目使用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Codex</td>
+<td><code>.agents/skills/</code></td>
+<td><code>~/.agents/skills/</code></td>
+</tr>
+<tr>
+<td>Claude Code</td>
+<td><code>.claude/skills/</code></td>
+<td><code>~/.claude/skills/</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>最终路径例如 <code>~/.agents/skills/develop-jieshuo/SKILL.md</code>。不要只复制入口文件或额外套一层同名目录。重新开启会话后，明确要求使用 <code>develop-jieshuo</code>。目录及安装规则可参考 <a href="https://developers.openai.com/api/reference/cli">Codex 安装说明</a>；若客户端版本不同，以该工具当前帮助为准。</p>
+<h3 id="doc-31-h8" tabindex="-1">不支持安装 Skill，或者不能访问网址</h3>
+<ol>
+<li>下载完整技能 ZIP，解压到手机或电脑。</li>
+<li>在 AI 聊天中上传 <code>SKILL.md</code>，以及 <code>references</code>、<code>assets</code> 里本次任务所需的参考和模板。有文件上传或项目资料功能时，可将整个技能目录作为资料提供；若 AI 不支持读取 ZIP，不要只上传压缩包。</li>
+<li>告诉 AI：“请按照上传的解说开发技能及参考资料编写完整作品。”</li>
+<li>无法上传文件时，可以打开开发资料 TXT，复制本次任务相关内容到聊天中。</li>
+</ol>
+<p>手动提供资料也能协助编写，但新建聊天时可能需要重新提供这些资料，并不代表 AI 已永久学会解说开发。</p>
+<h2 id="doc-31-h9" tabindex="-1">四、怎样描述自己的需求</h2>
+<p>不需要先学会写代码。先告诉 AI 你想做什么、从哪里启动、在哪个页面使用，以及成功或失败时希望有什么反馈。若操作某个应用，提供实际的按钮名称或去除隐私信息的界面内容；有条件时提供解说版本和 Android 版本。</p>
+<p>以下例子可直接发送给已经安装 Skill 或读取过在线资料的 AI：</p>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">需求</th>
+<th scope="col">可以对 AI 这样说</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>插件</td>
+<td>使用解说开发技能，制作一个读出当前焦点文字的插件。没有焦点或文字时朗读提示，提供 PPK 文件及安装方法。</td>
+</tr>
+<tr>
+<td>指令</td>
+<td>使用解说开发技能，编写一条先朗读“开始”、等待一秒、再朗读“完成”的普通指令，提供可粘贴的完整文本。</td>
+</tr>
+<tr>
+<td>手势</td>
+<td>使用解说开发技能，把已经安装的“读出焦点”插件绑定到我指定的手势，说明怎样保存和启用方案。如果不需要写代码，请直接给设置步骤。</td>
+</tr>
+<tr>
+<td>工具</td>
+<td>使用解说开发技能，制作一个有“增加、归零、关闭”按钮的计数工具，提供 XPK 文件。</td>
+</tr>
+<tr>
+<td>超级语音</td>
+<td>使用解说开发技能，制作“复述练习 加上任意文字”的超级语音指令。朗读后面的文字，缺少内容时提示，无关口令不应被拦截，提供 VPK 文件。</td>
+</tr>
+<tr>
+<td>修改已有项目</td>
+<td>使用解说开发技能，修复我上传的项目，保留原有功能。先根据实际错误信息排查，再提供修改后的完整文件。</td>
+</tr>
+</tbody>
+</table></div>
+<p>如果不确定应使用插件、普通指令还是工具，可以先请 AI 判断类型。能通过已有功能和手势绑定完成的任务，不必重新编写程序。</p>
+<h2 id="doc-31-h10" tabindex="-1">五、拿到 AI 生成的作品后怎样使用</h2>
+<p>要求 AI 说明生成的是什么类型、文件怎样保存、到哪里安装、怎样运行，以及预期结果。可以请求可下载的完整文件；如果当前 AI 不能创建或打包文件，请让它提供完整内容和保存步骤，不要把尚未生成的下载链接当作成品。</p>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">作品</th>
+<th scope="col">常见交付形式</th>
+<th scope="col">使用方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>插件</td>
+<td><code>.ppk</code> 或完整 Lua 项目</td>
+<td>查看 <a href="#doc-21">插件</a> 的安装、导入和运行步骤</td>
+</tr>
+<tr>
+<td>普通指令、普通语音指令</td>
+<td>完整指令文本或对应文件</td>
+<td>查看 <a href="#doc-19">指令</a> 和 <a href="#doc-24">语音指令</a>，按名称保存</td>
+</tr>
+<tr>
+<td>手势功能</td>
+<td>绑定说明或 Lua 功能文件</td>
+<td>查看 <a href="#doc-10">手势</a>，按实际方案设置；整套 <code>.gpk</code> 需要对应版本的导出样例</td>
+</tr>
+<tr>
+<td>扩展工具</td>
+<td><code>.xpk</code> 或完整工具项目</td>
+<td>查看 <a href="#doc-22">工具</a> 的导入和打开方式</td>
+</tr>
+<tr>
+<td>超级语音指令</td>
+<td><code>.vpk</code> 或完整 Lua 项目</td>
+<td>查看 <a href="#doc-25">超级语音指令</a> 的安装、启用和口令测试</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li>保存原有项目或方案的备份，详见 <a href="#doc-28">资源管理与备份</a>。</li>
+<li>阅读 AI 给出的项目用途、需要的权限和操作范围，确认没有多余的联网、发送、删除或覆盖行为。</li>
+<li>在解说中通过对应入口导入或创建作品，不要将 <code>develop-jieshuo.zip</code> 当成插件包导入。</li>
+<li>先在无重要数据的页面测试最简单的情况，再测试找不到目标、没有焦点或口令不匹配等情况。</li>
+<li>确认正常后，再绑定到常用手势或语音入口。AI 的语法检查、文件检查不等于 Android 真机运行成功。</li>
+</ol>
+<h2 id="doc-31-h11" tabindex="-1">六、使用中遇到问题怎么办</h2>
+<h3 id="doc-31-h12" tabindex="-1">AI 无法打开网址或没有使用技能</h3>
+<p>确认当前 AI 支持网页读取；如果网站在浏览器中能访问而 AI 不能访问，改用下载后上传资料的方式。已安装 Skill 时，检查是否已启用，并在需求中明确写出 <code>develop-jieshuo</code>。可以让 AI 先说明读取了哪份开发参考以及项目类型，避免它用其他自动化工具的写法代替解说的写法。</p>
+<h3 id="doc-31-h13" tabindex="-1">AI 生成了文件，但手机上运行失败</h3>
+<p>把解说版本、Android 版本、作品的完整文件、启动入口、发生问题时所在页面、实际现象和完整错误提示发给 AI。说明原本期望的结果，请它只修改有问题的部分。先保留旧文件，不要反复覆盖正常项目；不要把账户、密码、验证码、API 密钥或私人聊天内容直接交给 AI。</p>
+<h3 id="doc-31-h14" tabindex="-1">怎样使用最新的开发资料</h3>
+<p>在线使用时，可以请 AI 重新读取开发中心的资料。安装的 Skill 通常是下载时的版本；网站更新后，应重新下载并按平台方式更新或替换本地技能。不要默认安装的 Skill 会自动跟随网站更新。</p>
+<h3 id="doc-31-h15" tabindex="-1">Skill 和 MCP、解说内置 AI 设置有什么区别</h3>
+<p>Skill 提供 AI 编写解说项目的方法和资料；MCP 是用于连接远程工具与资料的协议，需要另行部署并连接服务；解说自身的 AI 大模型设置则用于软件内的识别、询问等功能。这里的在线和安装方法只需要 Skill 或网页资料，不需要填写 MCP 地址，也不要求更改解说的 AI 设置。</p>
+<h2 id="doc-31-h16" tabindex="-1">七、常用链接</h2>
+<ul>
+<li><a href="https://jieshuo.ltd/ai/">解说 AI 开发中心</a>：在线资料和下载入口。</li>
+<li><a href="https://jieshuo.ltd/ai/skills/develop-jieshuo.zip">解说开发 Skill 下载</a>：支持技能安装的平台使用。</li>
+<li><a href="https://jieshuo.ltd/ai/skills/develop-jieshuo/SKILL.md">SKILL.md</a>：技能规则。</li>
+<li><a href="https://jieshuo.ltd/ai/ai-reference.txt">核心开发资料 ai-reference.txt</a>：适合交给 AI 一次性读取。</li>
+<li><a href="https://jieshuo.ltd/ai/llms.txt">AI 资料索引 llms.txt</a>：查找参考与模板。</li>
+<li><a href="https://jieshuo.ltd/ai/docs/">在线用户教程</a>：学习功能和安装操作。</li>
+</ul>
+<p><a href="#doc-00">返回目录</a></p>
+</article><article aria-label="识别与AI配置" class="chapter" id="doc-26"><h1 id="doc-26-h0" tabindex="-1">识别与 AI 配置</h1>
 <p><a href="#doc-00">返回目录</a> · 相关：<a href="#doc-14">高级菜单</a>、<a href="#doc-23">语音助手</a>、<a href="#doc-02">权限说明</a></p>
 <h2 id="doc-26-h1" tabindex="-1">一、先选对识别功能</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">你想完成的事</th>
@@ -5726,7 +5942,7 @@ service.speak(message)
 <p>文字识别主要提取文字；图片描述会概括图片内容。两种结果不同，可按需要分别使用。</p>
 <h2 id="doc-26-h2" tabindex="-1">二、调整文字识别设置</h2>
 <p>入口：<strong>高级设置 → 文字识别设置</strong>。</p>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">设置方向</th>
@@ -5784,7 +6000,7 @@ service.speak(message)
 <p><strong>每个功能需要分别检查配置。</strong> 给语音助手配置了文字模型，不代表图片描述也已经配置好。处理图片的功能需要服务和模型支持图像输入。</p>
 <p>使用默认服务的用户可以先保留现有设置；只有准备使用自己的兼容服务时，才需要填写下列参数。</p>
 <h2 id="doc-26-h5" tabindex="-1">五、配置字段怎么填</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">字段</th>
@@ -5866,7 +6082,7 @@ service.speak(message)
 <h3 id="doc-26-h14" tabindex="-1">恢复默认</h3>
 <p>选择需要恢复的项目，再确认。这个操作只调整相应 AI 功能的自定义配置，不会把整个解说恢复成初始状态。</p>
 <h2 id="doc-26-h15" tabindex="-1">八、常见问题</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">现象</th>
@@ -5902,10 +6118,10 @@ service.speak(message)
 <td>检查对方是否填写自己的 Key，以及模型是否可用</td>
 </tr>
 </tbody></table>
-</div></article><article id="doc-27" class="chapter" aria-label="计时器与定时播报"><h1 id="doc-27-h0" tabindex="-1">计时器、定时报时与定时任务</h1>
+</div></article><article aria-label="计时器与定时播报" class="chapter" id="doc-27"><h1 id="doc-27-h0" tabindex="-1">计时器、定时报时与定时任务</h1>
 <p><a href="#doc-00">返回目录</a> · 相关：<a href="#doc-04">语音设置</a>、<a href="#doc-09">高级设置</a>、<a href="#doc-02">权限说明</a></p>
 <h2 id="doc-27-h1" tabindex="-1">一、先区分三个功能</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">功能</th>
@@ -5957,7 +6173,7 @@ service.speak(message)
 </ol>
 <p>暂停的时间不计入有效计时时长。</p>
 <h3 id="doc-27-h7" tabindex="-1">常用设置</h3>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">选项</th>
@@ -6036,11 +6252,11 @@ service.speak(message)
 <li>定时任务的目标项目能否手动运行。</li>
 </ol>
 <p>测试完成后，删除不再需要的测试任务，避免第二天继续触发。</p>
-</article><article id="doc-28" class="chapter" aria-label="资源管理与备份"><h1 id="doc-28-h0" tabindex="-1">资源管理与备份</h1>
+</article><article aria-label="资源管理与备份" class="chapter" id="doc-28"><h1 id="doc-28-h0" tabindex="-1">资源管理与备份</h1>
 <p><a href="#doc-00">返回目录</a> · 相关：<a href="#doc-21">插件</a>、<a href="#doc-22">工具</a>、<a href="#doc-10">手势</a></p>
 <p>本篇介绍资源包怎样导入，以及换手机、重装或调整配置前怎样保存自己的设置。</p>
 <h2 id="doc-28-h1" tabindex="-1">一、选择合适的保存方式</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">方式</th>
@@ -6068,7 +6284,7 @@ service.speak(message)
 <p>在资源管理菜单中选择扫描，等待结果出现，再勾选要导入的文件。扫描需要文件访问权限，文件较多时可能等待较久。</p>
 <p>扫描结果中的删除操作会删除所选文件。删除前确认它是不是自己唯一的备份。</p>
 <h2 id="doc-28-h4" tabindex="-1">三、常见资源包类型</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">文件后缀</th>
@@ -6182,7 +6398,7 @@ service.speak(message)
 <p>“备份管理”用于查看、选择、分享或删除已保存的备份项目。“恢复设置”用于把对应的设置备份重新应用到解说。</p>
 <p>要恢复声音、手势等配置，应按备份时所用的方式选择对应恢复入口，不要仅在管理页面选中一个文件就认为恢复已经完成。</p>
 <h2 id="doc-28-h13" tabindex="-1">九、常见问题</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">现象</th>
@@ -6214,11 +6430,11 @@ service.speak(message)
 <td>新手机是否安装了原来使用的语音库</td>
 </tr>
 </tbody></table>
-</div></article><article id="doc-29" class="chapter" aria-label="功能速查"><h1 id="doc-29-h0" tabindex="-1">功能速查</h1>
+</div></article><article aria-label="功能速查" class="chapter" id="doc-29"><h1 id="doc-29-h0" tabindex="-1">功能速查</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-30">常见问题</a></p>
 <p>先找到自己想做的事，再按“入口或方法”操作；需要详细步骤时打开右侧教程。菜单名称或位置因版本和自定义设置略有差异时，可在设置搜索或完整功能列表中查找同名项目。</p>
 <h2 id="doc-29-h1" tabindex="-1">一、开始使用与权限</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">我想做什么</th>
@@ -6258,7 +6474,7 @@ service.speak(message)
 </tr>
 </tbody></table>
 </div><h2 id="doc-29-h2" tabindex="-1">二、调整声音与反馈</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">我想做什么</th>
@@ -6318,7 +6534,7 @@ service.speak(message)
 </tr>
 </tbody></table>
 </div><h2 id="doc-29-h3" tabindex="-1">三、手势与快捷操作</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">我想做什么</th>
@@ -6383,7 +6599,7 @@ service.speak(message)
 </tr>
 </tbody></table>
 </div><h2 id="doc-29-h4" tabindex="-1">四、菜单与阅读</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">我想做什么</th>
@@ -6448,7 +6664,7 @@ service.speak(message)
 </tr>
 </tbody></table>
 </div><h2 id="doc-29-h5" tabindex="-1">五、选择、复制与编辑</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">我想做什么</th>
@@ -6508,7 +6724,7 @@ service.speak(message)
 </tr>
 </tbody></table>
 </div><h2 id="doc-29-h6" tabindex="-1">六、通知与内容提示</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">我想做什么</th>
@@ -6558,7 +6774,7 @@ service.speak(message)
 </tr>
 </tbody></table>
 </div><h2 id="doc-29-h7" tabindex="-1">七、插件、指令与语音</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">我想做什么</th>
@@ -6616,9 +6832,9 @@ service.speak(message)
 <td>使用对应停止动作，必要时使用全部停止</td>
 <td><a href="#doc-19">指令</a></td>
 </tr>
-</tbody></table>
+<tr><td>让 AI 编写插件、指令、手势或工具</td><td>在线读取解说开发资料，或下载并安装 Skill</td><td><a href="#doc-31">使用 AI 开发技能</a></td></tr></tbody></table>
 </div><h2 id="doc-29-h8" tabindex="-1">八、识别、定时与备份</h2>
-<div class="table-scroll" tabindex="0" aria-label="表格，可横向滚动"><table>
+<div aria-label="表格，可横向滚动" class="table-scroll" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">我想做什么</th>
@@ -6677,7 +6893,7 @@ service.speak(message)
 <td><a href="#doc-30">常见问题</a></td>
 </tr>
 </tbody></table>
-</div></article><article id="doc-30" class="chapter" aria-label="常见问题"><h1 id="doc-30-h0" tabindex="-1">常见问题</h1>
+</div></article><article aria-label="常见问题" class="chapter" id="doc-30"><h1 id="doc-30-h0" tabindex="-1">常见问题</h1>
 <p><a href="#doc-00">返回目录</a> · <a href="#doc-29">功能速查</a></p>
 <p>按下面的现象选择排查方法。每次调整一项后就测试一次，更容易知道问题出在哪里。</p>
 <h2 id="doc-30-h1" tabindex="-1">一、设置能打开，但手机不朗读</h2>
@@ -6771,8 +6987,8 @@ service.speak(message)
 <h2 id="doc-30-h19" tabindex="-1">十九、寻求帮助时提供什么</h2>
 <p>可以记录解说版本、Android 版本、手机型号、目标应用、具体操作顺序，以及实际提示。涉及指令或自建扩展时，提供最小的复现步骤。</p>
 <p>发送截图、日志或配置前，移除账号口令、API Key、联系人及无关私人内容。</p>
-</article></div><nav class="chapter-nav" aria-label="上一篇和下一篇"><button type="button" id="prev" disabled>已是第一篇</button><button type="button" id="next">初始设置 →</button></nav><footer class="footer">使用左侧目录切换主题，或通过全文搜索查找功能。手机上可展开主题目录。<br>每篇可单独阅读；需要离线查看时，将此 HTML 文件保存在本机即可。</footer></main></div>
-<script id="chapter-data" type="application/json">[{"id": "doc-00", "filename": "README.md", "short": "总目录与阅读说明", "headings": [{"id": "doc-00-h1", "text": "一、怎样阅读"}, {"id": "doc-00-h2", "text": "二、功能设置"}, {"id": "doc-00-h3", "text": "三、手势与菜单"}, {"id": "doc-00-h4", "text": "四、阅读与文字处理"}, {"id": "doc-00-h5", "text": "五、插件、指令、工具与语音"}, {"id": "doc-00-h6", "text": "六、其他功能与查找"}, {"id": "doc-00-h7", "text": "七、推荐阅读顺序"}, {"id": "doc-00-h11", "text": "八、练习时的小建议"}]}, {"id": "doc-01", "filename": "初始设置.md", "short": "初始设置", "headings": [{"id": "doc-01-h1", "text": "一、运行设置向导"}, {"id": "doc-01-h2", "text": "二、开启无障碍服务"}, {"id": "doc-01-h3", "text": "三、把声音调到听得清"}, {"id": "doc-01-h4", "text": "四、选择适合自己的操作习惯"}, {"id": "doc-01-h10", "text": "五、检查权限与后台运行"}, {"id": "doc-01-h11", "text": "六、完成一次基本练习"}, {"id": "doc-01-h12", "text": "七、下一步读什么"}]}, {"id": "doc-02", "filename": "权限说明.md", "short": "权限说明", "headings": [{"id": "doc-02-h1", "text": "一、无障碍服务"}, {"id": "doc-02-h2", "text": "二、后台运行、电池优化与自启动"}, {"id": "doc-02-h3", "text": "三、文件管理权限"}, {"id": "doc-02-h4", "text": "四、悬浮窗权限"}, {"id": "doc-02-h5", "text": "五、通知：要分清三个设置"}, {"id": "doc-02-h9", "text": "六、麦克风与相机"}, {"id": "doc-02-h10", "text": "七、电话、联系人和位置"}, {"id": "doc-02-h11", "text": "八、闹钟与提醒"}, {"id": "doc-02-h12", "text": "九、桌面快捷方式、安装和网络"}, {"id": "doc-02-h13", "text": "十、排查权限问题的方法"}]}, {"id": "doc-03", "filename": "常用设置.md", "short": "常用设置", "headings": [{"id": "doc-03-h1", "text": "一、常用设置有什么用"}, {"id": "doc-03-h2", "text": "二、设置向导"}, {"id": "doc-03-h3", "text": "三、语速与音量"}, {"id": "doc-03-h6", "text": "四、读出操作提示"}, {"id": "doc-03-h7", "text": "五、朗读列表信息"}, {"id": "doc-03-h8", "text": "六、朗读通知栏通知"}, {"id": "doc-03-h9", "text": "七、使用左右手势切换焦点"}, {"id": "doc-03-h10", "text": "八、使用自定义手势"}, {"id": "doc-03-h11", "text": "九、推荐的初次调整顺序"}, {"id": "doc-03-h12", "text": "十、常见问题"}]}, {"id": "doc-04", "filename": "语音设置.md", "short": "语音设置", "headings": [{"id": "doc-04-h1", "text": "一、语音设置管什么"}, {"id": "doc-04-h2", "text": "二、主语音库与副语音库"}, {"id": "doc-04-h6", "text": "三、主、副语音库中的参数"}, {"id": "doc-04-h10", "text": "四、按使用场景设置声音"}, {"id": "doc-04-h13", "text": "五、系统语音与音频效果"}, {"id": "doc-04-h17", "text": "六、符号、Emoji 与朗读净化"}, {"id": "doc-04-h24", "text": "七、其他语音选项"}, {"id": "doc-04-h25", "text": "八、常见问题"}]}, {"id": "doc-05", "filename": "反馈设置.md", "short": "反馈设置", "headings": [{"id": "doc-05-h1", "text": "一、反馈设置有什么用"}, {"id": "doc-05-h2", "text": "二、声音反馈与音量"}, {"id": "doc-05-h5", "text": "三、选择和设置音效方案"}, {"id": "doc-05-h10", "text": "四、超级音效相关设置"}, {"id": "doc-05-h13", "text": "五、震动反馈"}, {"id": "doc-05-h16", "text": "六、使用示例"}, {"id": "doc-05-h19", "text": "七、常见问题"}]}, {"id": "doc-06", "filename": "操作设置.md", "short": "操作设置", "headings": [{"id": "doc-06-h1", "text": "一、操作设置管什么"}, {"id": "doc-06-h2", "text": "二、默认手势设置"}, {"id": "doc-06-h7", "text": "三、默认快捷手势的作用"}, {"id": "doc-06-h8", "text": "四、多指、边缘与快速两步手势"}, {"id": "doc-06-h12", "text": "五、手势方案与文字操作"}, {"id": "doc-06-h17", "text": "六、游戏模式"}, {"id": "doc-06-h18", "text": "七、焦点移动设置"}, {"id": "doc-06-h19", "text": "八、点击操作设置"}, {"id": "doc-06-h24", "text": "九、音量快捷键"}, {"id": "doc-06-h27", "text": "十、键盘快捷键"}, {"id": "doc-06-h29", "text": "十一、指纹、摇一摇与返回手势"}, {"id": "doc-06-h33", "text": "十二、常见问题"}]}, {"id": "doc-07", "filename": "内容设置.md", "short": "内容设置", "headings": [{"id": "doc-07-h1", "text": "一、内容设置有什么用"}, {"id": "doc-07-h2", "text": "二、内容提示设置"}, {"id": "doc-07-h3", "text": "三、列表提示设置"}, {"id": "doc-07-h5", "text": "四、视图内容设置"}, {"id": "doc-07-h11", "text": "五、内容改变朗读设置"}, {"id": "doc-07-h12", "text": "六、自动朗读聊天消息"}, {"id": "doc-07-h18", "text": "七、开关屏提示"}, {"id": "doc-07-h19", "text": "八、来电播报"}, {"id": "doc-07-h20", "text": "九、字词解释设置"}, {"id": "doc-07-h21", "text": "十、内容过滤"}, {"id": "doc-07-h26", "text": "十一、标签、别名和词典"}, {"id": "doc-07-h31", "text": "十二、常见问题"}]}, {"id": "doc-08", "filename": "通知设置.md", "short": "通知设置", "headings": [{"id": "doc-08-h1", "text": "一、通知设置有什么用"}, {"id": "doc-08-h2", "text": "二、选择通知栏朗读时机"}, {"id": "doc-08-h3", "text": "三、气泡通知与程序通知"}, {"id": "doc-08-h6", "text": "四、通知免打扰"}, {"id": "doc-08-h7", "text": "五、通知摘要与来源"}, {"id": "doc-08-h10", "text": "六、通知黑名单与白名单"}, {"id": "doc-08-h16", "text": "七、通知语音设置"}, {"id": "doc-08-h17", "text": "八、通知使用权"}, {"id": "doc-08-h18", "text": "九、常见问题"}]}, {"id": "doc-09", "filename": "高级设置.md", "short": "高级设置", "headings": [{"id": "doc-09-h1", "text": "一、高级设置有什么用"}, {"id": "doc-09-h2", "text": "二、语音助手设置"}, {"id": "doc-09-h3", "text": "三、文字识别设置"}, {"id": "doc-09-h4", "text": "四、AI 大模型设置"}, {"id": "doc-09-h5", "text": "五、计时报时设置"}, {"id": "doc-09-h6", "text": "六、高级操作设置"}, {"id": "doc-09-h14", "text": "七、输入法设置"}, {"id": "doc-09-h16", "text": "八、菜单设置"}, {"id": "doc-09-h17", "text": "九、阅读模式设置"}, {"id": "doc-09-h18", "text": "十、自动运行插件与定时任务"}, {"id": "doc-09-h21", "text": "十一、情景模式"}, {"id": "doc-09-h23", "text": "十二、资源管理、备份与恢复"}, {"id": "doc-09-h24", "text": "十三、语言与电池设置"}, {"id": "doc-09-h28", "text": "十四、其他选项"}, {"id": "doc-09-h29", "text": "十五、可能出现的附加入口"}, {"id": "doc-09-h32", "text": "十六、常见问题"}]}, {"id": "doc-10", "filename": "手势.md", "short": "手势", "headings": [{"id": "doc-10-h1", "text": "1. 先认识三种操作"}, {"id": "doc-10-h2", "text": "2. 默认单指手势速查"}, {"id": "doc-10-h4", "text": "3. 默认手势风格如何改变方向"}, {"id": "doc-10-h5", "text": "4. 多指手势"}, {"id": "doc-10-h6", "text": "5. 双指转子"}, {"id": "doc-10-h8", "text": "6. 创建自己的手势方案"}, {"id": "doc-10-h12", "text": "7. 两步手势配置和例子"}, {"id": "doc-10-h13", "text": "8. 常见问题"}]}, {"id": "doc-11", "filename": "手势菜单.md", "short": "手势菜单", "headings": [{"id": "doc-11-h1", "text": "1. 先选对菜单"}, {"id": "doc-11-h2", "text": "2. 菜单中的焦点为什么重要"}, {"id": "doc-11-h3", "text": "3. 单指边缘动作与边缘菜单"}, {"id": "doc-11-h6", "text": "4. 默认左、右边缘菜单的作用"}, {"id": "doc-11-h9", "text": "5. 应用快捷菜单怎样使用"}, {"id": "doc-11-h11", "text": "6. 自定义菜单的建议步骤"}, {"id": "doc-11-h12", "text": "7. 常见问题"}]}, {"id": "doc-12", "filename": "主菜单.md", "short": "主菜单", "headings": [{"id": "doc-12-h1", "text": "1. 默认单列主菜单"}, {"id": "doc-12-h2", "text": "2. “更多”和多列菜单"}, {"id": "doc-12-h4", "text": "3. 底部按钮为何会变"}, {"id": "doc-12-h5", "text": "4. 四种阅读入口怎么选"}, {"id": "doc-12-h6", "text": "5. 暂停、模式切换与退出"}, {"id": "doc-12-h7", "text": "6. 实用步骤"}, {"id": "doc-12-h10", "text": "7. 常见问题"}]}, {"id": "doc-13", "filename": "操作菜单.md", "short": "操作菜单", "headings": [{"id": "doc-13-h1", "text": "1. 基本流程"}, {"id": "doc-13-h2", "text": "2. 基础项目逐项说明"}, {"id": "doc-13-h5", "text": "3. 剪切板和收藏夹怎样使用"}, {"id": "doc-13-h7", "text": "4. 长复制"}, {"id": "doc-13-h8", "text": "5. 底部按钮与虚拟键盘"}, {"id": "doc-13-h9", "text": "6. 可选的节点操作、链接和进度"}, {"id": "doc-13-h12", "text": "7. 两个常用例子"}, {"id": "doc-13-h15", "text": "8. 常见问题"}]}, {"id": "doc-14", "filename": "高级菜单.md", "short": "高级菜单", "headings": [{"id": "doc-14-h1", "text": "1. 使用前先选好识别范围"}, {"id": "doc-14-h2", "text": "2. 21 个菜单项目"}, {"id": "doc-14-h3", "text": "3. 推荐的三个使用例子"}, {"id": "doc-14-h8", "text": "4. 查看、使用和保留识别结果"}, {"id": "doc-14-h9", "text": "5. 可用功能、识别服务和网络"}, {"id": "doc-14-h10", "text": "6. 会实际改变页面的功能"}, {"id": "doc-14-h11", "text": "7. 常见问题"}]}, {"id": "doc-15", "filename": "拆分浏览.md", "short": "拆分浏览", "headings": [{"id": "doc-15-h1", "text": "1. 从哪里进入，处理哪些文字"}, {"id": "doc-15-h2", "text": "2. 各按钮的作用"}, {"id": "doc-15-h3", "text": "3. 按场景使用"}, {"id": "doc-15-h6", "text": "4. “编辑”是否会改动原文"}, {"id": "doc-15-h7", "text": "5. 三种查看方式怎样搭配"}, {"id": "doc-15-h8", "text": "6. 常见问题"}]}, {"id": "doc-16", "filename": "拆分编辑.md", "short": "拆分编辑", "headings": [{"id": "doc-16-h1", "text": "1. 选择正确入口"}, {"id": "doc-16-h2", "text": "2. 最基本的一次编辑"}, {"id": "doc-16-h3", "text": "3. 拆分粒度与定位"}, {"id": "doc-16-h4", "text": "4. 片段编辑与继续拆分"}, {"id": "doc-16-h5", "text": "5. 多选模式"}, {"id": "doc-16-h7", "text": "6. 更多：替换、撤销、文件"}, {"id": "doc-16-h12", "text": "7. 保存、复制和取消的区别"}, {"id": "doc-16-h13", "text": "8. 常见问题"}]}, {"id": "doc-17", "filename": "列表浏览.md", "short": "列表浏览", "headings": [{"id": "doc-17-h1", "text": "1. 入口与适用场景"}, {"id": "doc-17-h2", "text": "2. 基本操作"}, {"id": "doc-17-h3", "text": "3. 按钮的实际作用"}, {"id": "doc-17-h4", "text": "4. 项目为什么会重复或缺失"}, {"id": "doc-17-h5", "text": "5. “选取/编辑”与筛选列表的关系"}, {"id": "doc-17-h6", "text": "6. 实际例子：查找设置页中的某个开关"}, {"id": "doc-17-h7", "text": "7. 常见问题"}]}, {"id": "doc-18", "filename": "全文选取.md", "short": "全文选取", "headings": [{"id": "doc-18-h1", "text": "1. 先分清四个入口"}, {"id": "doc-18-h2", "text": "2. 最常用的一次复制"}, {"id": "doc-18-h3", "text": "3. 各按钮和长按操作"}, {"id": "doc-18-h4", "text": "4. 使用“全选”后确认选中状态"}, {"id": "doc-18-h5", "text": "5. 连续选取例子"}, {"id": "doc-18-h6", "text": "6. 导出为文本文件"}, {"id": "doc-18-h7", "text": "7. 界面和可用功能不同时怎样操作"}, {"id": "doc-18-h8", "text": "8. 想修改全文，直接进入编辑工具"}, {"id": "doc-18-h9", "text": "9. 常见问题"}]}, {"id": "doc-19", "filename": "指令.md", "short": "指令", "headings": [{"id": "doc-19-h1", "text": "1. 指令适合做什么"}, {"id": "doc-19-h2", "text": "2. 先运行一条已经安装的指令"}, {"id": "doc-19-h3", "text": "3. 创建第一条指令"}, {"id": "doc-19-h6", "text": "4. 编辑器里的选项有什么作用"}, {"id": "doc-19-h7", "text": "5. 一行一个步骤，按顺序执行"}, {"id": "doc-19-h9", "text": "6. 怎样把按钮找准确"}, {"id": "doc-19-h11", "text": "7. 默认等待与显式等待"}, {"id": "doc-19-h12", "text": "8. 进阶：分支、重复和可选步骤"}, {"id": "doc-19-h17", "text": "9. 从语音录制生成指令"}, {"id": "doc-19-h18", "text": "10. 修改、重命名和共享"}, {"id": "doc-19-h19", "text": "11. 怎样逐步排查失败"}]}, {"id": "doc-20", "filename": "指令语法速查.md", "short": "指令语法速查", "headings": [{"id": "doc-20-h1", "text": "1. 怎样使用这份速查"}, {"id": "doc-20-h2", "text": "2. 行、空行和分支"}, {"id": "doc-20-h3", "text": "3. 按文字、标签和控件 ID 查找"}, {"id": "doc-20-h6", "text": "4. 同名结果选第几个"}, {"id": "doc-20-h7", "text": "5. 限定应用和页面条件"}, {"id": "doc-20-h11", "text": "6. 查找次数、重复次数与等待"}, {"id": "doc-20-h14", "text": "7. 调用内置功能、应用和扩展"}, {"id": "doc-20-h15", "text": "8. 模拟点击和坐标操作"}, {"id": "doc-20-h16", "text": "9. 进阶：在 Lua 项目里组合步骤"}, {"id": "doc-20-h21", "text": "10. 引号与特殊字符"}, {"id": "doc-20-h24", "text": "11. 三个练习模板"}]}, {"id": "doc-21", "filename": "插件.md", "short": "插件", "headings": [{"id": "doc-21-h1", "text": "1. 插件能帮你做什么"}, {"id": "doc-21-h2", "text": "2. 运行已经安装的插件"}, {"id": "doc-21-h5", "text": "3. 安装插件"}, {"id": "doc-21-h9", "text": "4. 管理页面的各个选项"}, {"id": "doc-21-h13", "text": "5. 把插件放进常用操作"}, {"id": "doc-21-h17", "text": "6. 运行异常时怎样排查"}, {"id": "doc-21-h18", "text": "7. 进阶：制作一个“读出焦点”插件"}]}, {"id": "doc-22", "filename": "工具.md", "short": "工具", "headings": [{"id": "doc-22-h1", "text": "一、扩展工具有什么用"}, {"id": "doc-22-h2", "text": "二、查找并打开工具"}, {"id": "doc-22-h3", "text": "三、安装工具"}, {"id": "doc-22-h6", "text": "四、管理工具"}, {"id": "doc-22-h7", "text": "五、添加到桌面"}, {"id": "doc-22-h8", "text": "六、通过语音打开工具"}, {"id": "doc-22-h9", "text": "七、进阶练习：创建一个显示文字的工具"}, {"id": "doc-22-h12", "text": "八、常见问题"}]}, {"id": "doc-23", "filename": "语音助手.md", "short": "语音助手", "headings": [{"id": "doc-23-h1", "text": "1. 先分清几种语音功能"}, {"id": "doc-23-h2", "text": "2. 第一次使用语音助手"}, {"id": "doc-23-h3", "text": "3. 常用口令"}, {"id": "doc-23-h4", "text": "4. 设置入口"}, {"id": "doc-23-h10", "text": "5. 使用已安装的指令、插件和工具"}, {"id": "doc-23-h15", "text": "6. 为什么听懂了，却执行了别的功能"}, {"id": "doc-23-h16", "text": "7. 用文字方式检查口令"}, {"id": "doc-23-h17", "text": "8. 常见问题"}]}, {"id": "doc-24", "filename": "语音指令.md", "short": "语音指令", "headings": [{"id": "doc-24-h1", "text": "1. 什么是普通语音指令"}, {"id": "doc-24-h2", "text": "2. 使用别人做好的语音指令"}, {"id": "doc-24-h3", "text": "3. 新建自己的语音指令"}, {"id": "doc-24-h4", "text": "4. 名称怎样取，容易识别又不冲突"}, {"id": "doc-24-h8", "text": "5. 同一句话会先交给谁"}, {"id": "doc-24-h11", "text": "6. 录制一条流程"}, {"id": "doc-24-h15", "text": "7. 管理和修改"}, {"id": "doc-24-h16", "text": "8. 获取共享指令"}, {"id": "doc-24-h17", "text": "9. “复制为解说口令”怎么用"}, {"id": "doc-24-h19", "text": "10. 遇到数量或权限提示"}, {"id": "doc-24-h20", "text": "11. 排错顺序"}]}, {"id": "doc-25", "filename": "超级语音指令.md", "short": "超级语音指令", "headings": [{"id": "doc-25-h1", "text": "1. 超级语音指令适合做什么"}, {"id": "doc-25-h2", "text": "2. 使用已经安装的项目"}, {"id": "doc-25-h3", "text": "3. 安装、导入与更新"}, {"id": "doc-25-h7", "text": "4. 管理页面的选项"}, {"id": "doc-25-h8", "text": "5. 与普通指令或插件冲突时怎么办"}, {"id": "doc-25-h9", "text": "6. 使用者常见问题"}, {"id": "doc-25-h10", "text": "7. 进阶准备：认识项目中的几个名称"}, {"id": "doc-25-h12", "text": "8. 第一个完整项目：教程问好"}, {"id": "doc-25-h15", "text": "9. 接受两种说法"}, {"id": "doc-25-h16", "text": "10. 提取变化内容：复述练习"}, {"id": "doc-25-h19", "text": "11. 两个参数与分隔符"}, {"id": "doc-25-h20", "text": "12. 调用解说功能和已有项目"}, {"id": "doc-25-h24", "text": "13. 模式、引号和转义"}, {"id": "doc-25-h25", "text": "14. 怎样逐步完善自己的项目"}, {"id": "doc-25-h26", "text": "15. 编写时常见错误"}]}, {"id": "doc-26", "filename": "识别与AI配置.md", "short": "识别与AI配置", "headings": [{"id": "doc-26-h1", "text": "一、先选对识别功能"}, {"id": "doc-26-h2", "text": "二、调整文字识别设置"}, {"id": "doc-26-h3", "text": "三、完成一次识别练习"}, {"id": "doc-26-h4", "text": "四、AI 大模型设置"}, {"id": "doc-26-h5", "text": "五、配置字段怎么填"}, {"id": "doc-26-h10", "text": "六、保存与测试"}, {"id": "doc-26-h11", "text": "七、复制、导入与恢复默认"}, {"id": "doc-26-h15", "text": "八、常见问题"}]}, {"id": "doc-27", "filename": "计时器与定时播报.md", "short": "计时器与定时播报", "headings": [{"id": "doc-27-h1", "text": "一、先区分三个功能"}, {"id": "doc-27-h2", "text": "二、设置定时报时"}, {"id": "doc-27-h6", "text": "三、使用普通计时器"}, {"id": "doc-27-h8", "text": "四、创建一个 25 分钟阅读计时器"}, {"id": "doc-27-h12", "text": "五、查看计时记录"}, {"id": "doc-27-h13", "text": "六、设置定时运行任务"}, {"id": "doc-27-h15", "text": "七、没有按时播报或执行"}]}, {"id": "doc-28", "filename": "资源管理与备份.md", "short": "资源管理与备份", "headings": [{"id": "doc-28-h1", "text": "一、选择合适的保存方式"}, {"id": "doc-28-h2", "text": "二、资源管理页面"}, {"id": "doc-28-h4", "text": "三、常见资源包类型"}, {"id": "doc-28-h5", "text": "四、导入一个资源包"}, {"id": "doc-28-h6", "text": "五、备份和恢复设置"}, {"id": "doc-28-h10", "text": "六、导出全部"}, {"id": "doc-28-h11", "text": "七、云备份与云恢复"}, {"id": "doc-28-h12", "text": "八、备份管理与恢复设置的区别"}, {"id": "doc-28-h13", "text": "九、常见问题"}]}, {"id": "doc-29", "filename": "功能速查.md", "short": "功能速查", "headings": [{"id": "doc-29-h1", "text": "一、开始使用与权限"}, {"id": "doc-29-h2", "text": "二、调整声音与反馈"}, {"id": "doc-29-h3", "text": "三、手势与快捷操作"}, {"id": "doc-29-h4", "text": "四、菜单与阅读"}, {"id": "doc-29-h5", "text": "五、选择、复制与编辑"}, {"id": "doc-29-h6", "text": "六、通知与内容提示"}, {"id": "doc-29-h7", "text": "七、插件、指令与语音"}, {"id": "doc-29-h8", "text": "八、识别、定时与备份"}]}, {"id": "doc-30", "filename": "常见问题.md", "short": "常见问题", "headings": [{"id": "doc-30-h1", "text": "一、设置能打开，但手机不朗读"}, {"id": "doc-30-h2", "text": "二、媒体音量很大，读屏还是很小声"}, {"id": "doc-30-h3", "text": "三、我的手势作用和教程不同"}, {"id": "doc-30-h4", "text": "四、做完手势，菜单过一会儿才出现"}, {"id": "doc-30-h5", "text": "五、教程有某个菜单项目，我的菜单没有"}, {"id": "doc-30-h6", "text": "六、通知有显示，却不朗读"}, {"id": "doc-30-h7", "text": "七、通知摘要为什么不是文章总结"}, {"id": "doc-30-h8", "text": "八、列表浏览选中项目后，原应用按钮也被按下了"}, {"id": "doc-30-h9", "text": "九、拆分编辑改好了，原输入框却没有变化"}, {"id": "doc-30-h10", "text": "十、按“全选”后，一些已勾选项目反而取消了"}, {"id": "doc-30-h11", "text": "十一、说出普通语音指令，没有执行"}, {"id": "doc-30-h12", "text": "十二、指令停在中间，或点到了同名按钮"}, {"id": "doc-30-h13", "text": "十三、安装一个超级语音项目后，其他口令不好用了"}, {"id": "doc-30-h14", "text": "十四、插件或工具已经导入，却没有出现在列表"}, {"id": "doc-30-h15", "text": "十五、停止朗读了，自动操作还在继续"}, {"id": "doc-30-h16", "text": "十六、AI 能回答文字，不能描述图片"}, {"id": "doc-30-h17", "text": "十七、恢复备份后，有些资源不见了"}, {"id": "doc-30-h18", "text": "十八、定时任务第二天又执行了"}, {"id": "doc-30-h19", "text": "十九、寻求帮助时提供什么"}]}]</script><script>
+</article></div><nav aria-label="上一篇和下一篇" class="chapter-nav"><button disabled="" id="prev" type="button">已是第一篇</button><button id="next" type="button">初始设置 →</button></nav><footer class="footer">使用左侧目录切换主题，或通过全文搜索查找功能。手机上可展开主题目录。<br/>每篇可单独阅读；需要离线查看时，将此 HTML 文件保存在本机即可。</footer></main></div>
+<script id="chapter-data" type="application/json">[{"id": "doc-00", "filename": "README.md", "short": "总目录与阅读说明", "headings": [{"id": "doc-00-h1", "text": "一、怎样阅读"}, {"id": "doc-00-h2", "text": "二、功能设置"}, {"id": "doc-00-h3", "text": "三、手势与菜单"}, {"id": "doc-00-h4", "text": "四、阅读与文字处理"}, {"id": "doc-00-h5", "text": "五、插件、指令、工具与语音"}, {"id": "doc-00-h6", "text": "六、其他功能与查找"}, {"id": "doc-00-h7", "text": "七、推荐阅读顺序"}, {"id": "doc-00-h11", "text": "八、练习时的小建议"}]}, {"id": "doc-01", "filename": "初始设置.md", "short": "初始设置", "headings": [{"id": "doc-01-h1", "text": "一、运行设置向导"}, {"id": "doc-01-h2", "text": "二、开启无障碍服务"}, {"id": "doc-01-h3", "text": "三、把声音调到听得清"}, {"id": "doc-01-h4", "text": "四、选择适合自己的操作习惯"}, {"id": "doc-01-h10", "text": "五、检查权限与后台运行"}, {"id": "doc-01-h11", "text": "六、完成一次基本练习"}, {"id": "doc-01-h12", "text": "七、下一步读什么"}]}, {"id": "doc-02", "filename": "权限说明.md", "short": "权限说明", "headings": [{"id": "doc-02-h1", "text": "一、无障碍服务"}, {"id": "doc-02-h2", "text": "二、后台运行、电池优化与自启动"}, {"id": "doc-02-h3", "text": "三、文件管理权限"}, {"id": "doc-02-h4", "text": "四、悬浮窗权限"}, {"id": "doc-02-h5", "text": "五、通知：要分清三个设置"}, {"id": "doc-02-h9", "text": "六、麦克风与相机"}, {"id": "doc-02-h10", "text": "七、电话、联系人和位置"}, {"id": "doc-02-h11", "text": "八、闹钟与提醒"}, {"id": "doc-02-h12", "text": "九、桌面快捷方式、安装和网络"}, {"id": "doc-02-h13", "text": "十、排查权限问题的方法"}]}, {"id": "doc-03", "filename": "常用设置.md", "short": "常用设置", "headings": [{"id": "doc-03-h1", "text": "一、常用设置有什么用"}, {"id": "doc-03-h2", "text": "二、设置向导"}, {"id": "doc-03-h3", "text": "三、语速与音量"}, {"id": "doc-03-h6", "text": "四、读出操作提示"}, {"id": "doc-03-h7", "text": "五、朗读列表信息"}, {"id": "doc-03-h8", "text": "六、朗读通知栏通知"}, {"id": "doc-03-h9", "text": "七、使用左右手势切换焦点"}, {"id": "doc-03-h10", "text": "八、使用自定义手势"}, {"id": "doc-03-h11", "text": "九、推荐的初次调整顺序"}, {"id": "doc-03-h12", "text": "十、常见问题"}]}, {"id": "doc-04", "filename": "语音设置.md", "short": "语音设置", "headings": [{"id": "doc-04-h1", "text": "一、语音设置管什么"}, {"id": "doc-04-h2", "text": "二、主语音库与副语音库"}, {"id": "doc-04-h6", "text": "三、主、副语音库中的参数"}, {"id": "doc-04-h10", "text": "四、按使用场景设置声音"}, {"id": "doc-04-h13", "text": "五、系统语音与音频效果"}, {"id": "doc-04-h17", "text": "六、符号、Emoji 与朗读净化"}, {"id": "doc-04-h24", "text": "七、其他语音选项"}, {"id": "doc-04-h25", "text": "八、常见问题"}]}, {"id": "doc-05", "filename": "反馈设置.md", "short": "反馈设置", "headings": [{"id": "doc-05-h1", "text": "一、反馈设置有什么用"}, {"id": "doc-05-h2", "text": "二、声音反馈与音量"}, {"id": "doc-05-h5", "text": "三、选择和设置音效方案"}, {"id": "doc-05-h10", "text": "四、超级音效相关设置"}, {"id": "doc-05-h13", "text": "五、震动反馈"}, {"id": "doc-05-h16", "text": "六、使用示例"}, {"id": "doc-05-h19", "text": "七、常见问题"}]}, {"id": "doc-06", "filename": "操作设置.md", "short": "操作设置", "headings": [{"id": "doc-06-h1", "text": "一、操作设置管什么"}, {"id": "doc-06-h2", "text": "二、默认手势设置"}, {"id": "doc-06-h7", "text": "三、默认快捷手势的作用"}, {"id": "doc-06-h8", "text": "四、多指、边缘与快速两步手势"}, {"id": "doc-06-h12", "text": "五、手势方案与文字操作"}, {"id": "doc-06-h17", "text": "六、游戏模式"}, {"id": "doc-06-h18", "text": "七、焦点移动设置"}, {"id": "doc-06-h19", "text": "八、点击操作设置"}, {"id": "doc-06-h24", "text": "九、音量快捷键"}, {"id": "doc-06-h27", "text": "十、键盘快捷键"}, {"id": "doc-06-h29", "text": "十一、指纹、摇一摇与返回手势"}, {"id": "doc-06-h33", "text": "十二、常见问题"}]}, {"id": "doc-07", "filename": "内容设置.md", "short": "内容设置", "headings": [{"id": "doc-07-h1", "text": "一、内容设置有什么用"}, {"id": "doc-07-h2", "text": "二、内容提示设置"}, {"id": "doc-07-h3", "text": "三、列表提示设置"}, {"id": "doc-07-h5", "text": "四、视图内容设置"}, {"id": "doc-07-h11", "text": "五、内容改变朗读设置"}, {"id": "doc-07-h12", "text": "六、自动朗读聊天消息"}, {"id": "doc-07-h18", "text": "七、开关屏提示"}, {"id": "doc-07-h19", "text": "八、来电播报"}, {"id": "doc-07-h20", "text": "九、字词解释设置"}, {"id": "doc-07-h21", "text": "十、内容过滤"}, {"id": "doc-07-h26", "text": "十一、标签、别名和词典"}, {"id": "doc-07-h31", "text": "十二、常见问题"}]}, {"id": "doc-08", "filename": "通知设置.md", "short": "通知设置", "headings": [{"id": "doc-08-h1", "text": "一、通知设置有什么用"}, {"id": "doc-08-h2", "text": "二、选择通知栏朗读时机"}, {"id": "doc-08-h3", "text": "三、气泡通知与程序通知"}, {"id": "doc-08-h6", "text": "四、通知免打扰"}, {"id": "doc-08-h7", "text": "五、通知摘要与来源"}, {"id": "doc-08-h10", "text": "六、通知黑名单与白名单"}, {"id": "doc-08-h16", "text": "七、通知语音设置"}, {"id": "doc-08-h17", "text": "八、通知使用权"}, {"id": "doc-08-h18", "text": "九、常见问题"}]}, {"id": "doc-09", "filename": "高级设置.md", "short": "高级设置", "headings": [{"id": "doc-09-h1", "text": "一、高级设置有什么用"}, {"id": "doc-09-h2", "text": "二、语音助手设置"}, {"id": "doc-09-h3", "text": "三、文字识别设置"}, {"id": "doc-09-h4", "text": "四、AI 大模型设置"}, {"id": "doc-09-h5", "text": "五、计时报时设置"}, {"id": "doc-09-h6", "text": "六、高级操作设置"}, {"id": "doc-09-h14", "text": "七、输入法设置"}, {"id": "doc-09-h16", "text": "八、菜单设置"}, {"id": "doc-09-h17", "text": "九、阅读模式设置"}, {"id": "doc-09-h18", "text": "十、自动运行插件与定时任务"}, {"id": "doc-09-h21", "text": "十一、情景模式"}, {"id": "doc-09-h23", "text": "十二、资源管理、备份与恢复"}, {"id": "doc-09-h24", "text": "十三、语言与电池设置"}, {"id": "doc-09-h28", "text": "十四、其他选项"}, {"id": "doc-09-h29", "text": "十五、可能出现的附加入口"}, {"id": "doc-09-h32", "text": "十六、常见问题"}]}, {"id": "doc-10", "filename": "手势.md", "short": "手势", "headings": [{"id": "doc-10-h1", "text": "1. 先认识三种操作"}, {"id": "doc-10-h2", "text": "2. 默认单指手势速查"}, {"id": "doc-10-h4", "text": "3. 默认手势风格如何改变方向"}, {"id": "doc-10-h5", "text": "4. 多指手势"}, {"id": "doc-10-h6", "text": "5. 双指转子"}, {"id": "doc-10-h8", "text": "6. 创建自己的手势方案"}, {"id": "doc-10-h12", "text": "7. 两步手势配置和例子"}, {"id": "doc-10-h13", "text": "8. 常见问题"}]}, {"id": "doc-11", "filename": "手势菜单.md", "short": "手势菜单", "headings": [{"id": "doc-11-h1", "text": "1. 先选对菜单"}, {"id": "doc-11-h2", "text": "2. 菜单中的焦点为什么重要"}, {"id": "doc-11-h3", "text": "3. 单指边缘动作与边缘菜单"}, {"id": "doc-11-h6", "text": "4. 默认左、右边缘菜单的作用"}, {"id": "doc-11-h9", "text": "5. 应用快捷菜单怎样使用"}, {"id": "doc-11-h11", "text": "6. 自定义菜单的建议步骤"}, {"id": "doc-11-h12", "text": "7. 常见问题"}]}, {"id": "doc-12", "filename": "主菜单.md", "short": "主菜单", "headings": [{"id": "doc-12-h1", "text": "1. 默认单列主菜单"}, {"id": "doc-12-h2", "text": "2. “更多”和多列菜单"}, {"id": "doc-12-h4", "text": "3. 底部按钮为何会变"}, {"id": "doc-12-h5", "text": "4. 四种阅读入口怎么选"}, {"id": "doc-12-h6", "text": "5. 暂停、模式切换与退出"}, {"id": "doc-12-h7", "text": "6. 实用步骤"}, {"id": "doc-12-h10", "text": "7. 常见问题"}]}, {"id": "doc-13", "filename": "操作菜单.md", "short": "操作菜单", "headings": [{"id": "doc-13-h1", "text": "1. 基本流程"}, {"id": "doc-13-h2", "text": "2. 基础项目逐项说明"}, {"id": "doc-13-h5", "text": "3. 剪切板和收藏夹怎样使用"}, {"id": "doc-13-h7", "text": "4. 长复制"}, {"id": "doc-13-h8", "text": "5. 底部按钮与虚拟键盘"}, {"id": "doc-13-h9", "text": "6. 可选的节点操作、链接和进度"}, {"id": "doc-13-h12", "text": "7. 两个常用例子"}, {"id": "doc-13-h15", "text": "8. 常见问题"}]}, {"id": "doc-14", "filename": "高级菜单.md", "short": "高级菜单", "headings": [{"id": "doc-14-h1", "text": "1. 使用前先选好识别范围"}, {"id": "doc-14-h2", "text": "2. 21 个菜单项目"}, {"id": "doc-14-h3", "text": "3. 推荐的三个使用例子"}, {"id": "doc-14-h8", "text": "4. 查看、使用和保留识别结果"}, {"id": "doc-14-h9", "text": "5. 可用功能、识别服务和网络"}, {"id": "doc-14-h10", "text": "6. 会实际改变页面的功能"}, {"id": "doc-14-h11", "text": "7. 常见问题"}]}, {"id": "doc-15", "filename": "拆分浏览.md", "short": "拆分浏览", "headings": [{"id": "doc-15-h1", "text": "1. 从哪里进入，处理哪些文字"}, {"id": "doc-15-h2", "text": "2. 各按钮的作用"}, {"id": "doc-15-h3", "text": "3. 按场景使用"}, {"id": "doc-15-h6", "text": "4. “编辑”是否会改动原文"}, {"id": "doc-15-h7", "text": "5. 三种查看方式怎样搭配"}, {"id": "doc-15-h8", "text": "6. 常见问题"}]}, {"id": "doc-16", "filename": "拆分编辑.md", "short": "拆分编辑", "headings": [{"id": "doc-16-h1", "text": "1. 选择正确入口"}, {"id": "doc-16-h2", "text": "2. 最基本的一次编辑"}, {"id": "doc-16-h3", "text": "3. 拆分粒度与定位"}, {"id": "doc-16-h4", "text": "4. 片段编辑与继续拆分"}, {"id": "doc-16-h5", "text": "5. 多选模式"}, {"id": "doc-16-h7", "text": "6. 更多：替换、撤销、文件"}, {"id": "doc-16-h12", "text": "7. 保存、复制和取消的区别"}, {"id": "doc-16-h13", "text": "8. 常见问题"}]}, {"id": "doc-17", "filename": "列表浏览.md", "short": "列表浏览", "headings": [{"id": "doc-17-h1", "text": "1. 入口与适用场景"}, {"id": "doc-17-h2", "text": "2. 基本操作"}, {"id": "doc-17-h3", "text": "3. 按钮的实际作用"}, {"id": "doc-17-h4", "text": "4. 项目为什么会重复或缺失"}, {"id": "doc-17-h5", "text": "5. “选取/编辑”与筛选列表的关系"}, {"id": "doc-17-h6", "text": "6. 实际例子：查找设置页中的某个开关"}, {"id": "doc-17-h7", "text": "7. 常见问题"}]}, {"id": "doc-18", "filename": "全文选取.md", "short": "全文选取", "headings": [{"id": "doc-18-h1", "text": "1. 先分清四个入口"}, {"id": "doc-18-h2", "text": "2. 最常用的一次复制"}, {"id": "doc-18-h3", "text": "3. 各按钮和长按操作"}, {"id": "doc-18-h4", "text": "4. 使用“全选”后确认选中状态"}, {"id": "doc-18-h5", "text": "5. 连续选取例子"}, {"id": "doc-18-h6", "text": "6. 导出为文本文件"}, {"id": "doc-18-h7", "text": "7. 界面和可用功能不同时怎样操作"}, {"id": "doc-18-h8", "text": "8. 想修改全文，直接进入编辑工具"}, {"id": "doc-18-h9", "text": "9. 常见问题"}]}, {"id": "doc-19", "filename": "指令.md", "short": "指令", "headings": [{"id": "doc-19-h1", "text": "1. 指令适合做什么"}, {"id": "doc-19-h2", "text": "2. 先运行一条已经安装的指令"}, {"id": "doc-19-h3", "text": "3. 创建第一条指令"}, {"id": "doc-19-h6", "text": "4. 编辑器里的选项有什么作用"}, {"id": "doc-19-h7", "text": "5. 一行一个步骤，按顺序执行"}, {"id": "doc-19-h9", "text": "6. 怎样把按钮找准确"}, {"id": "doc-19-h11", "text": "7. 默认等待与显式等待"}, {"id": "doc-19-h12", "text": "8. 进阶：分支、重复和可选步骤"}, {"id": "doc-19-h17", "text": "9. 从语音录制生成指令"}, {"id": "doc-19-h18", "text": "10. 修改、重命名和共享"}, {"id": "doc-19-h19", "text": "11. 怎样逐步排查失败"}]}, {"id": "doc-20", "filename": "指令语法速查.md", "short": "指令语法速查", "headings": [{"id": "doc-20-h1", "text": "1. 怎样使用这份速查"}, {"id": "doc-20-h2", "text": "2. 行、空行和分支"}, {"id": "doc-20-h3", "text": "3. 按文字、标签和控件 ID 查找"}, {"id": "doc-20-h6", "text": "4. 同名结果选第几个"}, {"id": "doc-20-h7", "text": "5. 限定应用和页面条件"}, {"id": "doc-20-h11", "text": "6. 查找次数、重复次数与等待"}, {"id": "doc-20-h14", "text": "7. 调用内置功能、应用和扩展"}, {"id": "doc-20-h15", "text": "8. 模拟点击和坐标操作"}, {"id": "doc-20-h16", "text": "9. 进阶：在 Lua 项目里组合步骤"}, {"id": "doc-20-h21", "text": "10. 引号与特殊字符"}, {"id": "doc-20-h24", "text": "11. 三个练习模板"}]}, {"id": "doc-21", "filename": "插件.md", "short": "插件", "headings": [{"id": "doc-21-h1", "text": "1. 插件能帮你做什么"}, {"id": "doc-21-h2", "text": "2. 运行已经安装的插件"}, {"id": "doc-21-h5", "text": "3. 安装插件"}, {"id": "doc-21-h9", "text": "4. 管理页面的各个选项"}, {"id": "doc-21-h13", "text": "5. 把插件放进常用操作"}, {"id": "doc-21-h17", "text": "6. 运行异常时怎样排查"}, {"id": "doc-21-h18", "text": "7. 进阶：制作一个“读出焦点”插件"}]}, {"id": "doc-22", "filename": "工具.md", "short": "工具", "headings": [{"id": "doc-22-h1", "text": "一、扩展工具有什么用"}, {"id": "doc-22-h2", "text": "二、查找并打开工具"}, {"id": "doc-22-h3", "text": "三、安装工具"}, {"id": "doc-22-h6", "text": "四、管理工具"}, {"id": "doc-22-h7", "text": "五、添加到桌面"}, {"id": "doc-22-h8", "text": "六、通过语音打开工具"}, {"id": "doc-22-h9", "text": "七、进阶练习：创建一个显示文字的工具"}, {"id": "doc-22-h12", "text": "八、常见问题"}]}, {"id": "doc-23", "filename": "语音助手.md", "short": "语音助手", "headings": [{"id": "doc-23-h1", "text": "1. 先分清几种语音功能"}, {"id": "doc-23-h2", "text": "2. 第一次使用语音助手"}, {"id": "doc-23-h3", "text": "3. 常用口令"}, {"id": "doc-23-h4", "text": "4. 设置入口"}, {"id": "doc-23-h10", "text": "5. 使用已安装的指令、插件和工具"}, {"id": "doc-23-h15", "text": "6. 为什么听懂了，却执行了别的功能"}, {"id": "doc-23-h16", "text": "7. 用文字方式检查口令"}, {"id": "doc-23-h17", "text": "8. 常见问题"}]}, {"id": "doc-24", "filename": "语音指令.md", "short": "语音指令", "headings": [{"id": "doc-24-h1", "text": "1. 什么是普通语音指令"}, {"id": "doc-24-h2", "text": "2. 使用别人做好的语音指令"}, {"id": "doc-24-h3", "text": "3. 新建自己的语音指令"}, {"id": "doc-24-h4", "text": "4. 名称怎样取，容易识别又不冲突"}, {"id": "doc-24-h8", "text": "5. 同一句话会先交给谁"}, {"id": "doc-24-h11", "text": "6. 录制一条流程"}, {"id": "doc-24-h15", "text": "7. 管理和修改"}, {"id": "doc-24-h16", "text": "8. 获取共享指令"}, {"id": "doc-24-h17", "text": "9. “复制为解说口令”怎么用"}, {"id": "doc-24-h19", "text": "10. 遇到数量或权限提示"}, {"id": "doc-24-h20", "text": "11. 排错顺序"}]}, {"id": "doc-25", "filename": "超级语音指令.md", "short": "超级语音指令", "headings": [{"id": "doc-25-h1", "text": "1. 超级语音指令适合做什么"}, {"id": "doc-25-h2", "text": "2. 使用已经安装的项目"}, {"id": "doc-25-h3", "text": "3. 安装、导入与更新"}, {"id": "doc-25-h7", "text": "4. 管理页面的选项"}, {"id": "doc-25-h8", "text": "5. 与普通指令或插件冲突时怎么办"}, {"id": "doc-25-h9", "text": "6. 使用者常见问题"}, {"id": "doc-25-h10", "text": "7. 进阶准备：认识项目中的几个名称"}, {"id": "doc-25-h12", "text": "8. 第一个完整项目：教程问好"}, {"id": "doc-25-h15", "text": "9. 接受两种说法"}, {"id": "doc-25-h16", "text": "10. 提取变化内容：复述练习"}, {"id": "doc-25-h19", "text": "11. 两个参数与分隔符"}, {"id": "doc-25-h20", "text": "12. 调用解说功能和已有项目"}, {"id": "doc-25-h24", "text": "13. 模式、引号和转义"}, {"id": "doc-25-h25", "text": "14. 怎样逐步完善自己的项目"}, {"id": "doc-25-h26", "text": "15. 编写时常见错误"}]}, {"id": "doc-31", "filename": "使用AI开发技能.md", "short": "使用 AI 开发技能", "headings": [{"id": "doc-31-h1", "text": "一、Skill 是什么，有什么用"}, {"id": "doc-31-h2", "text": "二、在线使用：不需要安装 Skill"}, {"id": "doc-31-h4", "text": "三、下载并安装 Skill"}, {"id": "doc-31-h9", "text": "四、怎样描述自己的需求"}, {"id": "doc-31-h10", "text": "五、拿到 AI 生成的作品后怎样使用"}, {"id": "doc-31-h11", "text": "六、使用中遇到问题怎么办"}, {"id": "doc-31-h16", "text": "七、常用链接"}]}, {"id": "doc-26", "filename": "识别与AI配置.md", "short": "识别与AI配置", "headings": [{"id": "doc-26-h1", "text": "一、先选对识别功能"}, {"id": "doc-26-h2", "text": "二、调整文字识别设置"}, {"id": "doc-26-h3", "text": "三、完成一次识别练习"}, {"id": "doc-26-h4", "text": "四、AI 大模型设置"}, {"id": "doc-26-h5", "text": "五、配置字段怎么填"}, {"id": "doc-26-h10", "text": "六、保存与测试"}, {"id": "doc-26-h11", "text": "七、复制、导入与恢复默认"}, {"id": "doc-26-h15", "text": "八、常见问题"}]}, {"id": "doc-27", "filename": "计时器与定时播报.md", "short": "计时器与定时播报", "headings": [{"id": "doc-27-h1", "text": "一、先区分三个功能"}, {"id": "doc-27-h2", "text": "二、设置定时报时"}, {"id": "doc-27-h6", "text": "三、使用普通计时器"}, {"id": "doc-27-h8", "text": "四、创建一个 25 分钟阅读计时器"}, {"id": "doc-27-h12", "text": "五、查看计时记录"}, {"id": "doc-27-h13", "text": "六、设置定时运行任务"}, {"id": "doc-27-h15", "text": "七、没有按时播报或执行"}]}, {"id": "doc-28", "filename": "资源管理与备份.md", "short": "资源管理与备份", "headings": [{"id": "doc-28-h1", "text": "一、选择合适的保存方式"}, {"id": "doc-28-h2", "text": "二、资源管理页面"}, {"id": "doc-28-h4", "text": "三、常见资源包类型"}, {"id": "doc-28-h5", "text": "四、导入一个资源包"}, {"id": "doc-28-h6", "text": "五、备份和恢复设置"}, {"id": "doc-28-h10", "text": "六、导出全部"}, {"id": "doc-28-h11", "text": "七、云备份与云恢复"}, {"id": "doc-28-h12", "text": "八、备份管理与恢复设置的区别"}, {"id": "doc-28-h13", "text": "九、常见问题"}]}, {"id": "doc-29", "filename": "功能速查.md", "short": "功能速查", "headings": [{"id": "doc-29-h1", "text": "一、开始使用与权限"}, {"id": "doc-29-h2", "text": "二、调整声音与反馈"}, {"id": "doc-29-h3", "text": "三、手势与快捷操作"}, {"id": "doc-29-h4", "text": "四、菜单与阅读"}, {"id": "doc-29-h5", "text": "五、选择、复制与编辑"}, {"id": "doc-29-h6", "text": "六、通知与内容提示"}, {"id": "doc-29-h7", "text": "七、插件、指令与语音"}, {"id": "doc-29-h8", "text": "八、识别、定时与备份"}]}, {"id": "doc-30", "filename": "常见问题.md", "short": "常见问题", "headings": [{"id": "doc-30-h1", "text": "一、设置能打开，但手机不朗读"}, {"id": "doc-30-h2", "text": "二、媒体音量很大，读屏还是很小声"}, {"id": "doc-30-h3", "text": "三、我的手势作用和教程不同"}, {"id": "doc-30-h4", "text": "四、做完手势，菜单过一会儿才出现"}, {"id": "doc-30-h5", "text": "五、教程有某个菜单项目，我的菜单没有"}, {"id": "doc-30-h6", "text": "六、通知有显示，却不朗读"}, {"id": "doc-30-h7", "text": "七、通知摘要为什么不是文章总结"}, {"id": "doc-30-h8", "text": "八、列表浏览选中项目后，原应用按钮也被按下了"}, {"id": "doc-30-h9", "text": "九、拆分编辑改好了，原输入框却没有变化"}, {"id": "doc-30-h10", "text": "十、按“全选”后，一些已勾选项目反而取消了"}, {"id": "doc-30-h11", "text": "十一、说出普通语音指令，没有执行"}, {"id": "doc-30-h12", "text": "十二、指令停在中间，或点到了同名按钮"}, {"id": "doc-30-h13", "text": "十三、安装一个超级语音项目后，其他口令不好用了"}, {"id": "doc-30-h14", "text": "十四、插件或工具已经导入，却没有出现在列表"}, {"id": "doc-30-h15", "text": "十五、停止朗读了，自动操作还在继续"}, {"id": "doc-30-h16", "text": "十六、AI 能回答文字，不能描述图片"}, {"id": "doc-30-h17", "text": "十七、恢复备份后，有些资源不见了"}, {"id": "doc-30-h18", "text": "十八、定时任务第二天又执行了"}, {"id": "doc-30-h19", "text": "十九、寻求帮助时提供什么"}]}]</script><script>
 (()=>{'use strict';
 document.body.classList.add('js');
 const data=JSON.parse(document.getElementById('chapter-data').textContent);
@@ -6824,6 +7040,18 @@ search.addEventListener('keydown',e=>{if(e.key==='Escape'){search.value='';updat
 document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();search.focus();search.select()}});
 const toggle=document.getElementById('toggle-nav');toggle.addEventListener('click',()=>{const closed=nav.classList.toggle('closed');toggle.setAttribute('aria-expanded',String(!closed));toggle.textContent=closed?'展开主题目录':'收起主题目录'});
 if(matchMedia('(max-width:720px)').matches){nav.classList.add('closed');toggle.setAttribute('aria-expanded','false');toggle.textContent='展开主题目录'}
+
+const copyGroup=document.querySelector('.skill-copy');
+const copyPrompt=document.getElementById('copy-skill-prompt');
+const promptCode=document.querySelector('#skill-prompt code');
+const copyStatus=document.getElementById('skill-copy-status');
+copyGroup.hidden=false;
+copyPrompt.addEventListener('click',async()=>{
+ const text=promptCode.textContent.trimEnd();
+ try{if(!navigator.clipboard)throw new Error('unavailable');await navigator.clipboard.writeText(text);copyStatus.textContent='已复制完整提示词。';}
+ catch(error){const range=document.createRange();range.selectNodeContents(promptCode);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);let ok=false;try{ok=document.execCommand('copy')}catch(e){};if(ok){selection.removeAllRanges();copyStatus.textContent='已复制完整提示词。'}else{copyStatus.textContent='提示词已选中，请使用系统复制功能。'}}
+});
+
 goHash(false);updateSearch();
 })();
 </script></body></html>

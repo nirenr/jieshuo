@@ -1,0 +1,291 @@
+{
+  "name": "develop-jieshuo",
+  "site_release": "1.0.0",
+  "release_date": "2026-12-03",
+  "version_scope": "static-site deployment release; not the Android app or API version",
+  "skill_format": "Agent Skills",
+  "entry": "SKILL.md",
+  "archive": "../develop-jieshuo.zip",
+  "archive_sha256": "811e0201809172172008a00db3883e6df64261254b1f11a4bcee51b31284a0aa",
+  "archive_size_bytes": 134361,
+  "original_skill_files": 45,
+  "references": [
+    {
+      "path": "references/runtime.md",
+      "title": "Lua 运行环境与常用接口"
+    },
+    {
+      "path": "references/commands.md",
+      "title": "普通指令语法"
+    },
+    {
+      "path": "references/gestures.md",
+      "title": "手势绑定与方案内功能"
+    },
+    {
+      "path": "references/tools.md",
+      "title": "扩展工具开发"
+    },
+    {
+      "path": "references/voice.md",
+      "title": "超级语音开发"
+    },
+    {
+      "path": "references/packaging.md",
+      "title": "项目结构、打包与检查"
+    }
+  ],
+  "templates": [
+    {
+      "path": "assets/command/教程问候",
+      "title": "普通指令示例"
+    },
+    {
+      "path": "assets/plugin/main.lua",
+      "title": "Lua 插件模板"
+    },
+    {
+      "path": "assets/gesture/读出焦点.lua",
+      "title": "手势功能模板"
+    },
+    {
+      "path": "assets/tool/main.lua",
+      "title": "独立工具模板"
+    },
+    {
+      "path": "assets/voice/main.lua",
+      "title": "超级语音模板"
+    }
+  ],
+  "verification": {
+    "android_device_tested": false,
+    "skill_origin": "previous portable reconstruction, preserved unchanged"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "c51af144396409aad0da9a99608454f0c108c6b855eac281d2af2bde02dbaca4",
+      "bytes": 1673
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "3c215ccbffd887b3828184d220536cfd7092d92703e5910c58f27e6c4574292b",
+      "bytes": 4309
+    },
+    {
+      "path": "assets/command/教程问候",
+      "sha256": "c9712b3dd5818b2334d60a9d57cddfd1a3d4bf8a727d2961eb4133ccb9d1dffd",
+      "bytes": 47
+    },
+    {
+      "path": "assets/gesture/读出焦点.lua",
+      "sha256": "a947df188e3c76d4b5e0197fe8ae97468d365154f5c4b5b7357b089847b6731c",
+      "bytes": 222
+    },
+    {
+      "path": "assets/plugin/main.lua",
+      "sha256": "be4cff98eeb27770b8e0ef800a75023ebfa62c15c7f743085e4d042cf6024d11",
+      "bytes": 323
+    },
+    {
+      "path": "assets/tool/main.lua",
+      "sha256": "aa6448651dc3dde89af035acd5c5be15e87e91ce87310cda8d19d02162057c53",
+      "bytes": 795
+    },
+    {
+      "path": "assets/voice/main.lua",
+      "sha256": "e74edc4d6f9db29cfc06e0e3886dbcf424bd60ca97baed6e8cdc814b3acc3a7f",
+      "bytes": 462
+    },
+    {
+      "path": "references/commands.md",
+      "sha256": "20d0755ca41b0335e1d4594b10aadec89d499426bb1353ce09857f6308b514f3",
+      "bytes": 10967
+    },
+    {
+      "path": "references/gestures.md",
+      "sha256": "3890c79296e2a0881f51e67dfd4467260534e1acd92f3a9b53c744ec71b6bb96",
+      "bytes": 1335
+    },
+    {
+      "path": "references/guides/README.md",
+      "sha256": "d7bb9a072615e06f9dbe86fefd9c6720c7e67974190c5a29ad2103d40c970a8e",
+      "bytes": 5818
+    },
+    {
+      "path": "references/guides/主菜单.md",
+      "sha256": "b4ee6cd3e8f24d0d37ea5e45bd9b3202f5cf7b719075fb5eed44616ce7772d86",
+      "bytes": 7875
+    },
+    {
+      "path": "references/guides/全文选取.md",
+      "sha256": "cab05672e4123f34bb3a3cb25f7345d2b26d858eaaa05ec216965aba89ba775b",
+      "bytes": 6203
+    },
+    {
+      "path": "references/guides/内容设置.md",
+      "sha256": "78d517c58357faa0917100101c56d51591ee69080bfea073e40ded6541b44596",
+      "bytes": 9655
+    },
+    {
+      "path": "references/guides/列表浏览.md",
+      "sha256": "e9b1735a974824be1a401e6d0f2adb412c2ae70029230e0cffdf6a72f1883112",
+      "bytes": 5032
+    },
+    {
+      "path": "references/guides/初始设置.md",
+      "sha256": "3480fdc06f7975fcc9df4ff42a6aa0704d37ee8b72e73c51e90b076a36beddd7",
+      "bytes": 5306
+    },
+    {
+      "path": "references/guides/功能速查.md",
+      "sha256": "706375a2b01d772009da63ac588c1046d2eb0905e8472a71fd37df1248811ec9",
+      "bytes": 8880
+    },
+    {
+      "path": "references/guides/反馈设置.md",
+      "sha256": "f8ad194fd2bde2e1c9ae9f17454f5acb7aab16ae0905140b28f1e92155f351f7",
+      "bytes": 5022
+    },
+    {
+      "path": "references/guides/工具.md",
+      "sha256": "9beff7621d8136e728e95a00b048eb68952329122d54cc47b878859fb4e82cba",
+      "bytes": 5463
+    },
+    {
+      "path": "references/guides/常用设置.md",
+      "sha256": "501da3cd9db612b8e4ea1a6dfa6a50b46bc2473ec464eb810ba9635d84dc0f1a",
+      "bytes": 5663
+    },
+    {
+      "path": "references/guides/常见问题.md",
+      "sha256": "d1611dd0041a5e6599382e4eb35ba849bd6a7486f130548870a8b6421fb7e34b",
+      "bytes": 7735
+    },
+    {
+      "path": "references/guides/手势.md",
+      "sha256": "056a83dd1a760b7e49bf58c4ccca347d10a506bb3ccba19d96ea4b955a2ec500",
+      "bytes": 12608
+    },
+    {
+      "path": "references/guides/手势菜单.md",
+      "sha256": "4a5141fa55d38dad8a0032c8c9285922668391d3d292613c82c4247718c19f63",
+      "bytes": 8774
+    },
+    {
+      "path": "references/guides/拆分浏览.md",
+      "sha256": "4508ab1679a81f4047ad29d5b4050c51162befd34c950179f4f33af0b6df0af4",
+      "bytes": 4051
+    },
+    {
+      "path": "references/guides/拆分编辑.md",
+      "sha256": "27d6a08efea785b81ef735af9f97c3302931d29fe54788db22bade04d4d539e0",
+      "bytes": 8122
+    },
+    {
+      "path": "references/guides/指令.md",
+      "sha256": "60e793c455b1223f950cd8f15f0a7d14be50584d4859f92b56db066e6f8d2f92",
+      "bytes": 9843
+    },
+    {
+      "path": "references/guides/指令语法速查.md",
+      "sha256": "3e187ccb063b6e7c1ca169598c00c9a0c2143fb93fa46dd0a48ea43d97e2776b",
+      "bytes": 11189
+    },
+    {
+      "path": "references/guides/插件.md",
+      "sha256": "23390cd02284a37ddfc2c5514e75d4fd86424f1450ecf516a182f1e014f0a6e8",
+      "bytes": 9301
+    },
+    {
+      "path": "references/guides/操作菜单.md",
+      "sha256": "cd02f7bffefadb54bdc0c485ea84d4fa4f9b2c11938c5d30d7c0484347847235",
+      "bytes": 7862
+    },
+    {
+      "path": "references/guides/操作设置.md",
+      "sha256": "bffa050032250f65f44812fafada2a8d8e8ebd7e55ae77479f8dc874202d5165",
+      "bytes": 14197
+    },
+    {
+      "path": "references/guides/权限说明.md",
+      "sha256": "71e8ed5e9ba24a16ac5d6e553944dec850cc8634cee8c657c68296b8bf04db6e",
+      "bytes": 5220
+    },
+    {
+      "path": "references/guides/计时器与定时播报.md",
+      "sha256": "c8e8bc2e64b3b7648b659006a1fe52adabf0c9ce99700a7aa8ae914b86f385a8",
+      "bytes": 5559
+    },
+    {
+      "path": "references/guides/识别与AI配置.md",
+      "sha256": "2ce3d8891f4a47cbe00f52a69629c719b5135ea3699697154589f478947faca4",
+      "bytes": 6929
+    },
+    {
+      "path": "references/guides/语音助手.md",
+      "sha256": "ac6330edfa3fc333289f6b6e0856f79e64d8c08e148e269abc009d27ada77d60",
+      "bytes": 11104
+    },
+    {
+      "path": "references/guides/语音指令.md",
+      "sha256": "262ce73f374c7c0b1df4959aaad264bb934659413252db0b9f056aca3fca4b42",
+      "bytes": 9489
+    },
+    {
+      "path": "references/guides/语音设置.md",
+      "sha256": "5db769da42399681434e7fb1988390a312ad58264a73a07decf906e21b837f62",
+      "bytes": 10117
+    },
+    {
+      "path": "references/guides/资源管理与备份.md",
+      "sha256": "b8245f83abf588ba90013175238dc479d2845b75ddf7b8a59a3999f3b0607660",
+      "bytes": 6360
+    },
+    {
+      "path": "references/guides/超级语音指令.md",
+      "sha256": "378048419d093c90936ff3dd44b83df153f9755c2dd1c36bed731c5d42a3424c",
+      "bytes": 13817
+    },
+    {
+      "path": "references/guides/通知设置.md",
+      "sha256": "6446db18e7996729602a48a44d6d66482baa6d9f9ac64aa1ddfc3c79966167dd",
+      "bytes": 7828
+    },
+    {
+      "path": "references/guides/高级菜单.md",
+      "sha256": "c2fd6a93c60cf95ccabf015895b08bb5df4977c48636797afa99b69f335694b7",
+      "bytes": 8331
+    },
+    {
+      "path": "references/guides/高级设置.md",
+      "sha256": "5ece9def63507cd93b45962b6158c74072d389cf6d161175b0df1c40f6c21f62",
+      "bytes": 13158
+    },
+    {
+      "path": "references/packaging.md",
+      "sha256": "31556d82fed577bb1e53f89b18b969f4850a2e2946759bd40cf652fb4db486c9",
+      "bytes": 1464
+    },
+    {
+      "path": "references/runtime.md",
+      "sha256": "11d49760b7b26e1e3f754d9bbdbee2076e9ef3926ba30bfc734342ea6c5dfd57",
+      "bytes": 2468
+    },
+    {
+      "path": "references/tools.md",
+      "sha256": "7555f236ba55db2f9c995971ca32ee98fd9b3455ad9102331df1b45b9503273b",
+      "bytes": 716
+    },
+    {
+      "path": "references/voice.md",
+      "sha256": "5c2f5f7c0c632b6fcc4aa7a5a1fec5f720755d1ac1ab6a657a25922feeb4eb46",
+      "bytes": 1229
+    },
+    {
+      "path": "scripts/project.py",
+      "sha256": "3ed9d1888cf9141f19e0b26f409b4fe829f100160afa5ab38028047559bbb6fe",
+      "bytes": 2346
+    }
+  ]
+}
