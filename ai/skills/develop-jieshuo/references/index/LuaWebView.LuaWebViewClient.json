@@ -1,0 +1,307 @@
+{
+  "class": "com.androlua.LuaWebView.LuaWebViewClient",
+  "kind": "interface",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "shouldOverrideUrlLoading",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "WebView view, String url",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onPageStarted",
+      "kind": "method",
+      "return": "void",
+      "parameters": "WebView view, String url, Bitmap favicon",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onPageFinished",
+      "kind": "method",
+      "return": "void",
+      "parameters": "WebView view, String url",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onLoadResource",
+      "kind": "method",
+      "return": "void",
+      "parameters": "WebView view, String url",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "shouldInterceptRequest",
+      "kind": "method",
+      "return": "WebResourceResponse",
+      "parameters": "WebView view, String url",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onTooManyRedirects",
+      "kind": "method",
+      "return": "void",
+      "parameters": "WebView view, Message cancelMsg, Message continueMsg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onReceivedError",
+      "kind": "method",
+      "return": "void",
+      "parameters": "WebView view, int errorCode, String description, String failingUrl",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onFormResubmission",
+      "kind": "method",
+      "return": "void",
+      "parameters": "WebView view, Message dontResend, Message resend",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "doUpdateVisitedHistory",
+      "kind": "method",
+      "return": "void",
+      "parameters": "WebView view, String url, boolean isReload",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onReceivedSslError",
+      "kind": "method",
+      "return": "void",
+      "parameters": "WebView view, SslErrorHandler handler, SslError error",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onProceededAfterSslError",
+      "kind": "method",
+      "return": "void",
+      "parameters": "WebView view, SslError error",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onReceivedClientCertRequest",
+      "kind": "method",
+      "return": "void",
+      "parameters": "WebView view, ClientCertRequest handler, String host_and_port",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onReceivedHttpAuthRequest",
+      "kind": "method",
+      "return": "void",
+      "parameters": "WebView view, HttpAuthHandler handler, String host, String realm",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "shouldOverrideKeyEvent",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "WebView view, KeyEvent event",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onUnhandledKeyEvent",
+      "kind": "method",
+      "return": "void",
+      "parameters": "WebView view, KeyEvent event",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onScaleChanged",
+      "kind": "method",
+      "return": "void",
+      "parameters": "WebView view, float oldScale, float newScale",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onReceivedLoginRequest",
+      "kind": "method",
+      "return": "void",
+      "parameters": "WebView view, String realm, String account, String args",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [
+    {
+      "name": "ERROR_UNKNOWN",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ERROR_HOST_LOOKUP",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ERROR_UNSUPPORTED_AUTH_SCHEME",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ERROR_AUTHENTICATION",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ERROR_PROXY_AUTHENTICATION",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ERROR_CONNECT",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ERROR_IO",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ERROR_TIMEOUT",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ERROR_REDIRECT_LOOP",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ERROR_UNSUPPORTED_SCHEME",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ERROR_FAILED_SSL_HANDSHAKE",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ERROR_BAD_URL",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ERROR_FILE",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ERROR_FILE_NOT_FOUND",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ERROR_TOO_MANY_REQUESTS",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    }
+  ],
+  "count": 17,
+  "field_count": 15,
+  "group": "ui",
+  "class_reference": "references/androlua/ui.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

@@ -1,0 +1,48 @@
+{
+  "class": "com.nirenr.talkman.util.SoundFeedbackController",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 5,
+  "methods": [
+    {
+      "name": "generation",
+      "kind": "method",
+      "return": "long",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "invalidate",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean enabled",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "configure",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int intervalMs, boolean muteAllPoolSounds, boolean verbose",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "play",
+      "kind": "method",
+      "return": "int",
+      "parameters": "SoundPool pool, int id, float left, float right, int loop, float rate, boolean focus, boolean respectFeedback, boolean externallyMuted, long token",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    }
+  ]
+}

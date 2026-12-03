@@ -1,0 +1,36 @@
+{
+  "class": "com.androlua.LuaDexClassLoader",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "DexClassLoader",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaDexClassLoader",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "java.lang.String dexPath, java.lang.String optimizedDirectory, java.lang.String libraryPath, java.lang.ClassLoader parent",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getDexPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 2,
+  "field_count": 0,
+  "group": "internal",
+  "class_reference": "references/androlua/internal.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

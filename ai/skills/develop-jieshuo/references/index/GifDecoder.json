@@ -1,0 +1,235 @@
+{
+  "class": "com.androlua.GifDecoder",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "Thread",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "GifDecoder",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "byte[] data, GifAction act",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "GifDecoder",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "String is, GifAction act",
+      "static": false,
+      "modifiers": "public",
+      "throws": "FileNotFoundException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "GifDecoder",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "InputStream is, GifAction act",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "run",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "free",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getStatus",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "parseOk",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getDelay",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int n",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getDelays",
+      "kind": "method",
+      "return": "int[]",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFrameCount",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getImage",
+      "kind": "method",
+      "return": "Bitmap",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLoopCount",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFrameImage",
+      "kind": "method",
+      "return": "Bitmap",
+      "parameters": "int n",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getCurrentFrame",
+      "kind": "method",
+      "return": "GifFrame",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFrame",
+      "kind": "method",
+      "return": "GifFrame",
+      "parameters": "int n",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "reset",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "next",
+      "kind": "method",
+      "return": "GifFrame",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [
+    {
+      "name": "STATUS_PARSING",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "STATUS_FORMAT_ERROR",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "STATUS_OPEN_ERROR",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "STATUS_FINISH",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "width",
+      "type": "int",
+      "modifiers": "public",
+      "static": false,
+      "final": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "height",
+      "type": "int",
+      "modifiers": "public",
+      "static": false,
+      "final": false,
+      "status": "declaration-only"
+    }
+  ],
+  "count": 17,
+  "field_count": 6,
+  "group": "graphics",
+  "class_reference": "references/androlua/graphics.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

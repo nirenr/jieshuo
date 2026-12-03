@@ -1,0 +1,36 @@
+{
+  "class": "com.androlua.LuaExAdapter",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "LuaExpandableListAdapter",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaExAdapter",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext context, LuaTable groupLayout, LuaTable childLayout",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaExAdapter",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext context, LuaTable<Integer, LuaTable<String, Object>> groupData, LuaTable<Integer, LuaTable<Integer, LuaTable<String, Object>>> childData, LuaTable groupLayout, LuaTable childLayout",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 2,
+  "field_count": 0,
+  "group": "ui",
+  "class_reference": "references/androlua/ui.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

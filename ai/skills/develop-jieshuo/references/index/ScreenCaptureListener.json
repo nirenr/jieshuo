@@ -1,0 +1,25 @@
+{
+  "class": "com.nirenr.screencapture.ScreenCaptureListener",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 2,
+  "methods": [
+    {
+      "name": "onScreenCaptureDone",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Bitmap bitmap",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/ocr.md"
+    },
+    {
+      "name": "onScreenCaptureError",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String msg",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/ocr.md"
+    }
+  ]
+}

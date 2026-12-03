@@ -1,0 +1,1669 @@
+{
+  "class": "com.luajava.LuaState",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "close",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public synchronized",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isClosed",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public synchronized",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getPointer",
+      "kind": "method",
+      "return": "long",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pushContext",
+      "kind": "method",
+      "return": "void",
+      "parameters": "com.androlua.LuaContext context",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getContext",
+      "kind": "method",
+      "return": "com.androlua.LuaContext",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "_setCpu",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx",
+      "static": true,
+      "modifiers": "native public static synchronized",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "newThread",
+      "kind": "method",
+      "return": "LuaState",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getTop",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTop",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pushValue",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "rotate",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx, int n",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "copy",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int fromidx, int toidx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "remove",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "insert",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "replace",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkStack",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int sz",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "xmove",
+      "kind": "method",
+      "return": "void",
+      "parameters": "LuaState to, int n",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isNumber",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isInteger",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isString",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isFunction",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isCFunction",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUserdata",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isTable",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isBoolean",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isNil",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isThread",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isNone",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isNoneOrNil",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "type",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "typeName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "int tp",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "equal",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx1, int idx2",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "compare",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx1, int idx2, int op",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "rawequal",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx1, int idx2",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "lessThan",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx1, int idx2",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "toNumber",
+      "kind": "method",
+      "return": "double",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "toInteger",
+      "kind": "method",
+      "return": "long",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "toBoolean",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "toString",
+      "kind": "method",
+      "return": "String",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "toBuffer",
+      "kind": "method",
+      "return": "byte[]",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "strLen",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "objLen",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "rawLen",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "toThread",
+      "kind": "method",
+      "return": "LuaState",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pushNil",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pushNumber",
+      "kind": "method",
+      "return": "void",
+      "parameters": "double db",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pushInteger",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long integer",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pushString",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String str",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pushString",
+      "kind": "method",
+      "return": "void",
+      "parameters": "byte[] bytes",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pushBoolean",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean bool",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getTable",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getField",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx, String k",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getI",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx, long n",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "rawGet",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "rawGetI",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx, long n",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "createTable",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int narr, int nrec",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "newTable",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getMetaTable",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getUserValue",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTable",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setField",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx, String k",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setI",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx, long n",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "rawSet",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "rawSetI",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx, long n",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setMetaTable",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUserValue",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "call",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int nArgs, int nResults",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pcall",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int nArgs, int nResults, int errFunc",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "yield",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int nResults",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "resume",
+      "kind": "method",
+      "return": "int",
+      "parameters": "LuaState from, int nArgs",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "status",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isYieldable",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "gc",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int what, int data",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "next",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "error",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "concat",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int n",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LdoFile",
+      "kind": "method",
+      "return": "int",
+      "parameters": "String fileName",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LdoString",
+      "kind": "method",
+      "return": "int",
+      "parameters": "String str",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LgetMetaField",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int obj, String e",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LcallMeta",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int obj, String e",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LargError",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int numArg, String extraMsg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LcheckString",
+      "kind": "method",
+      "return": "String",
+      "parameters": "int numArg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LoptString",
+      "kind": "method",
+      "return": "String",
+      "parameters": "int numArg, String def",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LcheckNumber",
+      "kind": "method",
+      "return": "double",
+      "parameters": "int numArg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LoptNumber",
+      "kind": "method",
+      "return": "double",
+      "parameters": "int numArg, double def",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LcheckInteger",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int numArg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LoptInteger",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int numArg, int def",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LcheckStack",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int sz, String msg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LcheckType",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int nArg, int t",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LcheckAny",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int nArg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LnewMetatable",
+      "kind": "method",
+      "return": "int",
+      "parameters": "String tName",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LgetMetatable",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String tName",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "Lwhere",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int lvl",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "Lref",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int t",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LunRef",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int t, int ref",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LloadFile",
+      "kind": "method",
+      "return": "int",
+      "parameters": "String fileName",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LloadString",
+      "kind": "method",
+      "return": "int",
+      "parameters": "String s",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LloadBuffer",
+      "kind": "method",
+      "return": "int",
+      "parameters": "byte[] buff, String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "Lgsub",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String s, String p, String r",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getUpValue",
+      "kind": "method",
+      "return": "String",
+      "parameters": "int funcindex, int n",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUpValue",
+      "kind": "method",
+      "return": "String",
+      "parameters": "int funcindex, int n",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "dump",
+      "kind": "method",
+      "return": "byte[]",
+      "parameters": "int funcindex",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LtoString",
+      "kind": "method",
+      "return": "String",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pop",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int n",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pushGlobalTable",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public synchronized",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getGlobal",
+      "kind": "method",
+      "return": "int",
+      "parameters": "String global",
+      "static": false,
+      "modifiers": "public synchronized",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setGlobal",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public synchronized",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "openBase",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "openTable",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "openIo",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "openOs",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "openString",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "openMath",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "openDebug",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "openPackage",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "openLibs",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkVip",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "openLuajava",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getObjectFromUserdata",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isObject",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pushJavaObject",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx, Object obj",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getJavaObject",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "int i",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "removeJavaObject",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "int i",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pushJavaObject",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Object obj",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pushJavaFunction",
+      "kind": "method",
+      "return": "void",
+      "parameters": "JavaFunction func",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isJavaFunction",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pushObjectValue",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Object obj",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "toJavaObject",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public synchronized",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaObject",
+      "kind": "method",
+      "return": "LuaObject",
+      "parameters": "String globalName",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaObject",
+      "kind": "method",
+      "return": "LuaObject",
+      "parameters": "LuaObject parent, String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaObject",
+      "kind": "method",
+      "return": "LuaObject",
+      "parameters": "LuaObject parent, Number name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaObject",
+      "kind": "method",
+      "return": "LuaObject",
+      "parameters": "LuaObject parent, LuaObject name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaObject",
+      "kind": "method",
+      "return": "LuaObject",
+      "parameters": "int index",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "convertLuaNumber",
+      "kind": "method",
+      "return": "Number",
+      "parameters": "Double db, Class<?> retType",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "convertLuaNumber",
+      "kind": "method",
+      "return": "Number",
+      "parameters": "Long lg, Class<?> retType",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pushPrimitive",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFunction",
+      "kind": "method",
+      "return": "LuaFunction",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFunction",
+      "kind": "method",
+      "return": "LuaFunction",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [
+    {
+      "name": "LUAI_MAXSTACK",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_REGISTRYINDEX",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_RIDX_MAINTHREAD",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_RIDX_GLOBALS",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_RIDX_LAST",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_TNONE",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_TNIL",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_TBOOLEAN",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_TLIGHTUSERDATA",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_TNUMBER",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_TSTRING",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_TTABLE",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_TFUNCTION",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_TUSERDATA",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_TTHREAD",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_TINTEGER",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_MULTRET",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_YIELD",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_ERRRUN",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_ERRSYNTAX",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_ERRMEM",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_ERRGCMM",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_ERRERR",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_OPEQ",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_OPLT",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_OPLE",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_GCSTOP",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_GCRESTART",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_GCCOLLECT",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_GCCOUNT",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_GCCOUNTB",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_GCSTEP",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_GCSETPAUSE",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "LUA_GCSETSTEPMUL",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    }
+  ],
+  "count": 138,
+  "field_count": 34,
+  "group": "bridge",
+  "class_reference": "references/api/bridge-details.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

@@ -1,0 +1,386 @@
+{
+  "class": "com.luajava.LuaJavaAPI",
+  "kind": "class",
+  "modifiers": "final public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "clearCaches",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "objectIndex",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx, String searchName, int type",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "callMethod",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx, String cacheName",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "objectNewIndex",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx, String searchName, int type",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setFieldValue",
+      "kind": "method",
+      "return": "int",
+      "parameters": "LuaState L, Object obj, String fieldName",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setArrayValue",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx, int index",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setArrayValue",
+      "kind": "method",
+      "return": "int",
+      "parameters": "LuaState L, Object obj, int index",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getArrayValue",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx, int index",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "asTable",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "newArray",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx, int size",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "newArray",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaBindClass",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, String className",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaNewInstance",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, String className",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaNew",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaOverride",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaCreate",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "objectCall",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "createProxy",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, String implem",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "createArray",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, String className",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaLoadLib",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, String className, String methodName",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaToString",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaGc",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long luaState, int idx",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaClose",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long luaState, int idx",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaGetType",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaEquals",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx, int idx2",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaInstanceof",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx, int idx2",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaObjectLength",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState, int idx",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getContext",
+      "kind": "method",
+      "return": "int",
+      "parameters": "long luaState",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getMethod",
+      "kind": "method",
+      "return": "ArrayList<Method>",
+      "parameters": "Class<?> clazz, String methodName, boolean isClass",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkField",
+      "kind": "method",
+      "return": "int",
+      "parameters": "LuaState L, Object obj, String fieldName",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkMethod",
+      "kind": "method",
+      "return": "int",
+      "parameters": "LuaState L, Object obj, String methodName",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkClass",
+      "kind": "method",
+      "return": "int",
+      "parameters": "LuaState L, Object obj, String className",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaGetter",
+      "kind": "method",
+      "return": "int",
+      "parameters": "LuaState L, Object obj, String methodName",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaSetter",
+      "kind": "method",
+      "return": "int",
+      "parameters": "LuaState L, Object obj, String methodName, Object value",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "javaSetter",
+      "kind": "method",
+      "return": "int",
+      "parameters": "LuaState L, Object obj, String methodName",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "pushJavaObject",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx, Object obj",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getJavaObject2",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "int i",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 37,
+  "field_count": 0,
+  "group": "bridge",
+  "class_reference": "references/api/bridge-details.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

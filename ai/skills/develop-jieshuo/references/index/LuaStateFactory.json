@@ -1,0 +1,56 @@
+{
+  "class": "com.luajava.LuaStateFactory",
+  "kind": "class",
+  "modifiers": "final public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "newLuaState",
+      "kind": "method",
+      "return": "LuaState",
+      "parameters": "",
+      "static": true,
+      "modifiers": "public static synchronized",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getExistingState",
+      "kind": "method",
+      "return": "LuaState",
+      "parameters": "long index",
+      "static": true,
+      "modifiers": "public static synchronized",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "insertLuaState",
+      "kind": "method",
+      "return": "long",
+      "parameters": "LuaState L",
+      "static": true,
+      "modifiers": "public static synchronized",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "removeLuaState",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long idx",
+      "static": true,
+      "modifiers": "public static synchronized",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 4,
+  "field_count": 0,
+  "group": "bridge",
+  "class_reference": "references/api/bridge-details.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

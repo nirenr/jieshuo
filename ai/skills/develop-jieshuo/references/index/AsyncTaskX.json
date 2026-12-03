@@ -1,0 +1,163 @@
+{
+  "class": "com.androlua.util.AsyncTaskX",
+  "kind": "class",
+  "modifiers": "abstract public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "cancel",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setDefaultExecutor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Executor exec",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "AsyncTaskX",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "AsyncTaskX",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "Handler handler",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "AsyncTaskX",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "Looper callbackLooper",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getStatus",
+      "kind": "method",
+      "return": "AsyncTaskX.Status",
+      "parameters": "",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isCancelled",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "cancel",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "boolean mayInterruptIfRunning",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "get",
+      "kind": "method",
+      "return": "Result",
+      "parameters": "",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "InterruptedException, ExecutionException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "get",
+      "kind": "method",
+      "return": "Result",
+      "parameters": "long timeout, TimeUnit unit",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "InterruptedException, ExecutionException, TimeoutException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "execute",
+      "kind": "method",
+      "return": "AsyncTaskX<Params, Progress, Result>",
+      "parameters": "Params... params",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "executeOnExecutor",
+      "kind": "method",
+      "return": "AsyncTaskX<Params, Progress, Result>",
+      "parameters": "Executor exec, Params... params",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "execute",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Runnable runnable",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [
+    {
+      "name": "THREAD_POOL_EXECUTOR",
+      "type": "Executor",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "SERIAL_EXECUTOR",
+      "type": "Executor",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    }
+  ],
+  "count": 13,
+  "field_count": 2,
+  "group": "async",
+  "class_reference": "references/androlua/async.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

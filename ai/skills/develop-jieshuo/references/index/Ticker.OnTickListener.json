@@ -1,0 +1,26 @@
+{
+  "class": "com.androlua.Ticker.OnTickListener",
+  "kind": "interface",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "onTick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 1,
+  "field_count": 0,
+  "group": "async",
+  "class_reference": "references/androlua/async.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

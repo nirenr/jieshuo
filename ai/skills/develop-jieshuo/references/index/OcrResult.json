@@ -1,0 +1,91 @@
+{
+  "class": "com.nirenr.talkman.ai.OcrResult",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 10,
+  "methods": [
+    {
+      "name": "OcrResult",
+      "kind": "constructor",
+      "return": "constructor",
+      "parameters": "OcrItem[] items",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "OcrResult",
+      "kind": "constructor",
+      "return": "constructor",
+      "parameters": "int type, OcrItem[] items",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "OcrResult",
+      "kind": "constructor",
+      "return": "constructor",
+      "parameters": "String items",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "OcrResult",
+      "kind": "constructor",
+      "return": "constructor",
+      "parameters": "int type, String items",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getType",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getJson",
+      "kind": "method",
+      "return": "JSONObject",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/ocr.md"
+    },
+    {
+      "name": "getString",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/ocr.md"
+    },
+    {
+      "name": "getStringList",
+      "kind": "method",
+      "return": "String[]",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/ocr.md"
+    },
+    {
+      "name": "toString",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getItems",
+      "kind": "method",
+      "return": "OcrItem[]",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/ocr.md"
+    }
+  ]
+}

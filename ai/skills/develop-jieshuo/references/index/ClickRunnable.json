@@ -1,0 +1,64 @@
+{
+  "class": "com.nirenr.talkman.util.ClickRunnable",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 7,
+  "methods": [
+    {
+      "name": "ClickRunnable",
+      "kind": "constructor",
+      "return": "constructor",
+      "parameters": "TalkManAccessibilityService service, LuaTable buttons",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "cancelAll",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/click-flow.md"
+    },
+    {
+      "name": "cancel",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "canClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "ClickCallback callback",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "canClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "run",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "gc",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    }
+  ]
+}

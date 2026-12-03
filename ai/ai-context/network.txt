@@ -1,0 +1,143 @@
+# JIESHUO-DEV-2.1.0 · network
+本文档由调用端获取正文后提供给 AI；不是自动加载 URL 的协议。仅使用核对过的 Lua/专用指令；未知方法查分类正文和声明。
+完整导航：https://jieshuo.ltd/ai/llms.txt
+所有示例未 Android 真机验证。
+
+
+===== BEGIN references/api/http.md =====
+# HTTP、JSON 与联网安全
+
+## 重要安全限制
+
+本次基线的 `com.androlua.Http` 静态初始化关闭了默认 HTTPS 证书和主机名验证，且会影响进程级 HttpsURLConnection 默认行为。**不能把此 Http 封装视为安全的密钥传输接口。** 不建议在此基线上使用它发送 API 密钥、口令、个人文字、OCR 图片、剪贴板或敏感数据。不要通过再次关闭证书校验解决网络问题。敏感联网需要目标版本修复并验证 TLS，或使用确认独立、安全的网络实现。单纯 URL 为 https 不足以保证安全。以下签名用于兼容性参考和用户主动请求的公开非敏感数据。
+
+## Http 封装（行为核对）
+
+`require "import"; import "com.androlua.Http"`。Java 静态方法 dot 调用；返回 HttpTask（不是响应正文）。常用重载：
+
+| 调用 | 参数 |
+|---|---|
+| `Http.get(url, callback)` | GET |
+| `Http.get(url, headers, callback)` | headers 为 HashMap<String,String> |
+| `Http.get(url,cookie,charset,headers,callback)` | 显式 cookie、字符集、请求头 |
+| `Http.post(url,data,callback)` | data 为 String；可加 HashMap 请求头 |
+| `Http.post(url,dataMap,headers,callback)` | Java HashMap 表单；基线拼接 key=value，不能当作自动正确 URL 编码 |
+| `Http.put(url,data[,headers],callback)` | String 数据 |
+| `Http.delete(url[,headers],callback)` | DELETE；必须用户确认，不能用于未授权对象 |
+| `Http.download(url,path[,headers],callback)` | 写到指定路径；确认用户授权、权限和覆盖行为 |
+| `request.cancel()` | 取消该 HttpTask |
+
+完整重载见索引。不要使用 `Http.setHeader/setCookie/setUserAgent` 改变全局默认值来影响其他插件。每次请求使用自己的头。上传/多文件重载存在但不在本版推荐范围，须核对文件权限、格式、明确授权及 TLS。
+
+响应回调通常 `(code, body, cookie, headers)`；body 可能是 LuaString（字节）或字符串（字符集）；异常可能仅 `(-1,error)`，download 成功通常 `(code,path,headers)`。先检查 HTTP 状态 200–299，再验证响应格式；不是收到正文就算成功。不要打印密钥或响应中的敏感数据。回调取消后可能不执行。
+
+示例参见 `examples/http-preview/`（默认不联网，用户填入明确的公开测试地址才可启用）。
+
+## JSON（Android 标准类）
+
+```lua
+require "import"
+import "org.json.JSONObject"
+local payload=JSONObject()
+payload.put("message", "公开测试文本")
+local encoded=tostring(payload.toString())
+local ok, obj=pcall(function() return JSONObject(encoded) end)
+if ok then
+  local value=tostring(obj.optString("message", ""))
+end
+```
+
+数组用 JSONArray，Java JSON 对象不是 Lua table。复杂数值重载使用明确类型；nil 与 JSONObject.NULL 不等同。`com.nirenr.talkman.JsonUtil` 公开方法见声明索引；不猜测通用 `json.decode/encode` 模块默认存在。URL 参数要正规编码（`java.net.URLEncoder.encode` 用于表单值，不是整 URL）。不要执行从网络返回的 Lua 字符串。
+===== END references/api/http.md =====
+
+
+===== BEGIN references/api/async.md =====
+# 异步、定时器与线程
+
+`ctx` 代表当前的 `service` 或 `activity`。不同宿主可用方法以运行时和声明索引为准。Android UI 主线程不能用 sleep、无限循环等待网络、OCR 或控件出现。任务开始不等于任务成功。
+
+| 调用（行为核对） | 参数与结果 |
+|---|---|
+| `ctx.task(delay, callback)` | 延时毫秒，在后台等待后回调；返回 LuaAsyncTask；用正延时 |
+| `ctx.task(worker[,callback])` | 后台 Lua 任务，独立 LuaState；callback 接收任务结果 |
+| `ctx.task(worker, update, callback)` | 增加进度回调；进度发出方式需按实际任务环境测试 |
+| `ctx.newTask(...)` | 创建任务对象，不等同已启动，具体重载见索引 |
+| `ctx.thread(worker[,args])` | LuaThread，通常创建并启动；args Java Object[]；新状态 |
+| `ctx.timer(worker,period)` / `ctx.timer(worker,delay,period[,args])` | LuaTimer，单位毫秒，启动周期执行；后台新状态 |
+| `ctx.ticker(callback,period)` | Ticker，由 Handler 分发回调；调用即启动 |
+| `task(worker,...args,callback)` | require import 后的辅助全局，最后函数为完成回调；不假定可捕获 UI 对象 |
+| `task(delay,callback)` | 辅助全局的延时形式 |
+| `service.getHandler()` | Android Handler，用 Runnable 代理 postDelayed/removeCallbacks |
+
+后台函数通过字节码在独立 LuaState 中运行，不能依赖原来闭包的任意 upvalue、View、AccessibilityNodeInfo 或当前全局变量；将纯数据显式传入。回调应处理失败、退出、过期响应，重新检查页面/目标。优先单次 task；周期任务要保存对象并停止，避免泄漏与重复执行。
+
+```lua
+-- service 环境，延时后重新查询焦点
+service.task(500, function()
+  local current = service.getFocusView()
+  if current ~= nil then
+    local text=service.getText(current)
+    if text~=nil and tostring(text)~="" then service.speak(tostring(text)) end
+  end
+end)
+```
+
+```lua
+-- activity 工具环境，退出时取消自己的周期任务
+local ticker
+local count=0
+local function start()
+  if ticker then return end
+  ticker=activity.ticker(function()
+    count=count+1
+    -- 更新本工具的 View（若还在显示）
+  end,1000)
+end
+function onDestroy()
+  if ticker then ticker.stop(); ticker=nil end
+end
+```
+
+`LuaAsyncTask.cancel(true)`（继承的异步任务取消），`LuaTimer.stop()`、`Ticker.stop()`；HTTP 的 HttpTask 有无参 `cancel()`。不同对象不要混用。取消可能不立即中断正在运行的操作，也可能不再回调；超时状态需独立设置。`LuaThread` 生命周期和消息接口见声明索引，不做无上限后台监控。`task/thread/timer` 的路径重载及 worker 全局注入随宿主变化，复杂例子要测试。
+
+自定义 Handler 例：`local r=luajava.createProxy("java.lang.Runnable",{run=function() ... end})`；`handler.postDelayed(r,500)`；必要时 `handler.removeCallbacks(r)`，保存同一代理引用。不得将不可信文字编译为 worker。
+===== END references/api/async.md =====
+
+
+===== BEGIN examples/http-preview/main.lua =====
+-- 插件：公开非敏感内容 HTTP 回调模板。默认不联网。
+-- 基线 Http 存在 TLS 验证限制，不得用本示例发送密钥或敏感数据。
+local url="" -- 仅由用户填入已确认的公开测试 HTTPS URL
+if url=="" or not url:match("^https://") then
+  service.speak("未设置公开测试地址，本次未联网")
+  return false
+end
+require "import"
+import "com.androlua.Http"
+local done=false
+local request
+local timeout=service.task(15000,function()
+  if done then return end
+  done=true
+  if request then request.cancel() end
+  service.speak("公开请求超时")
+end)
+local ok, result=pcall(function()
+  return Http.get(url,function(code,body,cookie,headers)
+    if done then return end
+    done=true
+    if timeout then timeout.cancel(true) end
+    if code and code>=200 and code<300 then
+      -- 只报告状态，不自动朗读任意网络内容。
+      service.speak("公开请求已返回，状态"..tostring(code))
+    else service.speak("公开请求失败，状态"..tostring(code)) end
+  end)
+end)
+if ok then request=result
+else
+  done=true
+  if timeout then timeout.cancel(true) end
+  service.speak("无法启动公开请求")
+end
+return true
+===== END examples/http-preview/main.lua =====

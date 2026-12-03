@@ -1,67 +1,64 @@
-# 解说 AI 开发中心
+# 解说 AI 开发中心 · Skill 2.1.0
 
-> 为解说（Jieshuo）安卓读屏的插件、普通指令、手势绑定与方案内功能、独立扩展工具、普通语音和超级语音提供 Agent Skill、开发参考、模板及用户教程。
+> JIESHUO-DEV-2.1.0：用于 Lua 插件、专用指令、手势功能、独立工具和超级语音开发。定制 Lua 5.3.3。资料仅声明/行为核对/语法与局部模拟，非真机保证。
 
-这是静态资料站，不是 MCP 服务，也不执行服务器上的代码。以下链接均相对于本文件所在目录；如客户端不自动解析相对链接，请以本文件 URL 为基准拼接。优先阅读 SKILL.md，再按任务加载参考与模板。不要编造接口、项目格式或手机测试结果。
+先读 SKILL.md；不要只根据 URL 或摘要生成项目。普通聊天 API 由调用端下载正文。禁止用 JS 或 Auto.js 等替代 Lua 入口。
 
-## 技能入口与下载
+## 入口
 
-- [SKILL.md](skills/develop-jieshuo/SKILL.md): 完整技能说明、适用范围与开发流程。
-- [核心开发资料（单文件）](ai-reference.txt): 技能说明、六份开发参考、五个模板；适用于不能递归读取链接的 AI。
-- [使用说明](skills/develop-jieshuo/README.md): 安装、使用与验证边界。
-- [完整技能 ZIP](skills/develop-jieshuo.zip): 下载后按客户端要求安装，包含原始 Skill 文件。
-- [版本和校验信息](skills/develop-jieshuo/version.json): 站点发布版本、归档 SHA-256 与文件清单。
+- [Skill 入口](https://jieshuo.ltd/ai/skills/develop-jieshuo/SKILL.md)
+- [完整技能 ZIP](https://jieshuo.ltd/ai/skills/develop-jieshuo.zip)
+- [核心开发资料（合并）](https://jieshuo.ltd/ai/ai-reference.txt)
+- [系统提示词](https://jieshuo.ltd/ai/ai-system-prompt.txt)
+- [API 上下文清单](https://jieshuo.ltd/ai/ai-context/index.json)
+- [新版资料导航](https://jieshuo.ltd/ai/skills/develop-jieshuo/index.html)
+- [用户教程](https://jieshuo.ltd/ai/docs/)
 
-## 开发参考
+## 按任务加载
 
-- [Lua 运行环境与常用接口](skills/develop-jieshuo/references/runtime.md)
-- [普通指令语法](skills/develop-jieshuo/references/commands.md)
-- [手势绑定与方案内功能](skills/develop-jieshuo/references/gestures.md)
-- [扩展工具开发](skills/develop-jieshuo/references/tools.md)
-- [超级语音开发](skills/develop-jieshuo/references/voice.md)
-- [项目结构、打包与检查](skills/develop-jieshuo/references/packaging.md)
+- [插件](https://jieshuo.ltd/ai/ai-context/plugin.txt)
+- [普通指令](https://jieshuo.ltd/ai/ai-context/command.txt)
+- [手势](https://jieshuo.ltd/ai/ai-context/gesture.txt)
+- [工具](https://jieshuo.ltd/ai/ai-context/tool.txt)
+- [超级语音](https://jieshuo.ltd/ai/ai-context/voice.txt)
+- [网络补充](https://jieshuo.ltd/ai/ai-context/network.txt)
+- [OCR 补充](https://jieshuo.ltd/ai/ai-context/ocr.txt)
+- [内置动作补充](https://jieshuo.ltd/ai/ai-context/actions.txt)
 
-## 项目模板与本地工具
+## 2.1 新增能力（优先按需读取）
 
-- [普通指令示例](skills/develop-jieshuo/assets/command/%E6%95%99%E7%A8%8B%E9%97%AE%E5%80%99)
-- [Lua 插件模板](skills/develop-jieshuo/assets/plugin/main.lua)
-- [手势功能模板](skills/develop-jieshuo/assets/gesture/%E8%AF%BB%E5%87%BA%E7%84%A6%E7%82%B9.lua)
-- [独立工具模板](skills/develop-jieshuo/assets/tool/main.lua)
-- [超级语音模板](skills/develop-jieshuo/assets/voice/main.lua)
-- [本地项目检查和打包程序](skills/develop-jieshuo/scripts/project.py): 仅下载后在受信任本地环境运行；服务器不执行该文件。
+- [点击引擎完整手册](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/click/README.md)
+- [点击引擎机器规则](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/click/grammar.json)
+- [点击引擎 API 上下文](https://jieshuo.ltd/ai/ai-context/click.txt)
+- [AndroLua 完整类参考](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/androlua/README.md)
+- [AndroLua 类目录](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/androlua/classes.md)
+- [AndroLua UI 上下文](https://jieshuo.ltd/ai/ai-context/androlua-ui.txt)
+- [AndroLua 异步上下文](https://jieshuo.ltd/ai/ai-context/androlua-async.txt)
+- [AndroLua 网络文件上下文](https://jieshuo.ltd/ai/ai-context/androlua-network-files.txt)
+- [AndroLua 类目录上下文](https://jieshuo.ltd/ai/ai-context/androlua-catalog.txt)
+- [LuaJava 桥接细节](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/bridge-details.md)
 
-## 用户教程
+## 接口参考
 
-- [教程总目录](docs/README.md): 31 篇用户教程。
-- [浏览器阅读页](docs/index.html): 支持主题导航和搜索。
-- [用户教程 ZIP](docs/jieshuo-user-guide.zip): 完整离线教程包。
-- [主菜单](docs/%E4%B8%BB%E8%8F%9C%E5%8D%95.md)
-- [全文选取](docs/%E5%85%A8%E6%96%87%E9%80%89%E5%8F%96.md)
-- [内容设置](docs/%E5%86%85%E5%AE%B9%E8%AE%BE%E7%BD%AE.md)
-- [列表浏览](docs/%E5%88%97%E8%A1%A8%E6%B5%8F%E8%A7%88.md)
-- [初始设置](docs/%E5%88%9D%E5%A7%8B%E8%AE%BE%E7%BD%AE.md)
-- [功能速查](docs/%E5%8A%9F%E8%83%BD%E9%80%9F%E6%9F%A5.md)
-- [反馈设置](docs/%E5%8F%8D%E9%A6%88%E8%AE%BE%E7%BD%AE.md)
-- [工具](docs/%E5%B7%A5%E5%85%B7.md)
-- [常用设置](docs/%E5%B8%B8%E7%94%A8%E8%AE%BE%E7%BD%AE.md)
-- [常见问题](docs/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98.md)
-- [手势](docs/%E6%89%8B%E5%8A%BF.md)
-- [手势菜单](docs/%E6%89%8B%E5%8A%BF%E8%8F%9C%E5%8D%95.md)
-- [拆分浏览](docs/%E6%8B%86%E5%88%86%E6%B5%8F%E8%A7%88.md)
-- [拆分编辑](docs/%E6%8B%86%E5%88%86%E7%BC%96%E8%BE%91.md)
-- [指令](docs/%E6%8C%87%E4%BB%A4.md)
-- [指令语法速查](docs/%E6%8C%87%E4%BB%A4%E8%AF%AD%E6%B3%95%E9%80%9F%E6%9F%A5.md)
-- [插件](docs/%E6%8F%92%E4%BB%B6.md)
-- [操作菜单](docs/%E6%93%8D%E4%BD%9C%E8%8F%9C%E5%8D%95.md)
-- [操作设置](docs/%E6%93%8D%E4%BD%9C%E8%AE%BE%E7%BD%AE.md)
-- [权限说明](docs/%E6%9D%83%E9%99%90%E8%AF%B4%E6%98%8E.md)
-- [计时器与定时播报](docs/%E8%AE%A1%E6%97%B6%E5%99%A8%E4%B8%8E%E5%AE%9A%E6%97%B6%E6%92%AD%E6%8A%A5.md)
-- [识别与AI配置](docs/%E8%AF%86%E5%88%AB%E4%B8%8EAI%E9%85%8D%E7%BD%AE.md)
-- [语音助手](docs/%E8%AF%AD%E9%9F%B3%E5%8A%A9%E6%89%8B.md)
-- [语音指令](docs/%E8%AF%AD%E9%9F%B3%E6%8C%87%E4%BB%A4.md)
-- [语音设置](docs/%E8%AF%AD%E9%9F%B3%E8%AE%BE%E7%BD%AE.md)
-- [资源管理与备份](docs/%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86%E4%B8%8E%E5%A4%87%E4%BB%BD.md)
-- [超级语音指令](docs/%E8%B6%85%E7%BA%A7%E8%AF%AD%E9%9F%B3%E6%8C%87%E4%BB%A4.md)
-- [通知设置](docs/%E9%80%9A%E7%9F%A5%E8%AE%BE%E7%BD%AE.md)
-- [高级菜单](docs/%E9%AB%98%E7%BA%A7%E8%8F%9C%E5%8D%95.md)
-- [高级设置](docs/%E9%AB%98%E7%BA%A7%E8%AE%BE%E7%BD%AE.md)
+- [API 导航与证据等级](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/README.md)
+- [点击、手势注入、输入、复制、语音和解说功能调用](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/actions.md)
+- [Activity 独立工具运行环境](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/activity.md)
+- [异步、定时器与线程](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/async.md)
+- [内置动作名称参考](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/builtins.md)
+- [Lua 点击流程、步骤语法与回调](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/click-flow.md)
+- [HTTP、JSON 与联网安全](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/http.md)
+- [Android 布局、控件、对话框与菜单](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/layout.md)
+- [定制 Lua 5.3.3 与扩展标准库](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/lua-extensions.md)
+- [LuaJava 桥接与 Java/Android 方法](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/luajava.md)
+- [节点查找、选择器、遍历和 Android 节点 API](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/node.md)
+- [OCR、截图与图片识别](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/ocr.md)
+- [解说 service API：焦点、文本、应用、状态](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/service.md)
+- [文件、存储、配置与资源](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/storage.md)
+
+## 索引与验证
+
+- [机器可读 API 索引](https://jieshuo.ltd/ai/skills/develop-jieshuo/api-index.json)
+- [按类公开声明索引](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/index/README.md)
+- [内置动作 JSON](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/api/builtins.json)
+- [进阶示例](https://jieshuo.ltd/ai/skills/develop-jieshuo/examples/README.md)
+- [验证记录](https://jieshuo.ltd/ai/skills/develop-jieshuo/references/testing.md)

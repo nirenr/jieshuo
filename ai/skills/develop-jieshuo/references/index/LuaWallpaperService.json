@@ -1,0 +1,86 @@
+{
+  "class": "com.androlua.LuaWallpaperService",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "WallpaperService",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "setDrawable",
+      "kind": "method",
+      "return": "void",
+      "parameters": "LuaBitmapDrawable drawable",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getHolder",
+      "kind": "method",
+      "return": "SurfaceHolder",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getInstance",
+      "kind": "method",
+      "return": "LuaWallpaperService",
+      "parameters": "",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Context context",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onCreateEngine",
+      "kind": "method",
+      "return": "Engine",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onDestroy",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [
+    {
+      "name": "mHandler",
+      "type": "Handler",
+      "modifiers": "final public",
+      "static": false,
+      "final": true,
+      "status": "declaration-only"
+    }
+  ],
+  "implicit_constructor_not_counted": true,
+  "count": 6,
+  "field_count": 1,
+  "group": "host",
+  "class_reference": "references/androlua/host.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

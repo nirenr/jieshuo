@@ -1,0 +1,406 @@
+{
+  "class": "com.androlua.LuaEditor",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "FreeScrollingTextField",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaEditor",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "Context context",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setDark",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean isDark",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "addNames",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String[] names",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setPanelBackgroundColor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int color",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setPanelTextColor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int color",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setKeywordColor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int color",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUserwordColor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int color",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setBasewordColor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int color",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setStringColor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int color",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setCommentColor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int color",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setBackgroundColor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int color",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTextColor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int color",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTextHighlightColor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int color",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSelectedText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onKeyShortcut",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int keyCode, KeyEvent event",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "gotoLine",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "search",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "startGotoMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "startFindMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setWordWrap",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean enable",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getText",
+      "kind": "method",
+      "return": "DocumentProvider",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setText",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence c",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "insert",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx, String text",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setText",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence c, boolean isRep",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setSelection",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int index",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "gotoLine",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int line",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "undo",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "redo",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFilePath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "open",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String filename",
+      "static": false,
+      "modifiers": "public",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "save",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "save",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String filename",
+      "static": false,
+      "modifiers": "public",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "findNext",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "findNext",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String keyword",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "findBack",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "findBack",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String keyword",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "addPackage",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String s, ArrayList<String> list",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "addPackage",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String pkg, String[] names",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "performAccessibilityAction",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int action, Bundle arguments",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 39,
+  "field_count": 0,
+  "group": "ui",
+  "class_reference": "references/androlua/ui.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

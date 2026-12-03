@@ -1,0 +1,86 @@
+{
+  "class": "com.androlua.LoadingDrawable",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "Drawable",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LoadingDrawable",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "Context context",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "draw",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Canvas c",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setStrokeWidth",
+      "kind": "method",
+      "return": "void",
+      "parameters": "float width",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setColor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAlpha",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setColorFilter",
+      "kind": "method",
+      "return": "void",
+      "parameters": "ColorFilter p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getOpacity",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 7,
+  "field_count": 0,
+  "group": "graphics",
+  "class_reference": "references/androlua/graphics.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

@@ -1,0 +1,57 @@
+{
+  "class": "com.androlua.util.RootUtil",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "haveRoot",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "root",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "execRootCmd",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String cmd",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "execRootCmdSilent",
+      "kind": "method",
+      "return": "int",
+      "parameters": "String cmd",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "implicit_constructor_not_counted": true,
+  "count": 4,
+  "field_count": 0,
+  "group": "internal",
+  "class_reference": "references/androlua/internal.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

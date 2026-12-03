@@ -1,0 +1,221 @@
+{
+  "class": "com.androlua.LuaLexer",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaLexer",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "CharSequence src",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "yyline",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "yycolumn",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "yychar",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaLexer",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "java.io.Reader in",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "yyclose",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "java.io.IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "yyreset",
+      "kind": "method",
+      "return": "void",
+      "parameters": "java.io.Reader reader",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "yystate",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "yybegin",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int newState",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "yytext",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "yycharat",
+      "kind": "method",
+      "return": "char",
+      "parameters": "int pos",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "yylength",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "yypushback",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int number",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "advance",
+      "kind": "method",
+      "return": "LuaTokenTypes",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "java.io.IOException",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [
+    {
+      "name": "YYEOF",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "YYINITIAL",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "xSHEBANG",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "xDOUBLE_QUOTED_STRING",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "xSINGLE_QUOTED_STRING",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "xBLOCK_STRING",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "xCOMMENT",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "xBLOCK_COMMENT",
+      "type": "int",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    }
+  ],
+  "count": 14,
+  "field_count": 8,
+  "group": "internal",
+  "class_reference": "references/androlua/internal.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

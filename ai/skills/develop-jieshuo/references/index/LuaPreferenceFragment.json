@@ -1,0 +1,77 @@
+{
+  "class": "com.androlua.LuaPreferenceFragment",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "PreferenceFragment",
+  "implements": "Preference.OnPreferenceChangeListener, Preference.OnPreferenceClickListener",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "onCreate",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Bundle savedInstanceState",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setPreference",
+      "kind": "method",
+      "return": "void",
+      "parameters": "LuaTable<Integer, LuaTable> preferences",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnPreferenceChangeListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Preference.OnPreferenceChangeListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnPreferenceClickListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Preference.OnPreferenceClickListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onPreferenceChange",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Preference preference, Object newValue",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onPreferenceClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Preference preference",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "implicit_constructor_not_counted": true,
+  "count": 6,
+  "field_count": 0,
+  "group": "ui",
+  "class_reference": "references/androlua/ui.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

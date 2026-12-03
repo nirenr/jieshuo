@@ -1,0 +1,159 @@
+{
+  "class": "com.nirenr.talkman.util.CommandUtil",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 19,
+  "methods": [
+    {
+      "name": "CommandUtil",
+      "kind": "constructor",
+      "return": "constructor",
+      "parameters": "TalkManAccessibilityService service, Gesture gesture, DimScreen dimScreen",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isGifMakerOcr",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "gifMakerSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isGiMakerOcr",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "gifMakerSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityEvent event, long time",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAutoOcr",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean bool",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isOcring",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "print",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String tag, Object arg",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "speak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "speak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "asyncSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "asyncSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "autoOcr",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "showActions",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "execute",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String menu, final AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "execute2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String menu, final AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "execute_aux",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String menu, final AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "executeCommand",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Commands cmmd, final AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "execute_res",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String menu, final AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    }
+  ]
+}

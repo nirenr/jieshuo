@@ -1,0 +1,1011 @@
+{
+  "class": "com.androlua.LuaApplication",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "Application",
+  "implements": "LuaContext",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "getInstance",
+      "kind": "method",
+      "return": "LuaApplication",
+      "parameters": "",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAppList",
+      "kind": "method",
+      "return": "void",
+      "parameters": "ArrayList<String> list",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "registerReceiver",
+      "kind": "method",
+      "return": "Intent",
+      "parameters": "@Nullable\nBroadcastReceiver receiver, IntentFilter filter",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "registerReceiver",
+      "kind": "method",
+      "return": "Intent",
+      "parameters": "@Nullable\nBroadcastReceiver receiver, IntentFilter filter, int flags",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "registerReceiver",
+      "kind": "method",
+      "return": "Intent",
+      "parameters": "@Nullable\nBroadcastReceiver receiver, IntentFilter filter, @Nullable\nString broadcastPermission, @Nullable\nHandler scheduler",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "registerReceiver",
+      "kind": "method",
+      "return": "Intent",
+      "parameters": "@Nullable\nBroadcastReceiver receiver, IntentFilter filter, @Nullable\nString broadcastPermission, @Nullable\nHandler scheduler, int flags",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getClassLoaders",
+      "kind": "method",
+      "return": "ArrayList<ClassLoader>",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLibrarys",
+      "kind": "method",
+      "return": "HashMap<String, String>",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getId",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "regGc",
+      "kind": "method",
+      "return": "void",
+      "parameters": "LuaGcable obj",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/storage.md"
+    },
+    {
+      "name": "getDeLuaPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String path",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String path",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/storage.md"
+    },
+    {
+      "name": "getLuaPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String dir, String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/storage.md"
+    },
+    {
+      "name": "getLuaExtPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String path",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/storage.md"
+    },
+    {
+      "name": "getLuaExtPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String dir, String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/storage.md"
+    },
+    {
+      "name": "getWidth",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getHeight",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/storage.md"
+    },
+    {
+      "name": "getLuaExtDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/storage.md"
+    },
+    {
+      "name": "getLibDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getOdexDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getUriForPath",
+      "kind": "method",
+      "return": "Uri",
+      "parameters": "String path",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getUriForFile",
+      "kind": "method",
+      "return": "Uri",
+      "parameters": "File path",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onCreate",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setDebug",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getResources",
+      "kind": "method",
+      "return": "Resources",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFileName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name, String ext",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "clearAllActivity",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "updateAllActivity",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "inJieshuoActivity",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSharedPreferences",
+      "kind": "method",
+      "return": "SharedPreferences",
+      "parameters": "String name, int mode",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSystemService",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "@NonNull\nString name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "init",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "doAsset",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String name, Object... args",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "readAsset",
+      "kind": "method",
+      "return": "byte[]",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/storage.md"
+    },
+    {
+      "name": "getGesturesDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getCmdDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getGesturesDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getGesturePath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String dir, String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getPluginsDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getPluginsDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getPluginsPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String dir, String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getHelpersDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getHelpersDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getHelpersPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String dir, String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNotesDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNotesPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSoundsDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSoundsDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getToolsDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getToolsDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getResourcesDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getResourcesDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLabelsDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLabelsDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "call",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String name, Object[] args",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "callStringFunction",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name, Object... args",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "set",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String name, Object object",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getGlobalData",
+      "kind": "method",
+      "return": "Map",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/storage.md"
+    },
+    {
+      "name": "getSharedData",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String key",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/storage.md"
+    },
+    {
+      "name": "getSharedData",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String key, Object def",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/storage.md"
+    },
+    {
+      "name": "setSharedData",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String key, Object value",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/storage.md"
+    },
+    {
+      "name": "get",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLocalDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/storage.md"
+    },
+    {
+      "name": "getMdDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaExtDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/storage.md"
+    },
+    {
+      "name": "getLuaLpath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaCpath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getContext",
+      "kind": "method",
+      "return": "Context",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaState",
+      "kind": "method",
+      "return": "LuaState",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "doFile",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String path, Object[] arg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "sendMsg",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String msg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "sendError",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String title, Exception msg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkInfo",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isVip",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setVip",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean vip",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isAbc",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkVip",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "final public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getTimerDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getTimerPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getCmdPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String s",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getDownloadDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getDownloadPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNaviDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNaviPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String s",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getHotKeysDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getHotKeysDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getHotKeysPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String dir, String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "clearAndExit",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getAppList",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getAllApp",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getUserName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String s",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getUserId",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String s",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNamesDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNamesPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String path",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getBackupDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "implicit_constructor_not_counted": true,
+  "count": 98,
+  "field_count": 0,
+  "group": "host",
+  "class_reference": "references/androlua/host.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

@@ -1,0 +1,32 @@
+{
+  "class": "com.nirenr.talkman.util.SoundUtil",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 3,
+  "methods": [
+    {
+      "name": "clear",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "clearNameMap",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNameMap",
+      "kind": "method",
+      "return": "HashMap<String, String>",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    }
+  ]
+}

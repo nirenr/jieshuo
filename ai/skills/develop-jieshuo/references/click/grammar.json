@@ -1,0 +1,106 @@
+{
+  "version": "2.1.0",
+  "scope": "static documentation; not executable; exact runtime caveats in Markdown",
+  "outer": "array of candidate strings or nonempty sequential arrays",
+  "sequence_first": [
+    "string",
+    "nonempty candidate table"
+  ],
+  "sequence_later": [
+    "string",
+    "nonempty candidate table",
+    "LuaFunction (not JSON)"
+  ],
+  "prefix_order": [
+    "<",
+    "?"
+  ],
+  "suffix_write_order": [
+    "<repeat",
+    ">attempts",
+    "$milliseconds"
+  ],
+  "default_delay_ms": 1000,
+  "named_function": {
+    "arg_order": [
+      "focus",
+      "index"
+    ],
+    "default_index": -1,
+    "true": "placeholder success",
+    "nil_false_other": "no node",
+    "node": "focus/click unless no-click",
+    "table": "lookup integer key i then candidate table"
+  },
+  "direct_function": {
+    "allowed": "later steps only",
+    "arg_order": [
+      "focus"
+    ],
+    "nil": "advance",
+    "string": "step",
+    "table": "nested candidates",
+    "boolean_number_node": "toString then step"
+  },
+  "callback": [
+    "ok",
+    "buttons",
+    "name",
+    "idx"
+  ],
+  "coordinates": {
+    "1": [
+      "duration"
+    ],
+    "2": [
+      "x",
+      "y"
+    ],
+    "3": [
+      "x",
+      "y",
+      "duration"
+    ],
+    "4": [
+      "x",
+      "y",
+      "count",
+      "condition"
+    ],
+    "5": [
+      "x1",
+      "y1",
+      "x2",
+      "y2",
+      "duration"
+    ],
+    "6": [
+      "x1",
+      "y1",
+      "x2",
+      "y2",
+      "duration",
+      "count"
+    ],
+    "7": [
+      "x1",
+      "y1",
+      "x2",
+      "y2",
+      "duration",
+      "count",
+      "condition"
+    ],
+    "8": [
+      "x1",
+      "y1",
+      "x2",
+      "y2",
+      "r",
+      "g",
+      "b",
+      "tolerance"
+    ]
+  },
+  "warning": "Not a promise of target success. Nested failures may continue. No untrusted input execution. No Android device testing."
+}

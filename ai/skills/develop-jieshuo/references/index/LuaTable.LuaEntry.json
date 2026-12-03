@@ -1,0 +1,56 @@
+{
+  "class": "com.luajava.LuaTable.LuaEntry",
+  "kind": "class",
+  "modifiers": "public static",
+  "extends": "",
+  "implements": "Entry<K, V>",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "getKey",
+      "kind": "method",
+      "return": "K",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getValue",
+      "kind": "method",
+      "return": "V",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setValue",
+      "kind": "method",
+      "return": "V",
+      "parameters": "V value",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaEntry",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "K k, V v",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 4,
+  "field_count": 0,
+  "group": "bridge",
+  "class_reference": "references/api/bridge-details.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

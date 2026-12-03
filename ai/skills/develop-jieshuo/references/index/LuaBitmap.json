@@ -1,0 +1,207 @@
+{
+  "class": "com.androlua.LuaBitmap",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "setCacheTime",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long time",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getCacheTime",
+      "kind": "method",
+      "return": "long",
+      "parameters": "",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkCache",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "LuaContext context, String url",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLocalBitmap",
+      "kind": "method",
+      "return": "Bitmap",
+      "parameters": "String url",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "FileNotFoundException, IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLocalBitmap",
+      "kind": "method",
+      "return": "Bitmap",
+      "parameters": "LuaContext context, String url",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getHttpBitmap",
+      "kind": "method",
+      "return": "Bitmap",
+      "parameters": "String url",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getHttpBitmap",
+      "kind": "method",
+      "return": "Bitmap",
+      "parameters": "LuaContext context, String url",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getAssetBitmap",
+      "kind": "method",
+      "return": "Bitmap",
+      "parameters": "Context context, String name",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getBitmap",
+      "kind": "method",
+      "return": "Bitmap",
+      "parameters": "LuaContext context, String path",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "decodeScale",
+      "kind": "method",
+      "return": "Bitmap",
+      "parameters": "int IMAGE_MAX_SIZE, File fis",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "decodeScale",
+      "kind": "method",
+      "return": "byte[]",
+      "parameters": "int IMAGE_MAX_SIZE, byte[] fis",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "decodeScale",
+      "kind": "method",
+      "return": "byte[]",
+      "parameters": "float ratio, byte[] fis",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "scaleBitmapToMaxSide",
+      "kind": "method",
+      "return": "Bitmap",
+      "parameters": "Bitmap bitmap, float ratio",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "scaleBitmapToMaxSide",
+      "kind": "method",
+      "return": "Bitmap",
+      "parameters": "Bitmap bitmap, int maxSide",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getScaleBitmapToMaxSide",
+      "kind": "method",
+      "return": "float",
+      "parameters": "int originalWidth, int originalHeight, int maxSide",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getImageFromPath",
+      "kind": "method",
+      "return": "Bitmap",
+      "parameters": "String filePath",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getBitmapFromFile",
+      "kind": "method",
+      "return": "Bitmap",
+      "parameters": "File file, int width, int height",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "removeBitmap",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Bitmap obj",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "decodeScale",
+      "kind": "method",
+      "return": "byte[]",
+      "parameters": "int IMAGE_MAX_SIZE, Bitmap b",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "implicit_constructor_not_counted": true,
+  "count": 19,
+  "field_count": 0,
+  "group": "graphics",
+  "class_reference": "references/androlua/graphics.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

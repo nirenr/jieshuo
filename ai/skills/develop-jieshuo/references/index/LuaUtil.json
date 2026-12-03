@@ -1,0 +1,507 @@
+{
+  "class": "com.androlua.LuaUtil",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "captureScreen",
+      "kind": "method",
+      "return": "Bitmap",
+      "parameters": "Context activity",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "readAsset",
+      "kind": "method",
+      "return": "byte[]",
+      "parameters": "Context context, String name",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "readAll",
+      "kind": "method",
+      "return": "byte[]",
+      "parameters": "InputStream input",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "assetsToSD",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Context context, String InFileName, String OutFileName",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "copyFile",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String from, String to",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "copyFile",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "InputStream in, OutputStream out",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "copyDir",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String from, String to",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "copyDir",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "File from, File to",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "rmDir",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "File dir",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "rmDir",
+      "kind": "method",
+      "return": "void",
+      "parameters": "File dir, String ext",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "rmFile",
+      "kind": "method",
+      "return": "void",
+      "parameters": "File dir, String[] ext",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "rmFile",
+      "kind": "method",
+      "return": "void",
+      "parameters": "File dir, String[] ext, boolean all",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "readZip",
+      "kind": "method",
+      "return": "byte[]",
+      "parameters": "String zippath, String filepath",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "readZip",
+      "kind": "method",
+      "return": "byte[]",
+      "parameters": "InputStream zippath, String filepath",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "readZipFile",
+      "kind": "method",
+      "return": "LuaString",
+      "parameters": "String zippath, String filepath",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "readApkFile",
+      "kind": "method",
+      "return": "LuaString",
+      "parameters": "String filepath",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getMD5",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String in",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getMD5",
+      "kind": "method",
+      "return": "String",
+      "parameters": "byte[] buffer",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFileMD5",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String file",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFileMD5",
+      "kind": "method",
+      "return": "String",
+      "parameters": "File file",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFileMD5",
+      "kind": "method",
+      "return": "String",
+      "parameters": "InputStream in",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFileSha1",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String file",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFileSha1",
+      "kind": "method",
+      "return": "String",
+      "parameters": "File file",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFileSha1",
+      "kind": "method",
+      "return": "String",
+      "parameters": "InputStream in",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "unZip",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String SourceDir",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "unZip",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String SourceDir, String extDir",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "unZip",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String SourceDir, String extDir, String fileExt",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "zip",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String sourceFilePath",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "zip",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String sourceFilePath, String zipFilePath",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "unZipBase64",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String source, String extDir",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "zipToBase64",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String sourceFilePath",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "zip",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String[] sourceFilePath, String zipFilePath, String zipFileName",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "zip",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String sourceFilePath, ArrayList<String> fs, String zipFilePath, String zipFileName",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "zip",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String sourceFilePath, String zipFilePath, String zipFileName",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "readAll",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String mPath",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "save",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String path, String text",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "printStackTrace",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String s",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "toString",
+      "kind": "method",
+      "return": "String",
+      "parameters": "JSONArray a",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkStorage",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Activity activity",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkStorage",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "TalkManAccessibilityService activity",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "rename",
+      "kind": "method",
+      "return": "void",
+      "parameters": "File file, File file1",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkStorage2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Context activity",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isAbi64",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getUUID",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getRatio",
+      "kind": "method",
+      "return": "float",
+      "parameters": "",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getScale",
+      "kind": "method",
+      "return": "float",
+      "parameters": "",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFileName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "@NonNull\nContext context, @Nullable\nUri uri",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getMimeType",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String filePath",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "scanFile",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Context context, String filePath",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "implicit_constructor_not_counted": true,
+  "count": 49,
+  "field_count": 0,
+  "group": "files",
+  "class_reference": "references/androlua/files.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

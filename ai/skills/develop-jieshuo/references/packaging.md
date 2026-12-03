@@ -18,4 +18,4 @@ python scripts/project.py pack plugin assets/plugin 读出焦点.ppk
 python scripts/project.py pack tool assets/tool 计数练习.xpk
 python scripts/project.py pack voice assets/voice 复述练习.vpk
 ```
-`check` 检查结构并在存在 luac 时做语法检查；没有 luac 时明确跳过。脚本不执行 Lua、不修改源项目、不自动安装；不支持 gpk。实际导入和运行必须在目标设备测试。
+`check` 检查结构，并优先使用标准 luac 做可移植语法检查；没有 luac 时明确跳过。标准 luac 不认识解说定制的 continue/switch/省略 then 等语法，拒绝输入仅表示可移植检查失败，不能当成解说语法错误。为避免错误打包，此时默认停止；可用 `--checker /path/to/trusted-syntax-checker` 指定接受单文件路径、只解析不执行的可信同源检查器（本包不分发内核/二进制）。脚本不执行项目 Lua、不修改源项目、不自动安装；不支持 gpk。实际导入和运行必须在目标设备测试。Python 3.9+。

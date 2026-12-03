@@ -1,0 +1,106 @@
+{
+  "class": "com.androlua.LuaClient",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "LuaGcable",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaClient",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext context",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaClient",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "start",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String dstName, int dstPort",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "stop",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnReadLineListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "OnReadLineListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "gc",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "write",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String text",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "flush",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "newLine",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 9,
+  "field_count": 0,
+  "group": "network",
+  "class_reference": "references/androlua/network.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

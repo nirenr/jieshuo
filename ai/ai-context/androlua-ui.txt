@@ -1,0 +1,258 @@
+# JIESHUO-DEV-2.1.0 · androlua-ui
+本文档由调用端获取正文后提供给 AI；不是自动加载 URL 的协议。仅使用核对过的 Lua/专用指令；未知方法查分类正文和声明。
+完整导航：https://jieshuo.ltd/ai/llms.txt
+所有示例未 Android 真机验证。
+
+
+===== BEGIN references/androlua/README.md =====
+# 解说内置 AndroLua 类参考（com.androlua）
+
+本手册以本次提供的解说内置版本为准，不直接套用其他 AndroLua / AndroLua+ / FusionApp 版本。资料版本 JIESHUO-DEV-2.1.0，应用发行号未知，Android 真机尚未测试。
+
+## 怎样使用这些类
+
+先核对 [宿主](host.md) 和 [LuaJava](../api/luajava.md)；然后打开本次任务的分类行为说明以及目标类的独立声明索引。完整类名必须准确，避免 `ZipUtil` 等同名类冲突。`require "import"` 后可 `import "com.androlua.LuaEditor"`，或者 `local Editor=luajava.bindClass("com.androlua.LuaEditor")`。这只说明导入方式，不意味着每个类可以构造或每个方法都能正常调用。接口代理与继承见 [桥接细节](../api/bridge-details.md)。
+
+| 手册 | 内容 |
+|---|---|
+| [宿主](host.md) | LuaActivity、LuaActivityX、LuaService、LuaApplication、LuaContext |
+| [界面](ui.md) | LuaDialog、LuaEditor、列表适配器、Fragment、WebView |
+| [图形](graphics.md) | LuaDrawable、LuaAnimation、位图、GIF、相机 |
+| [异步](async.md) | LuaAsyncTask、线程、定时器、Ticker、观察者 |
+| [网络](network.md) | Http、Download、LuaClient、LuaServer |
+| [文件](files.md) | LuaUtil、两套 ZipUtil、文件与资源安全 |
+| [内部类](internal.md) | 类加载、宿主内部入口、桥接辅助类、词法器等不推荐调用的原因 |
+| [类目录](classes.md) | 全部 60 个顶层公开类型及公开成员类型的分类、声明与使用边界 |
+
+## 证据等级
+
+“行为说明”只覆盖正文明确解释的构造、方法、回调及限制；“公开声明索引”列本类直接公开成员及重载、公开字段、父类和接口（字段不发布初值）。后者用于查名和排错，并不代表所有成员可作为稳定 Lua API。不列隐式构造、继承成员、匿名类或非公开成员类型；查继承 API 要打开父类手册。不要直接实例化 Activity/Service/Application、内部 JNI 对象、访问账户/授权或替换运行环境。即使导入成功，仍需在授权的测试环境验证重载和实际行为。
+===== END references/androlua/README.md =====
+
+
+===== BEGIN references/androlua/host.md =====
+# 宿主、上下文和生命周期
+
+`com.nirenr.talkman.TalkManAccessibilityService` 继承 `com.androlua.LuaService`，后者继承 Android AccessibilityService。`service` 在插件/手势/超级语音中指解说实际服务实例；不能 `LuaService()` 或自行启动一个普通 Service 来替代读屏服务。`LuaActivityX` 是 `LuaActivity` 的空派生类，本快照没有额外公开方法；不要凭 X 后缀推断 AndroidX 接口。`Main`、`LuaEditActivity`、`LuaWallpaperService`、`LuaWallpaperSetting` 是宿主入口/组件，默认不作为第三方项目直接构造。
+
+## 业务应使用的已有对象
+
+| 对象/类 | 用法与边界 |
+|---|---|
+| LuaActivity / LuaActivityX | 扩展工具使用已注入的 `activity`，用 Android View、`loadlayout` 构建 UI。入口、页面跳转、结果、生命周期详见 [Activity](../api/activity.md)。继承类的方法通过已有实例调用 |
+| LuaService / TalkManAccessibilityService | 插件用 `service`，包括继承的任务、文件路径及上下文接口与解说自身的焦点/朗读/指令。不能假定工具的 service 总可用 |
+| LuaContext | Java 接口，给需要宿主 LuaState/Context/路径/错误报告的类传现有 `activity` 或 `service`（满足其运行条件）。不是可 new 的 Context |
+| LuaApplication | 进程级应用宿主。不要 new、改变授权、应用全局缓存或其他项目的共享设置；使用项目范围的数据键，优先现有宿主提供的读写 API |
+| LuaGcable | 清理接口，宿主会登记某些任务/对象的 gc；项目仍负责及时停止自己的资源 |
+| LuaResources | 资源包装层，构造及资源 ID 操作有宿主依赖。常规界面优先使用 `activity.getResources()`；不得假定可修改解说自身资源 |
+
+```lua
+-- XPK：Activity 工具入口；不是插件模板。
+require "import"
+import "android.widget.TextView"
+local v=TextView(activity)
+v.setText("本工具使用宿主 Activity")
+activity.setContentView(v)
+```
+
+涉及读屏服务和 Activity 时应独立判断：例如工具需要读屏能力，先判断 service 再使用；插件需要对话框不假定有 activity，按服务窗口权限处理。`this`、`activity`、`service` 的实际含义见 [运行环境](../runtime.md)。退出不关闭解说进程，不调用宿主 onCreate/onDestroy 来模拟生命周期。为每个项目使用独立存储键、文件夹和回调状态；有关异步任务见 [async](async.md)。
+===== END references/androlua/host.md =====
+
+
+===== BEGIN references/androlua/ui.md =====
+# 内置界面、列表、编辑器和对话框
+
+适合 XPK 的 Android UI。先 `require "import"` 并明确导入类；使用宿主 activity，不创建新的 LuaActivity。所有 View 创建、数据刷新放在 UI 线程。示例中的布局 id 与项目隔离，给控件合理标题、文字和读屏标签。
+
+## 1. LuaEditor
+
+`com.androlua.LuaEditor` 构造接收 Android `Context`。它是解说自带代码编辑器，继承 `FreeScrollingTextField`；不等同 Android EditText。
+
+| 调用 | 参数/结果 |
+|---|---|
+| `LuaEditor(activity)` | 构造编辑器 |
+| `setText(CharSequence)` | 设置新的文档内容 |
+| `getText()` | `DocumentProvider`，获取字符串用 `tostring(editor.getText())` |
+| `getSelectedText()` | 当前选中文字 |
+| `insert(index,text)` | 按编辑器文档索引移动光标后粘贴；不是 UTF-8 字节索引 |
+| `setSelection(index)` | 单索引光标；受布局时机影响 |
+| `gotoLine(line)` | 行号从 1 起，超出最大行数被限制；自己检查正整数 |
+| `undo()` / `redo()` | 编辑文档的撤销/重做 |
+| `findNext(keyword)` / `findBack(keyword)` | 字符串查找；未找到返回 false，可能显示提示 |
+| `setWordWrap(bool)` / `setDark(bool)` | 换行和暗色模式 |
+| `addNames(String[])` | 增加识别名称（数组转换需实际验证） |
+| `open(filename)` | 文件打开，可能抛出 IOException，存在编码检测；只打开本项目授权文本 |
+| `save(filename)` / `save()` | 返回 boolean，但路径为 null 时可能直接 true 无写入；检查真实文件，不作为唯一保存证明 |
+
+最小工具示例：[editor-tool](../../examples/editor-tool/main.lua)。不要自动运行编辑器中的字符串；代码编辑/保存和执行是两件事。
+
+## 2. LuaAdapter / LuaMultiAdapter / LuaArrayAdapter
+
+导入 `com.androlua.LuaAdapter`。常用构造 `LuaAdapter(activity, data, rowLayout)`，或 `LuaAdapter(activity,rowLayout)`；rowLayout 为已导入类组成的 Lua 布局表，data 为 1 起连续表、每行以布局 id 为键的 LuaTable。Android adapter 的 position 从 0 起；`getItem(0)` 读取第一行。`add(item)`、`addAll(items)`、`insert(position,item)`、`remove(position)`、`clear()` 修改数据；insert/remove 的 position 按 Java 0 起，内部转为 Lua 1 起。改 data 表后按需 `notifyDataSetChanged()`，勿在后台线程修改。
+
+`LuaMultiAdapter(activity,data,layouts)` 使用布局数组，数据项 `__type` 是从 1 起的整数布局序号（内部转换为 0 起）；缺失/异常回到第一种。不要使用越界或小数。`LuaArrayAdapter(activity, resource[,Object[]])` 的 resource 是 Lua 布局对象，主要将值绑定到单个 TextView/ImageView，而非同样的多 id 行结构。图片字符串可能触发加载；不要用不可信 URL。
+
+`SingleLineAdapter(Context,String[]/List<String>[可选 resource 重载])` 是简单文本适配器，默认 Android 单行布局；`getItem` 对长文本截为最多 5000 个 Java 字符单元；不适合保存/显示完整长文。提供 resource 时要求符合 TextView 行的实现。通用长文本用适当的多行 TextView。
+
+## 3. 可展开列表 LuaExpandableListAdapter / LuaExAdapter
+
+**本快照重要限制：两参数布局简写构造内部先访问空 groupData 的 LuaState，因此不要使用 `LuaExpandableListAdapter(activity,groupLayout,childLayout)` 或对应 LuaExAdapter 简写。** 使用完整 5 参数构造：
+
+```lua
+require "import"
+import "android.widget.ExpandableListView"
+import "android.widget.TextView"
+import "com.androlua.LuaExpandableListAdapter"
+local groups={{title="分类一"},{title="分类二"}}
+local children={{{title="项目甲"},{title="项目乙"}},{{title="项目丙"}}}
+local groupLayout={TextView,id="title",layout_width="match_parent",layout_height="wrap_content"}
+local childLayout={TextView,id="title",layout_width="match_parent",layout_height="wrap_content"}
+local list=ExpandableListView(activity)
+local adapter=LuaExpandableListAdapter(activity,groups,children,groupLayout,childLayout)
+list.setAdapter(adapter)
+activity.setContentView(list)
+```
+
+groups 与 children 必须为非空引用、连续表，children 每组都有一个对应子表。Android group/child position 从 0 起，数据表从 1 起。LuaExAdapter 继承该实现，亦采用完整构造。上述结构经静态核对，仍需真机确认桥接和布局。完整示例见 [expandable-tool](../../examples/expandable-tool/main.lua)。
+
+## 4. LuaDialog
+
+`LuaDialog(Context[,theme])`；在工具优先用 activity。`setTitle(CharSequence)`、`setMessage(CharSequence)`、`setView(View)`、`setItems(List<String> 或 String[])`；列表可取 `getListView()`。`setPositiveButton(text, DialogInterface.OnClickListener)` 等三类 Android 监听器接 `(dialog,which)`；而 `setOnClickListener(LuaDialog.OnClickListener)` 是另一个接口，接 `(LuaDialog,Button)`。不要混淆。具体使用见 [布局和对话框](../api/layout.md)。服务入口显示对话框依赖窗口能力，不能为显示而绕过系统权限。
+
+## 5. Fragment 和 Preference
+
+`LuaFragment` 虽公开 `setLayout(LuaTable)`，但本快照 `loadlayout` 对象未在公开构造/设置方法中初始化；不推荐用它直接创建页面，优先 `activity.setContentView(loadlayout(...))`。
+
+`LuaPreferenceFragment.setPreference(table)` 在 onCreate 前设置：每项首值是 Preference 类，其他 string 键传 Java setter。监听器 `onPreferenceChange(pref,newValue)` 返回 boolean，`onPreferenceClick(pref)` 返回 boolean。它会使用宿主配置/profile 关联的持久化设置，不把它当任意独立项目的安全存储；优先普通 View + 项目独立数据。宿主生命周期方法由 Android 调用，不手动调用来构造。
+
+## 6. LuaWebView
+
+公开类提供 WebView 及若干回调接口，具体构造和监听器看[声明](../index/LuaWebView.md)。该实现包含向页面公开的 Lua 调用/求值桥接，默认不用于加载第三方或不可信内容；不能将 JavaScript 作为解说主入口。若确需 WebView 内容，必须明确用户需求，检查 JS 桥接、TLS、外部导航、权限等安全性；优先 Android 原生控件或经验证的隔离方案。不要把网络页面、语音或用户文本送给任何执行脚本的接口。
+===== END references/androlua/ui.md =====
+
+
+===== BEGIN references/androlua/graphics.md =====
+# 图形、图片、动画及相机
+
+## LuaDrawable 与 LuaAnimation
+
+`LuaDrawable(LuaFunction)` 以自定义 Lua 绘制函数创建 Android Drawable。首次 draw 时回调 `(canvas,paint,drawable)`，若返回 LuaFunction，该返回函数作为后续 `(canvas)` 绘制回调并缓存；若不返回函数，则原回调每次绘制都调用。第一次若返回函数，同次绘制也会调用它。`getPaint()` 返回 Paint；`setAlpha(int)`、`setColorFilter(ColorFilter)` 修改 Paint。保持回调短小，不执行网络、朗读长文、阻塞或修改其他窗口。
+
+```lua
+require "import"
+import "com.androlua.LuaDrawable"
+local d=LuaDrawable(function(canvas,paint,self)
+  paint.setColor(0xFF3B82F6)
+  canvas.drawRect(0,0,120,60,paint)
+end)
+-- d 可以作为自己 Activity 内某个 View 的背景；另提供可读文字。
+```
+
+`LuaAnimation(LuaFunction)` 的 `applyTransformation` 先调用 `(interpolatedTime,transformation)`；未缓存内部函数时又调用 `(interpolatedTime,transformation,self)`，若返回函数再执行它。不要把回调当作每帧只调用一次；动画只能用纯绘制变换、不放带副作用的业务动作。继承 Animation 的时长/启动与 Android 生命周期另核对。
+
+## 位图和 Drawable
+
+| 类 | 调用范围 / 注意事项 |
+|---|---|
+| LuaBitmap | 静态图片加载辅助，重载接受 LuaContext 与路径等；见 [LuaBitmap](../index/LuaBitmap.md)。优先已授权的项目本地资源，注意大图解码内存和网络加载 |
+| LuaBitmapDrawable | `LuaBitmapDrawable(LuaContext,path[,defaultDrawable])`；可设置 scaleType、fillColor、alpha，持有缓存/异步图片；`gc()` 清理。不要传不可信网址或复用已经清理的实例 |
+| NineBitmapDrawable | 路径/Bitmap 或带四个边界参数的构造；资源必须符合九宫格实现要求，先用本地有效图片；不当边界可能抛异常 |
+| LoadingDrawable | `LoadingDrawable(Context)`，有 setColor、setStrokeWidth 等；用于视觉等待反馈，不代表实际任务状态；要另外提供可读状态 |
+| GifDecoder | 输入 byte[]、路径或 InputStream 与 GifAction；继承 Thread，`start()` 后异步解码。`GifAction.parseOk(boolean,frameIndex)` 中 -1 表示结束/失败报告，正值为已读帧数。`getFrameImage(n)`、`getFrame(n)` 的 n 按 0 起索引；`getFrameCount()`、`getDelay(n)`；`free()` 释放，先停止消费帧。不要对超大、不可信 GIF 无限制解码 |
+
+使用图像时提供读屏可用的内容描述或旁边文字。绘制成功不能代替可访问性。
+
+## 相机
+
+`LuaCameraView(Context)` 为旧 Camera + SurfaceView，具备 `takePicture(Camera.PictureCallback)`、预览回调、闪光灯和缩放等接口；依 Surface 生命周期及相机权限。`LuaCameraView2` 是 Fragment（不是 View），有 `newInstance()` 及宿主相机/识别控制，不是普通 Lua 布局类。两者涉及设备权限和隐私：不自动启相机或后台抓取、不绕过权限；若需求是用户明确触发拍照，需按目标 Android 版本、前后台与资源清理实测。声明存在不保证可独立嵌入扩展工具，默认先用已验证的系统相机/解说识别入口。相关完整签名在独立索引。
+===== END references/androlua/graphics.md =====
+
+
+===== BEGIN references/api/bridge-details.md =====
+# 解说 LuaJava：桥接边界、公开类与回调
+
+配合 [LuaJava 基础](luajava.md) 使用。本次为 `com.luajava` 全部公开顶层和公开成员类型建立索引。桥接内部 Java 类声明用于排错与识别，不意味着 Lua 应直接调用 native 方法或创建 LuaState。
+
+## 1. 角色区分
+
+| Java 类 | 用途与 Lua 开发建议 |
+|---|---|
+| LuaState / LuaStateFactory / LuaStack / LuaJavaAPI | 栈、虚拟机、反射和类型转换内部实现。现有宿主已初始化，使用 Lua 层 `luajava` 函数，不自行创建、关闭或操作宿主栈，不调用 JNI 地址入口 |
+| LuaObject / LuaFunction / LuaTable / LuaList / LuaString | Java 对 Lua 值、表、函数、字符串及集合的封装。Lua 中优先用原生 table/function/string，按目标方法声明转换；Java 包装对象与原生表不一定相同 |
+| LuaMetaTable | Java 对象自定义 Lua 元方法接口，只有确有相应对象或接口才使用 |
+| LuaInvocationHandler / LuaMethodInterceptor / LuaAbstractMethodInterceptor | 接口代理与 Java 类增强内部桥接；业务使用 `luajava.createProxy`，不直接构造拦截器 |
+| JavaFunction / LuaException / Console | 宿主注册 Java 函数、错误与控制台。不要替换运行器或吞掉异常 |
+
+## 2. 准确的类和方法
+
+- 显式 `import "com.androlua.LuaDialog"` 或 `local Dialog=luajava.bindClass("com.androlua.LuaDialog")`，类对象按构造参数调用；Java 点调用 `obj.method(arg)`。不要使用 `obj:method(arg)` 额外传 self。
+- 同名类必须用完整限定名；Java 嵌套类/接口使用 `$` 二进制名（声明索引采用点式 Java 源语言全名），例如 `com.androlua.Ticker$OnTickListener`。
+- Java List/array 通常从 0 起，`LuaTable` 原生序列从 1 起；回调中的 position、步骤 # 序号有各自转换规则。查询 `scripts/lookup.py --class com.androlua.LuaActivity` 可定位构造及父类，`--fields LuaBitmapDrawable` 查看公开字段名称，不要修改内部字段。
+- `nil` 对 Java 为 null；不能用于基本类型，多个引用类型重载时可能歧义。尽量传实际 Android/Java 对象，必要时使用 `luajava.bindClass` 与明确构造，避免凭空猜测强制类型函数。`pcall` 只能捕获同步 Lua 错误，不能保证捕获后续回调失败。
+- `luajava.astable(obj[,true])` 适合已知 Java Array/Collection/Map；不要无条件递归转换任意宿主对象，避免循环引用和泄露数据。`tostring(JavaString/CharSequence)` 才用于 Lua 字符串操作，字符索引与 Java UTF-16 不同。
+
+## 3. 接口代理
+
+单方法 Java interface 可使用 Lua 函数或命名表代理；多方法接口优先按实际 Java 方法名写命名表。接口名字大小写、参数顺序与返回类型必须准确。
+
+```lua
+require "import"
+local listener=luajava.createProxy("android.view.View$OnClickListener",{
+  onClick=function(v)
+    v.setContentDescription("已触发")
+  end
+})
+-- 在自己的 Activity 中 button.setOnClickListener(listener)
+```
+
+代理根据方法名找到 Lua 函数并调用，传 Java 实参，不额外传 proxy 或 self；缺少方法时布尔返回 false、数字/原始类型尝试 0、引用类型返回 null。返回 nil 也可能被转换为这些默认值，异常可能经宿主 sendError 报告后给默认值。因此不要把“无异常”当成回调已执行。对于 `onLongClick` 等 boolean 回调明确返回 true/false，避免吞掉用户操作。
+
+线程环境由调用 Java 方法的线程决定，不保证自动切换 UI 线程。耗时工作、跨 LuaState 调用、监听的注销按宿主异步手册处理。回调参数如 Cursor、AccessibilityNodeInfo、Bitmap 的生命期可能仅限当前操作，不在后台长期保留失效对象。
+
+## 4. 安全和证据
+
+不使用桥接反射私有方法、任意动态 Dex、账户授权、系统命令或任意代码执行来补齐缺失功能。Android API、AndroLua 公开声明、解说专有方法要分别标注；无法验证的构造/重载，先提供本机无副作用最小测试，不编造方法名。完整类索引见 [index](../index/README.md)。
+===== END references/api/bridge-details.md =====
+
+
+===== BEGIN examples/editor-tool/main.lua =====
+require "import"
+import "com.androlua.LuaEditor"
+local editor=LuaEditor(activity)
+activity.setTitle("代码编辑练习")
+editor.setText("-- 这里只编辑，不自动执行代码\n")
+editor.setWordWrap(true)
+activity.setContentView(editor)
+===== END examples/editor-tool/main.lua =====
+
+
+===== BEGIN examples/expandable-tool/main.lua =====
+require "import"
+import "android.widget.ExpandableListView"
+import "android.widget.TextView"
+import "com.androlua.LuaExpandableListAdapter"
+local groups={{title="分类一"},{title="分类二"}}
+local children={{{title="项目甲"},{title="项目乙"}},{{title="项目丙"}}}
+local groupLayout={TextView,id="title",layout_width="match_parent",layout_height="wrap_content"}
+local childLayout={TextView,id="title",layout_width="match_parent",layout_height="wrap_content"}
+local view=ExpandableListView(activity)
+activity.setTitle("分类列表练习")
+view.setAdapter(LuaExpandableListAdapter(activity,groups,children,groupLayout,childLayout))
+activity.setContentView(view)
+===== END examples/expandable-tool/main.lua =====
+
+
+===== BEGIN examples/drawable-tool/main.lua =====
+require "import"
+import "android.widget.TextView"
+import "com.androlua.LuaDrawable"
+local view=TextView(activity)
+view.setText("蓝色绘制练习（装饰背景）")
+local d=LuaDrawable(function(canvas,paint,self)
+  paint.setColor(0xFF3B82F6)
+  canvas.drawRect(0,0,120,60,paint)
+end)
+view.setBackground(d)
+activity.setTitle("绘图练习")
+activity.setContentView(view)
+===== END examples/drawable-tool/main.lua =====

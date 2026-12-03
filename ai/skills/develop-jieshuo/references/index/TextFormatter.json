@@ -1,0 +1,111 @@
+{
+  "class": "com.nirenr.talkman.util.TextFormatter",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 13,
+  "methods": [
+    {
+      "name": "getLetterMap",
+      "kind": "method",
+      "return": "Map<String, String>",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSymbolsMap",
+      "kind": "method",
+      "return": "Map<String, String>",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getInstance",
+      "kind": "method",
+      "return": "TextFormatter",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "TextFormatter",
+      "kind": "constructor",
+      "return": "constructor",
+      "parameters": "final TalkManAccessibilityService service",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadLetter",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "formatSymbols",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "formatText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "formatUpperLetter",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String t",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "format",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "format",
+      "kind": "method",
+      "return": "String",
+      "parameters": "int c",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isOk",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "formatWord",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "formatChar",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    }
+  ]
+}

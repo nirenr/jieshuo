@@ -1,0 +1,196 @@
+{
+  "class": "com.androlua.Download",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "getDestinationDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setDestinationDir",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String destinationDir",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "Download",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "Context context",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getUserAgent",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUserAgent",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String userAgent",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getUrl",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUrl",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String url",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getMimeType",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setMimeType",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String mimeType",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getContentLength",
+      "kind": "method",
+      "return": "long",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setContentLength",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long contentLength",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFilePath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setFilePath",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String filename",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setMessage",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String message",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnDownloadCompleteListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "OnDownloadCompleteListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "start",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "start",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String url, String destinationDir, String filename, String message",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "start",
+      "kind": "method",
+      "return": "long",
+      "parameters": "boolean isWifi",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 18,
+  "field_count": 0,
+  "group": "network",
+  "class_reference": "references/androlua/network.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

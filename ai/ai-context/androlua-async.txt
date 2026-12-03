@@ -1,0 +1,143 @@
+# JIESHUO-DEV-2.1.0 · androlua-async
+本文档由调用端获取正文后提供给 AI；不是自动加载 URL 的协议。仅使用核对过的 Lua/专用指令；未知方法查分类正文和声明。
+完整导航：https://jieshuo.ltd/ai/llms.txt
+所有示例未 Android 真机验证。
+
+
+===== BEGIN references/androlua/async.md =====
+# AndroLua 异步、计时与监听
+
+先读 [宿主异步 API](../api/async.md)；优先 `activity.task` / `service.task` 和明确的主线程回调。类索引用于查询构造/重载，不用内部 AsyncTaskX 实现替代宿主约定。不要跨 LuaState 分享节点或直接从工作线程修改 View。
+
+| 类 | 说明 |
+|---|---|
+| LuaAsyncTask | 宿主任務封装；工作函数与完成回调签名按宿主 `task` 重载，取消需要保留自己的任务对象 |
+| LuaRunnable / LuaThread | Lua 线程与独立执行环境，不能假定自动共享原 Lua 全局变量；传简单数据并回到 UI 线程更新 |
+| LuaTimer / LuaTimerTask | 定时任务与任务清理；不要用不可停止的周期任务阻塞主线程 |
+| Ticker | `Ticker()`；`setPeriod(ms)` / `setInterval(ms)`（正毫秒），`setOnTickListener`，`start()`、`stop()`、`setEnabled(bool)`。创建时绑定 Handler，要求有效 Looper；一个实例的内部 Thread 只能 start 一次，停止后重建。停止可能仍有已排队回调，另设 active 标志 |
+| util.AsyncTaskX / TimerX / TimerTaskX | 内部基类与 Java 生命周期；业务默认使用宿主封装，不能直接按 public 生命周期调用 |
+
+## Ticker 示例（工具）
+
+```lua
+require "import"
+import "com.androlua.Ticker"
+local active=true
+local tick=Ticker()
+tick.setPeriod(1000)
+tick.setOnTickListener(luajava.createProxy("com.androlua.Ticker$OnTickListener",{
+  onTick=function()
+    if active then
+      -- 只更新自己的 UI，不阻塞，不循环朗读。
+    end
+  end
+}))
+tick.start()
+function onDestroy()
+  active=false
+  tick.stop()
+end
+```
+
+完整计数器见 [ticker-tool](../../examples/ticker-tool/main.lua)。某些工具可能较早收到退出回调，保留 active 标志及停止入口，复开重新构造。
+
+## 观察者与广播
+
+- `LuaFileObserver(path[,mask])`；`setOnEventListener(listener)`，回调 `onEvent(event,path)`。继承 FileObserver 的 `startWatching()`/`stopWatching()`；path 可能 nil 或相对路径，仅监控自己项目的目录；不要据事件文本访问外部任意路径。回调不应直接更新 UI。
+- `LuaBroadcastReceiver(listener)` 使用真实接口拼写 `com.androlua.LuaBroadcastReceiver$OnReceiveListerer`，方法 `onReceive(context,intent)`。通过已有合法 Context 注册与注销；Android 不同版本动态广播注册限制需核对，默认仅接收本应用明确需要的广播，不接收或处理敏感数据。
+- `LuaContentObserver(LuaContext, uri)` 的 uri 可为 String/Uri；构造即注册监听。`setOnChangeListener` 回调 `(selfChange,uri,cursor)`；宿主查询后会关闭 cursor，回调内只读取已授权的必要数据，不保留 cursor 供异步使用。`gc()` 注销。它不适合作为任意系统数据库访问方式，权限及数据最小化必须遵守。
+
+回调代理方法名和 Java 类型看各类的公开成员接口索引。没有权限/资源时给用户明确反馈并停止自己的任务，不频繁重试或改变全局设置。
+===== END references/androlua/async.md =====
+
+
+===== BEGIN references/api/async.md =====
+# 异步、定时器与线程
+
+`ctx` 代表当前的 `service` 或 `activity`。不同宿主可用方法以运行时和声明索引为准。Android UI 主线程不能用 sleep、无限循环等待网络、OCR 或控件出现。任务开始不等于任务成功。
+
+| 调用（行为核对） | 参数与结果 |
+|---|---|
+| `ctx.task(delay, callback)` | 延时毫秒，在后台等待后回调；返回 LuaAsyncTask；用正延时 |
+| `ctx.task(worker[,callback])` | 后台 Lua 任务，独立 LuaState；callback 接收任务结果 |
+| `ctx.task(worker, update, callback)` | 增加进度回调；进度发出方式需按实际任务环境测试 |
+| `ctx.newTask(...)` | 创建任务对象，不等同已启动，具体重载见索引 |
+| `ctx.thread(worker[,args])` | LuaThread，通常创建并启动；args Java Object[]；新状态 |
+| `ctx.timer(worker,period)` / `ctx.timer(worker,delay,period[,args])` | LuaTimer，单位毫秒，启动周期执行；后台新状态 |
+| `ctx.ticker(callback,period)` | Ticker，由 Handler 分发回调；调用即启动 |
+| `task(worker,...args,callback)` | require import 后的辅助全局，最后函数为完成回调；不假定可捕获 UI 对象 |
+| `task(delay,callback)` | 辅助全局的延时形式 |
+| `service.getHandler()` | Android Handler，用 Runnable 代理 postDelayed/removeCallbacks |
+
+后台函数通过字节码在独立 LuaState 中运行，不能依赖原来闭包的任意 upvalue、View、AccessibilityNodeInfo 或当前全局变量；将纯数据显式传入。回调应处理失败、退出、过期响应，重新检查页面/目标。优先单次 task；周期任务要保存对象并停止，避免泄漏与重复执行。
+
+```lua
+-- service 环境，延时后重新查询焦点
+service.task(500, function()
+  local current = service.getFocusView()
+  if current ~= nil then
+    local text=service.getText(current)
+    if text~=nil and tostring(text)~="" then service.speak(tostring(text)) end
+  end
+end)
+```
+
+```lua
+-- activity 工具环境，退出时取消自己的周期任务
+local ticker
+local count=0
+local function start()
+  if ticker then return end
+  ticker=activity.ticker(function()
+    count=count+1
+    -- 更新本工具的 View（若还在显示）
+  end,1000)
+end
+function onDestroy()
+  if ticker then ticker.stop(); ticker=nil end
+end
+```
+
+`LuaAsyncTask.cancel(true)`（继承的异步任务取消），`LuaTimer.stop()`、`Ticker.stop()`；HTTP 的 HttpTask 有无参 `cancel()`。不同对象不要混用。取消可能不立即中断正在运行的操作，也可能不再回调；超时状态需独立设置。`LuaThread` 生命周期和消息接口见声明索引，不做无上限后台监控。`task/thread/timer` 的路径重载及 worker 全局注入随宿主变化，复杂例子要测试。
+
+自定义 Handler 例：`local r=luajava.createProxy("java.lang.Runnable",{run=function() ... end})`；`handler.postDelayed(r,500)`；必要时 `handler.removeCallbacks(r)`，保存同一代理引用。不得将不可信文字编译为 worker。
+===== END references/api/async.md =====
+
+
+===== BEGIN examples/ticker-tool/main.lua =====
+require "import"
+import "android.widget.TextView"
+import "android.widget.LinearLayout"
+import "android.widget.Button"
+import "com.androlua.Ticker"
+local ids={}
+activity.setContentView(loadlayout({LinearLayout,orientation="vertical",layout_width="match_parent",layout_height="match_parent",
+  {TextView,id="label",text="已计时 0 秒",layout_width="match_parent",layout_height="wrap_content"},
+  {Button,id="stop",text="停止",layout_width="match_parent",layout_height="wrap_content"}},ids))
+activity.setTitle("定时计数练习")
+local active=true
+local n=0
+local tick=Ticker()
+local function stop()
+  if active then
+    active=false
+    tick.stop()
+    ids.label.setText("已停止，计数 "..tostring(n))
+  end
+end
+tick.setPeriod(1000)
+tick.setOnTickListener(luajava.createProxy("com.androlua.Ticker$OnTickListener",{
+  onTick=function()
+    if active then
+      n=n+1
+      ids.label.setText("计数 "..tostring(n))
+      if n>=10 then stop() end
+    end
+  end
+}))
+ids.stop.setOnClickListener(function(v) stop() end)
+function onDestroy()
+  if active then active=false; tick.stop() end
+end
+tick.start()
+===== END examples/ticker-tool/main.lua =====

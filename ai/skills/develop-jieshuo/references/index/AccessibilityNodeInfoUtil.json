@@ -1,0 +1,715 @@
+{
+  "class": "com.nirenr.talkman.util.AccessibilityNodeInfoUtil",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 84,
+  "methods": [
+    {
+      "name": "submit",
+      "kind": "method",
+      "return": "T",
+      "parameters": "Callable<T> block",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "calculateAsync",
+      "kind": "method",
+      "return": "Future<T>",
+      "parameters": "Callable<T> block",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "AccessibilityNodeInfoUtil",
+      "kind": "constructor",
+      "return": "constructor",
+      "parameters": "TalkManAccessibilityService service",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "canScrollBackward",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "canScrollForward",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isVisibleToUser",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "checkAction",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node, AccessibilityNodeInfo.AccessibilityAction action",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isCheckable",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isVisibleInListView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "getSupplementalDescription",
+      "kind": "method",
+      "return": "CharSequence",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNodeTree",
+      "kind": "method",
+      "return": "ArrayList<AccessibilityNodeInfo>",
+      "parameters": "AccessibilityNodeInfo root",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getAllNode",
+      "kind": "method",
+      "return": "ArrayList<AccessibilityNodeInfo>",
+      "parameters": "AccessibilityNodeInfo root",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isListView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isListView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "CharSequence className",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isListView2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isListView3",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isEditView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isSetTextView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isTextView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isScrollView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "refresh",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final AccessibilityNodeInfo node",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "getParent",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "getChild",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo node, int idx",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "getEditText",
+      "kind": "method",
+      "return": "void",
+      "parameters": "HashMap<Integer, Integer> cache, AccessibilityNodeInfo node, ArrayList<AccessibilityNodeInfo> textList",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "findListView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "HashMap<Integer, Integer> cache, AccessibilityNodeInfo node",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "checkParent",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "checkParent",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityEvent event, AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isSeekBar",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "findNodeInfoByText",
+      "kind": "method",
+      "return": "void",
+      "parameters": "List<AccessibilityNodeInfo> ret, AccessibilityNodeInfo node, String keyword, boolean start, boolean end",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "findAccessibilityNodeInfoByText",
+      "kind": "method",
+      "return": "List<AccessibilityNodeInfo>",
+      "parameters": "String keyword",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "findAccessibilityNodeInfoByText",
+      "kind": "method",
+      "return": "List<AccessibilityNodeInfo>",
+      "parameters": "String keyword, boolean all",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "findAccessibilityNodeInfoByText",
+      "kind": "method",
+      "return": "List<AccessibilityNodeInfo>",
+      "parameters": "String name, AccessibilityNodeInfo root",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "findAccessibilityNodeInfoByPinyin",
+      "kind": "method",
+      "return": "List<AccessibilityNodeInfo>",
+      "parameters": "String keyword",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "findAccessibilityNodeInfoByText",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "String name, int i",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "findAccessibilityNodeInfoByText",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "String name, int i, boolean all",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "findAccessibilityNodeInfoByLabel",
+      "kind": "method",
+      "return": "List<AccessibilityNodeInfo>",
+      "parameters": "AccessibilityNodeInfo root, String keyword",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "findAccessibilityNodeInfoByLabel",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo node, String name, int i",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "findAccessibilityNodeInfoById",
+      "kind": "method",
+      "return": "List<AccessibilityNodeInfo>",
+      "parameters": "AccessibilityNodeInfo root, String name",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "findAccessibilityNodeInfoById",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo node, String name, int i",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "findAccessibilityNodeInfoByIndex",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "String name",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "findAccessibilityNodeInfo",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "String name",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "nodeInParent",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source, AccessibilityNodeInfo node",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkClassName",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node, String name",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkClassName",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityEvent node, String name",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkPackageName",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node, String name",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkPackageName",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityEvent node, String name",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getClassName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityEvent node",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "getClassName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "getPackageName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo focusView",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "getPackageName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityEvent event",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "hasChildNodeInfoClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasChildNodeInfoAllClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasChildNodeInfoNoneClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkLetter",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String text",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getEventText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "StringBuilder buf, AccessibilityEvent event",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getEventText2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "StringBuilder buf, AccessibilityEvent event",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getEventAllText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "StringBuilder buf, AccessibilityEvent event",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getEventAllText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityEvent event",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getEventContentDescriptionText",
+      "kind": "method",
+      "return": "CharSequence",
+      "parameters": "AccessibilityEvent event",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasNodeInfoText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasChildNodeInfoText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "HashMap<Integer, Boolean> cache, AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasChildNodeInfoText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasChildNodeInfoText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source, boolean isList",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasChildNodeInfoTextAux",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasChildNodeInfoTextAux",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "HashMap<Integer, Boolean> cache, AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "findCheckView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isListView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityEvent source",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "findListView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isInListView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isGridView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isInScrollView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "getListView2",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getListView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "getListViewItem",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isWebView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityEvent event",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isWebView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isInWebView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isInWebView2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getWebView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getWebScrollView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isClickable",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isImageView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isAccessibilityFocusable",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    }
+  ]
+}

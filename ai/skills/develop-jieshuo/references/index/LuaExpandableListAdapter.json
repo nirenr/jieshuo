@@ -1,0 +1,236 @@
+{
+  "class": "com.androlua.LuaExpandableListAdapter",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "BaseExpandableListAdapter",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaExpandableListAdapter",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext context, LuaTable groupLayout, LuaTable childLayout",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaExpandableListAdapter",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext context, LuaTable<Integer, LuaTable<String, Object>> groupData, LuaTable<Integer, LuaTable<Integer, LuaTable<String, Object>>> childData, LuaTable groupLayout, LuaTable childLayout",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAnimationUtil",
+      "kind": "method",
+      "return": "void",
+      "parameters": "LuaFunction<Animation> animation",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getGroupCount",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getChildrenCount",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int groupPosition",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getGroup",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "int groupPosition",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getChild",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "int groupPosition, int childPosition",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getGroupId",
+      "kind": "method",
+      "return": "long",
+      "parameters": "int groupPosition",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getChildId",
+      "kind": "method",
+      "return": "long",
+      "parameters": "int groupPosition, int childPosition",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasStableIds",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getGroupItem",
+      "kind": "method",
+      "return": "GroupItem",
+      "parameters": "int groupPosition",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getGroupData",
+      "kind": "method",
+      "return": "LuaTable<Integer, LuaTable<String, Object>>",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getChildData",
+      "kind": "method",
+      "return": "LuaTable<Integer, LuaTable<Integer, LuaTable<String, Object>>>",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "add",
+      "kind": "method",
+      "return": "GroupItem",
+      "parameters": "LuaTable<String, Object> groupItem",
+      "static": false,
+      "modifiers": "public",
+      "throws": "Exception",
+      "status": "declaration-only"
+    },
+    {
+      "name": "add",
+      "kind": "method",
+      "return": "GroupItem",
+      "parameters": "LuaTable<String, Object> groupItem, LuaTable<Integer, LuaTable<String, Object>> childItem",
+      "static": false,
+      "modifiers": "public",
+      "throws": "Exception",
+      "status": "declaration-only"
+    },
+    {
+      "name": "insert",
+      "kind": "method",
+      "return": "GroupItem",
+      "parameters": "int position, LuaTable<String, Object> groupItem, LuaTable<Integer, LuaTable<String, Object>> childItem",
+      "static": false,
+      "modifiers": "public",
+      "throws": "Exception",
+      "status": "declaration-only"
+    },
+    {
+      "name": "remove",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "Exception",
+      "status": "declaration-only"
+    },
+    {
+      "name": "clear",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNotifyOnChange",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean notifyOnChange",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getGroupView",
+      "kind": "method",
+      "return": "View",
+      "parameters": "int groupPosition, boolean isExpanded, View convertView, ViewGroup parent",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getChildView",
+      "kind": "method",
+      "return": "View",
+      "parameters": "int groupPosition, int childPosition, boolean isLastChild, View convertView, ViewGroup parent",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isChildSelectable",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int groupPosition, int childPosition",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 22,
+  "field_count": 0,
+  "group": "ui",
+  "class_reference": "references/androlua/ui.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

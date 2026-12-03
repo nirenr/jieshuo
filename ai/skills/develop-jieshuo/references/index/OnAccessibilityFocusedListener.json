@@ -1,0 +1,15 @@
+{
+  "class": "com.nirenr.talkman.OnAccessibilityFocusedListener",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 1,
+  "methods": [
+    {
+      "name": "onAccessibilityFocused",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityEvent event",
+      "static": false,
+      "status": "declaration-only"
+    }
+  ]
+}

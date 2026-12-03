@@ -1,0 +1,76 @@
+{
+  "class": "com.androlua.LuaArrayAdapter",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "ArrayListAdapter",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaArrayAdapter",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext context, LuaObject resource",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaArrayAdapter",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext context, LuaObject resource, Object[] objects",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getDropDownView",
+      "kind": "method",
+      "return": "View",
+      "parameters": "int position, View convertView, ViewGroup parent",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getView",
+      "kind": "method",
+      "return": "View",
+      "parameters": "int position, View convertView, ViewGroup parent",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAnimation",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Animation animation",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getAnimation",
+      "kind": "method",
+      "return": "Animation",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 6,
+  "field_count": 0,
+  "group": "ui",
+  "class_reference": "references/androlua/ui.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

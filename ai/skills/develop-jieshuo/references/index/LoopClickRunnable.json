@@ -1,0 +1,56 @@
+{
+  "class": "com.nirenr.talkman.util.LoopClickRunnable",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 6,
+  "methods": [
+    {
+      "name": "LoopClickRunnable",
+      "kind": "constructor",
+      "return": "constructor",
+      "parameters": "TalkManAccessibilityService service, Handler handler, LuaTable buttons",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "cancelAll",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/click-flow.md"
+    },
+    {
+      "name": "loop",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long delayMillis, int idx",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "run",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "cancel",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "gc",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "class": "com.androlua.NineBitmapDrawable",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "Drawable",
+  "implements": "LuaGcable",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "NineBitmapDrawable",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "String path",
+      "static": false,
+      "modifiers": "public",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "NineBitmapDrawable",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "Bitmap bitmap",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "NineBitmapDrawable",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "Bitmap bitmap, int x1, int y1, int x2, int y2",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "draw",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Canvas canvas",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAlpha",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setColorFilter",
+      "kind": "method",
+      "return": "void",
+      "parameters": "ColorFilter p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getOpacity",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "gc",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 8,
+  "field_count": 0,
+  "group": "graphics",
+  "class_reference": "references/androlua/graphics.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

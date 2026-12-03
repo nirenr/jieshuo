@@ -1,0 +1,713 @@
+# JIESHUO-DEV-2.1.0 · plugin
+本文档由调用端获取正文后提供给 AI；不是自动加载 URL 的协议。仅使用核对过的 Lua/专用指令；未知方法查分类正文和声明。
+完整导航：https://jieshuo.ltd/ai/llms.txt
+所有示例未 Android 真机验证。
+
+
+===== BEGIN SKILL.md =====
+---
+name: develop-jieshuo
+description: 为解说（Jieshuo）Android 读屏开发、修改、调试和打包 Lua 插件、普通指令、手势绑定及功能脚本、独立扩展工具、普通语音指令、超级语音指令；查询解说专有 service 方法、LuaJava、Android 节点与控件、网络和异步接口、内置 com.androlua / com.luajava 类与 service.click(t) 点击引擎。用户要求解说插件、指令、手势、工具、超级语音、ppk、xpk、vpk、gpk 或相关修复时使用。不用于其他自动化平台。
+---
+# 解说开发 Skill 2.1.0
+
+资料标识：JIESHUO-DEV-2.1.0；运行时基线：JIESHUO-LUA-5.3.3（定制扩展）。这两个标识用于核对资料版本，并非软件版本号或访问证明。
+
+## 必须遵守的开发约束
+
+- 解说插件、方案内手势功能、扩展工具、超级语音项目以 **Lua** 为运行入口。普通指令与普通语音指令使用解说专用步骤文本。仅配置手势绑定时不必写代码。
+- 禁止将 JavaScript、TypeScript、Node.js、React、Python、Auto.js、浏览器 DOM 或普通 Android Java 工程替代解说项目入口。Lua 可借助 LuaJava 调用经过核对的 Java/Android 类和方法；调用 Java 不等于交付 Java 工程。辅助检查、打包脚本可用 Python。只有用户明确要求 WebView 内容时才讨论局部 HTML/JS，主入口仍为 Lua。
+- 必须实际读取本次任务所需的运行约定、接口参考、模板正文。如果只能看到 URL、标题或搜索摘要，不能声称加载成功。无法访问时明确说明并请用户上传完整 Skill ZIP 或对应任务文本；不得凭猜测编写解说专用接口。已读取部分支持的独立任务可先做，缺资料的部分列为待核实。
+- 参考手册标记“行为核对”的接口是推荐起点；仅有公开声明的条目只用于候选查询，不是可用 API 白名单。不得仅凭方法名、重载、Android 或 AndroLua 一般经验保证当前解说版本可调用。
+- 处理空节点、无文字、权限、服务未连接、错误重载和异步失败；按实际类型使用 `service`/`activity`，不要假定插件拥有 Activity。Lua 优先使用标准 5.3 写法（显式 then/do）；解说的定制 continue/switch 等语法可用但不能用标准 luac 作为最终判定。Java 方法使用点调用，例如 `service.speak(text)`。Java 集合从 0 起，Lua 表从 1 起，指令 `#1` 另有自己的规则。
+- 仅操作用户明确授权的对象与数据。不扫描、上传无关内容，不读取或修改解说账户、授权、全局设置来绕过限制。不执行网络内容、语音文本、剪贴板文本作为代码；不自动确认支付、删除、发送等重要操作。
+
+## 两项重点能力（必须按需读取）
+
+- 涉及 `service.click(t)`、`postClick`、`loopClick`、指令选择器或自动化多步：先读 [点击引擎导航](references/click/README.md) 及其 table、schedule、selectors、functions、coordinates、lifecycle 中对应篇。外层候选、内层顺序；直接函数不能放首步；命名函数与直接函数的返回规则不同。嵌套失败可能继续，重试和重复不能简单相乘；返回 true 非业务成功。不要只读取 Java 签名。纯字符串数组可先用 `scripts/check_click.py` 检查 JSON 等价结构。
+- 涉及 `com.androlua.*` / `com.androlua.util.*` / `com.luajava.*`：先读 [AndroLua 导航](references/androlua/README.md)、[类目录](references/androlua/classes.md)、对应分类行为说明和类索引；桥接细节见 [bridge-details](references/api/bridge-details.md)。优先已有宿主对象和被核对过的公开构造，区分直接/继承成员、静态/实例、内部类/业务类。`Rhino` 的存在不是允许以 JS 替代 Lua；`LuaExpandableListAdapter` / `LuaExAdapter` 用完整 5 参数构造，`LuaFragment` 的布局初始化有缺口，不推荐。声明不等于可调用保证。
+
+## 工作流程
+
+1. 判定作品类型和运行时。优先选择已存在动作绑定；确认目标版本、入口、对象、文件类型；有不确定信息先用安全的最小方案处理可完成部分。
+2. 按下表打开相应资料及一个真实模板。需要特定 API 时先查 `api-index.json` 和 API 分类参考；声明索引只能确认签名存在。生成前检查参数、返回值、回调、重载和版本条件。未知 API 需要更可靠资料或本机小测试。
+3. 编写完整文件，避免全局状态串用。使用真实控件文字/ID，不伪造目标页面。使用有限重试，回调中重新取得当前节点。对 UI 操作、网络、OCR 等区分“启动”与“完成”；禁止循环阻塞 UI。
+4. 交付作品类型、入口及文件清单、完整内容、实际可生成文件、安装/绑定、参数说明、成功/失败测试步骤。提供适当的辅助反馈，尽量不改变用户已有设置。使用 [打包说明](references/packaging.md) 和 `scripts/project.py` 检查、打包（不是运行脚本）。
+5. 报告验证状态：声明核对、行为核对、语法检查、模拟测试、Android 真机验证分别说明。不得声称模拟等同真机。修复时保留原项目和用户数据，最小修改。
+
+## 按需加载（不要一次读取所有声明索引）
+
+| 任务 | 必读 | 模板 |
+|---|---|---|
+| 所有 Lua 开发 | [运行环境](references/runtime.md)、[LuaJava](references/api/luajava.md)、[Lua 扩展](references/api/lua-extensions.md) | 对应作品模板 |
+| 插件、手势功能 | [service](references/api/service.md)、[节点](references/api/node.md)、[动作与反馈](references/api/actions.md)、[异步](references/api/async.md) | `assets/plugin/main.lua` 或 `assets/gesture/读出焦点.lua` |
+| 普通/普通语音指令 | [专用指令](references/commands.md)、[点击流程](references/api/click-flow.md) | `assets/command/教程问候` |
+| 手势绑定/整套方案 | [手势](references/gestures.md)、[用户手势教程](references/guides/手势.md) | `assets/gesture/读出焦点.lua`（不是 gpk） |
+| 独立工具 | [工具](references/tools.md)、[Activity](references/api/activity.md)、[布局及控件](references/api/layout.md)、[存储](references/api/storage.md) | `assets/tool/main.lua` |
+| 超级语音 | [超级语音](references/voice.md)、[Lua 扩展](references/api/lua-extensions.md)、[动作与反馈](references/api/actions.md) | `assets/voice/main.lua` |
+| 网络/JSON | [HTTP 和 JSON](references/api/http.md)、[异步](references/api/async.md) | `examples/http-preview/main.lua` |
+| OCR/截图 | [识别与截图](references/api/ocr.md) | `examples/ocr-preview/main.lua` |
+| 文件与数据 | [存储](references/api/storage.md)、[Lua 扩展](references/api/lua-extensions.md) | `examples/preferences-tool/main.lua` |
+| 点击引擎进阶 | [完整点击手册](references/click/README.md) 及相关分篇 | `examples/click-functions/main.lua`、`examples/click-branch/main.lua` |
+| AndroLua 内置类 / 界面 | [AndroLua](references/androlua/README.md)、[桥接细节](references/api/bridge-details.md) 与目标类索引 | `examples/expandable-tool/main.lua`、`examples/editor-tool/main.lua` 等 |
+| 查接口/类/重载 | [API 导航](references/api/README.md)、`api-index.json`、[声明索引](references/index/README.md) | `scripts/lookup.py` |
+| 检查/打包 | [打包](references/packaging.md)、[测试与排错](references/testing.md) | `scripts/project.py`、`tests/` |
+
+用户操作说明见 [用户教程目录](references/guides/README.md)。如用户教程和本版开发接口说明存在细节差异，以本版接口说明为开发基线，但实际版本仍需设备验证。
+
+## 必须记住的边界
+- `main.lua` 是插件、工具、超级语音项目入口。PPK、XPK、VPK 的 ZIP 根直接含入口，不得再套一层项目名。普通指令 UTF-8 文本，名称通常不带扩展名。手势功能是方案内 Lua 脚本；整套 GPK 依赖真实导出样例。
+- `node` 是调用时传入的焦点（可能 nil）；`service.getFocusView()` 可能退回根节点，不能当作真正获得目标控件的证明。换页后重新查找。
+- `service.click` 有多种重载，最外层表是候选、内层表是顺序步骤；立即返回 true 不代表全流程成功。回调的 `idx` 不是统一的 1 起始索引。
+- 超级语音使用全局 `cmd`，不是第二个位置参数。命中返回布尔 true，无关 false；正常语音指令按名字匹配。手势脚本回退行为因模式、方案和绑定而异。
+- 工具有 `activity`、`this`、可能可用的 `service`；进入工具后原应用焦点不一定存在。独立工具布局使用 Android View 或 loadlayout，非网页前端。
+- 当前开发资料基于本次提供的源码快照与原教程；应用版本号未确定。已验证范围见 [测试说明](references/testing.md)。不发布原始源码或内部实现全文。
+===== END SKILL.md =====
+
+
+===== BEGIN references/runtime.md =====
+# 解说运行环境、项目入口和生命周期
+
+适用基线：定制 Lua 5.3.3 + LuaJava 桥接；不是浏览器、Auto.js 或 Node.js。软件版本以设备为准。以下为静态行为核对，尚未 Android 真机验证。
+
+## 五类运行环境
+
+| 类型 | 入口 | 初始变量 | 返回/生命周期 |
+|---|---|---|---|
+| 插件 | 项目根 main.lua | service、this（服务对象）；node（调用时节点）；`...` 的首个参数亦为节点 | 返回任意 Lua 值经桥接转换；不要把 true 当作异步完成；项目目录对应的 LuaState 可能复用 |
+| 手势功能 | 方案中的 Lua 文件 | service、this、node；位置参数可收到节点 | 布尔 true 表示已处理；false 可允许后续分支（非所有情景） |
+| 超级语音 | 项目根 main.lua | service、this、node、cmd（识别文本）；`...` 仅收到节点 | 真布尔 true 消费口令；无关返回 false；可能因助手模式、授权或预置口令而不执行 |
+| 扩展工具 | 项目根 main.lua；可选 init.lua | activity、this（Activity）；service（当前解说服务实例，可能 nil）；luajava.luadir、luajava.luapath | 独立页面；支持 onCreate/onStart/onResume/onPause/onStop/onDestroy 等生命周期 |
+| 普通/普通语音指令 | 指令文本 | 通过指令引擎运行，不是用户 Lua 入口 | 普通语音指令按文件名匹配；详见 [指令](commands.md) |
+
+工具创建后通常已切换窗口，不保证 `service.getFocusView()` 仍指向原应用。只有在服务连接有效时才调用服务方法。插件没有 activity，不能直接 `activity.setContentView`；使用服务对话框或独立工具。
+
+## 全局及导入
+
+服务与 Activity 均先打开 Lua 标准库、桥接库并注入宿主对象；`require "import"` 后可使用 `import`、`each`、`enum`、`dump`、`thread`、`task`、`timer`、`loadlayout`、`loadbitmap`、`loadmenu`、`getids`、`printstack`。这些辅助函数不是每个未导入的 LuaState 的默认全局。`print` 是宿主重定向的调试输出，不保证等价于指定的 TTS 朗读。用 `service.speak` 明确朗读。Activity 还提供 `set`、`call` 的线程桥接，详见异步参考。
+
+| 名称 | 含义和限制 |
+|---|---|
+| `node` | 仅在有关节点的入口注入；工具不应假定存在；可能 nil 或失效 |
+| `cmd` | 超级语音识别文本；使用 `local text=tostring(cmd or "")`，不可将其当代码执行 |
+| `service` | 实际服务类型 `com.nirenr.talkman.TalkManAccessibilityService`，继承 `com.androlua.LuaService`；工具中可能 nil |
+| `activity` | `com.androlua.LuaActivity`/其子类，工具中可用 |
+| `this` | 对应当前宿主，后台任务中可能是任务对象，不应一律当 service |
+| `luajava` | Java 类绑定、代理、数组转换等；见 [LuaJava](api/luajava.md) |
+| `luajava.luadir` / `luajava.luapath` | Activity 初始注入的当前项目目录和入口路径；服务脚本初始化没有相同的保证 |
+| `package.path` | 服务脚本的搜索路径包含项目所在目录、其 lua 子目录及 `?/init.lua`，再加宿主路径；Activity 也有其项目搜索路径。模块建议放项目目录，用 require 导入 |
+
+## 缓存与错误
+
+服务按脚本所在目录复用 LuaState。使用 `local` 避免残留的 cmd、node、模块变量或事件句柄。需要跨运行保存数据时使用明确的持久化机制，不依赖 Lua 全局变量永远保留。项目更新后如仍执行旧代码，先停止相关任务并使用解说的全部停止/缓存清理入口再测试。全部停止不保证取消任意第三方线程、HTTP 请求或用户自行安排的 Handler 任务。
+
+`doFile` 等桥接方法的返回会经 LuaJava 转换，某些异常或授权分支可能返回 true 或 nil。不能通过 `if service.plugin(...) then` 断言插件已实际完成。需要执行成功结果时由受控项目约定回调或显式结果。服务方法是否存在、能否桥接、是否具备权限、是否已完成业务是不同的问题。
+
+## 典型项目
+
+- `assets/plugin/main.lua`：焦点文字反馈；可能在无焦点时退回窗口根节点。
+- `assets/gesture/读出焦点.lua`：有文字时处理，无可读内容时 false。
+- `assets/tool/main.lua`：独立计数器，使用 Android 控件。
+- `assets/voice/main.lua`：复述口令，缺参和无关口令分别处理。
+- `examples/`：多步点击回调、中文处理、列表读取、对话框、存储、网络和 OCR。
+
+接口入口见 [API 导航](api/README.md)。
+===== END references/runtime.md =====
+
+
+===== BEGIN references/api/luajava.md =====
+# LuaJava 桥接与 Java/Android 方法
+
+解说使用定制 LuaJava；以下为行为静态核对，不代表每一 Java 类均可访问。允许 Lua 调用宿主和 Android 类的公开方法，受反射、重载、系统版本、权限和类加载影响。
+
+## 导入、创建对象、调用
+
+```lua
+require "import"
+import "android.graphics.Rect"
+local rect = Rect()
+local focus = node or service.getFocusView()
+if focus then
+  focus.getBoundsInScreen(rect)
+  service.speak(tostring(rect.left) .. "," .. tostring(rect.top))
+end
+```
+
+以上是服务入口示例。没有 service 的工具需先判断；不要在独立 Lua 解释器中期待 Android 类可用。也可用 `local Rect=luajava.bindClass("android.graphics.Rect")` 获得类对象。
+
+| 写法 | 作用 |
+|---|---|
+| `require "import"` | 加载导入器及常用全局辅助函数 |
+| `import "android.widget.TextView"` | 导入一个类，通常以短名访问 |
+| `import "android.widget.*"` | 注册包前缀，按需查类 |
+| `import {"android.widget.Button", "android.widget.LinearLayout"}` | 导入多个名字 |
+| `luajava.bindClass("java.util.ArrayList")` | 返回 Java 类对象；用返回值局部化 |
+| `Class(...)` / `luajava.new(Class, ...)` | 通过桥接创建 Java 对象，参数须匹配构造器 |
+| `luajava.newInstance("类全名", ...)` | 按类名构造对象 |
+| `obj.method(arg)` | 桥接绑定的 Java 方法，优先点调用，不要照搬 Lua 的冒号调用 |
+| `obj.property` / `obj.property=value` | 可访问公开字段或尝试 JavaBean getter/setter；不是任意属性均可赋值 |
+| `luajava.instanceof(obj, Class)` | 检查 Java 类型 |
+| `luajava.getContext()` | 当前桥接上下文，不能假设一定 Activity |
+
+默认导入查找包括 `java.lang`、`java.util`、`com.androlua` 和 `com.nirenr.talkman` 等；仍推荐明确写类名，避免同名类冲突。内部类可用 `$` 全名，import 的简写 `_` 会被转换为 `$`；若类本身含下划线须谨慎。`luajava.override`、`loadLib`、`coding`、`clear` 也有注册入口，但不在推荐常用接口范围内，除非已核对具体用法和风险。
+
+## 类型、重载与索引
+
+| Lua 值 | Java 侧 |
+|---|---|
+| `nil` | null（不适用于必需基本类型）；重载可能产生歧义 |
+| `true/false` | boolean/Boolean；不要传字符串 "true" |
+| Lua 字符串 | String，亦可匹配 CharSequence 等可接收 String 的类型 |
+| 整数 / 浮点数 | 桥接按 Java 参数类型转换；同名 int/double 重载需明确实际行为 |
+| table | 可适配 LuaTable、数组、List、Map、接口代理；视目标参数类型而定 |
+| function | 可适配 LuaFunction、LuaObject 或 Java 接口；多方法接口优先命名表 |
+| userdata | Java 实例或 Lua 桥接对象，需目标类型兼容 |
+
+Lua 表从 1 开始；Java List 的 `list.get(0)` 是第一项，`list.size()` 得长度；Java 数组直接索引通常从 0 开始，可先 `luajava.astable(array)` 转成 1 起始的 Lua 表；`#` 对普通 Lua 序列可用，Java 对象优先显式使用 size/length 或转换。`luajava.astable(list)` 转换 Collection；Map 转键值表；第二参数 true 有递归转换分支，复杂对象/循环结构慎用。Java 节点不是 JSON 数据。
+
+```lua
+require "import"
+local list = service.findAccessibilityNodeInfoByText("搜索")
+if list and list.size() > 0 then
+  local first = list.get(0)
+  service.speak(service.getText(first))
+end
+```
+
+数组构造可使用 `luajava.newArray(Class, length)` 与 `luajava.createArray("类全名", table)`（仅确认桥接有入口，复杂多维参数以目标版小测试为准）。更简单的 Java 集合示例：
+
+```lua
+require "import"
+import "java.util.HashMap"
+local headers = HashMap()
+headers.put("Accept", "application/json")
+-- Java Map 已明确类型，减少与其他 Http.get 重载的混淆。
+```
+
+## 回调接口
+
+`luajava.createProxy("java.lang.Runnable", {run=function() ... end})` 建立代理。Java 接口构造简写 `View.OnClickListener{onClick=function(v) ... end}` 也受桥接支持。单方法接口可直接传 Lua function；多方法接口应提供每个方法名及正确参数。代理会根据返回类型转换；未实现方法时可能返回 false/0/null，不等于成功。Lua 错误可能经宿主报告而非抛到外层，调试时要检查回调日志。
+
+```lua
+require "import"
+local listener = luajava.createProxy("java.lang.Runnable", {
+  run = function() service.speak("延时练习") end
+})
+service.getHandler().postDelayed(listener, 500)
+```
+
+主线程回调适合短 UI 更新；耗时网络用 Http 或任务。不能把当前节点长期传进线程后假设仍有效。详见 [异步](async.md)。
+
+## 常用系统对象（平台接口，不是解说扩展）
+
+Android `AccessibilityNodeInfo`（节点）、`Rect`（边界）、`Bundle`（动作参数）、`Intent`（应用/页面）、`View`/`TextView`/`Button`、`JSONObject`/`JSONArray`、`java.io.File`、`java.util.ArrayList/HashMap`。具体 Android 版本和权限以设备为准。不要假设有 `auto.waitFor`、`text(...).findOne()`、`device.width`、`toastLog`、`setInterval`、DOM 等其他平台接口。
+
+进阶及公开桥接类角色见 [bridge-details.md](bridge-details.md)，内置类的具体用法见 [AndroLua](../androlua/README.md)。
+===== END references/api/luajava.md =====
+
+
+===== BEGIN references/api/lua-extensions.md =====
+# 定制 Lua 5.3.3 与扩展标准库
+
+基线为解说随附的 Lua 5.3.3 定制运行时，并含部分 Lua 5.1/5.2 兼容入口。不能简单用标准 Lua 5.4 判定所有扩展语法和库是否支持。下面列举已核对的常用扩展；更多 Java 声明见索引。新功能先用设备的小测试确认。
+
+## Lua 基础与中文文本
+
+用 Lua `local`、`if ... then ... end`、`pcall`、`ipairs`、`pairs`、`string.format` 等；Lua 模式不是 JavaScript 正则，`|` 不是“或”，`%` 是模式转义；纯文本匹配可用 `string.find(text, keyword, 1, true)`。Lua 的 `#text` 与 `string.sub` 按字节；Java String.length 与选择索引通常按 UTF-16；两者都不能直接当作视觉上的字符数。定制 utf8 扩展的部分 API 按码点，部分按字节，不能混用。
+
+| 扩展 | 参数、返回与限制 |
+|---|---|
+| `utf8.len(s[,i[,j]])` | 长度；可选区间按字节位置，推荐只传 s；不代表字形簇数量 |
+| `utf8.sub(s,i[,j])` | 按 Unicode 码点起止位置截取，含末位，支持负索引 |
+| `utf8.reverse(s)` | 按码点反转，可能拆开组合字符/Emoji 序列 |
+| `utf8.lower/upper/title/fold(s)` | Unicode 大小写转换，传数字可返回转换码点 |
+| `utf8.byte(s[,i[,j]])` | 按码点位置返回一个或多个码点值 |
+| `utf8.codepoint(s[,i[,j]])` | 区间使用字节位置，避免与 utf8.byte 混用 |
+| `utf8.char(...)` | 将码点值转换为 UTF-8 字符串 |
+| `utf8.insert(s, pos, text)` / `utf8.insert(s,text)` | 在码点索引对应位置插入或追加 |
+| `utf8.remove(s,i[,j])` | 删除码点区间，省略 j 时为直到末尾；不是默认只删一字 |
+| `utf8.find(s,pattern[,init[,plain]])` / `utf8.match(...)` | 定制 Unicode 模式操作，位置以该扩展语义为准；复杂用法先测 |
+| `utf8.gmatch(s,pattern)` / `utf8.gsub(s,pattern,repl[,n])` | 迭代或替换 Unicode 匹配；Lua 模式而非通用正则 |
+| `utf8.codes(s)` / `utf8.offset(s,n[,i])` | 码点迭代/字节偏移；不要把返回字节索引用于 Android 文本选区 |
+
+扩展还提供 `utf8.escape`、`charpos`、`next`、`width`、`widthindex`、`ncasecmp`；此处仅记录名称，复杂参数先补充可靠参考。定制字符串库也有 `string.gfind`，不要把它等同于所有 Lua 实现的旧 gfind。
+
+```lua
+local text = "解说开发"
+local n = utf8.len(text)
+local first = utf8.sub(text, 1, 2)
+-- n == 4，first == "解说"
+service.speak(first .. "，共" .. tostring(n) .. "个码点")
+```
+
+## table 扩展
+
+| 扩展 | 含义 |
+|---|---|
+| `table.size(t)` | 统计实际键值对数量，和序列长度 `#t` 不同 |
+| `table.clear(t)` | 原地清空键值对，不返回新表 |
+| `table.find(t,value[,key])` | 使用原始值比较，从指定遍历键继续找；返回匹配键或 nil，顺序不是稳定排序 |
+| `table.gfind(t,value[,key])` | 返回迭代器，逐次产生匹配键 |
+| `table.clone(t)` | 定制递归复制表值，保持元表引用关系；不是通用 Java 对象深拷贝 |
+| `table.const(t)` | 定制常量表入口；若需修改请不要对业务可变表使用，具体保护行为按设备核对 |
+
+还有兼容入口 `table.foreach`、`table.foreachi`、`table.maxn`、全局 `unpack`、`loadstring` 等；优先 Lua 5.3 通用写法 `table.unpack` 与显式循环。不要动态执行不可信字符串。
+
+## io 扩展（文件权限仍由 Android 决定）
+
+| 扩展 | 参数与返回 |
+|---|---|
+| `io.readall(path)` | 整文件文本；打开失败时 nil、错误、错误码；大文件不宜一次读取 |
+| `io.saveall(path, text, ...)` | 覆盖写入，关闭文件结果；不是追加，不自动创建父目录 |
+| `io.info(path)` | 文件状态表：size（字节）、atime/ctime/mtime（秒）、mode（文件类型位）；失败 nil 及错误信息 |
+| `io.isdir(path)` | 布尔是否目录；不存在时返回 nil 及错误，而不是简单 false |
+| `io.mkdir(path[,mode])` | 创建单级目录；权限 mode 建议显式给八进制语义对应的十进制数，如 448（0700）；父目录需存在。不要扩大访问权限 |
+| `io.ls(path)` | 返回目录名称的 Lua 表，可能包含 . 和 ..；顺序不保证 |
+| `io.dir(path)` | 目录迭代器；长时间持有需注意释放 |
+
+文件读写优先 `io.open` + 检查 + close。扩展表已在本次 Linux 定制内核构建中对部分行为做断言测试，Android 读写权限没有验证。详见 [存储](storage.md) 与 `tests/native_extensions.lua`。
+
+## import 辅助全局
+
+`require "import"` 后：`each(collection)`（Java iterator）、`enum(enumeration)`、`dump(value)`（格式化调试，不用于序列化敏感信息）、`getids()`（布局 ID 表）、`printstack()`、`loadlayout`、`loadmenu`、`loadbitmap`、`task`、`thread`、`timer`。后台任务函数为新 LuaState，不能依赖闭包捕获 UI 控件。见 [LuaJava](luajava.md) / [异步](async.md) / [布局](layout.md)。
+
+## 定制语法（不是 JavaScript）
+
+本次使用同源定制内核在 Linux 编译并实际运行断言，确认下列语法成立。正常交付优先用显式 `then`、`do`、标准 `and/or/not/~=` 和普通 `function`；仅用户要求或已有项目使用扩展时保留它们。标准 luac 无法解析扩展，不能据此判定解说脚本错误。
+
+```lua
+if true
+  print("允许省略 then")
+end
+for i=1,5 do
+  if i==3 then continue end
+  print(i)
+end
+local value=2
+switch value do
+case 1 then print("一")
+case 2,3 then print("二或三")
+default print("其他")
+end
+local twice=lambda(x):x*2
+assert(twice(3)==6)
+assert(2 != 3 && !false || false)
+```
+
+解析器还有其他扩展关键字（如 `when`、`defer`），本版不对未做断言的写法提供保证。`tests/native_extensions.lua` 可用于目标定制运行时的纯 Lua 兼容性检查；其中临时文件读写需要可写临时目录，在手机上需由用户选定合适路径。避免将测试当作实际业务入口。
+===== END references/api/lua-extensions.md =====
+
+
+===== BEGIN references/api/service.md =====
+# 解说 service API：焦点、文本、应用、状态
+
+`service` 为 `com.nirenr.talkman.TalkManAccessibilityService`，继承 `com.androlua.LuaService`，并继承 Android AccessibilityService。以下为静态行为核对的常用调用。服务入口可用；独立工具中必须先检查 `service ~= nil`。Java 返回 null 通常变为 nil；void 没有可依赖的 Lua 返回值。
+
+## 焦点、窗口与页面读取
+
+| 调用 | 返回 | 说明 |
+|---|---|---|
+| `service.getFocusView()` | 节点或 nil | 解说当前焦点；可能刷新缓存、退回根节点，甚至调整失效编辑模式。不是严格的目标存在判断 |
+| `service.findFocusView()` | 节点或 nil | 尝试系统无障碍焦点或缓存，再回退根节点 |
+| `service.findFocusView(def)` | 节点或 def | 尝试系统无障碍焦点，失败用传入默认节点 |
+| `service.getRootInActiveWindow()` | 节点或 nil | 活动窗口根，异常时可能返回当前焦点所在窗口根 |
+| `service.getRootInActiveWindow(node)` | 节点或 nil | 优先活动窗口；目标节点在其他窗口时尝试向上找其根 |
+| `service.getRootNode(node)` | 节点或 nil | 尝试节点所在窗口的根；异常时有限向上回溯 |
+| `service.getRootNodeInfo()` | 节点或 nil | 可能使用缓存根；需要最新页面时优先重新查活动窗口 |
+| `service.getNodeTree()` | Java ArrayList<AccessibilityNodeInfo> | 当前活动窗口节点树的收集结果，不保证所有屏幕像素/虚拟内容可访问 |
+| `service.getText(node)` | String | 解说处理过的文本，可含子节点、标签、缓存及 ID 回退；nil 节点返回空字符串。并非原始 EditText 内容 |
+| `service.getNodeInfoText(node)` | String 或 nil | 处理后的单节点文字；受内容/图像/节点类型过滤影响 |
+| `service.getRawNodeInfoText(node)` | String 或 nil | 优先描述，描述空或可编辑时优先原文本；不是所有节点的纯 getText |
+| `service.getRawNodeInfoText3(node)` | String | 描述优先，其次文本，无则空；实现直接解引用，须确保 node 非 nil |
+| `service.getNodeInfoLabel(node)` | String | 自定义标签或 ID 派生文字，不等于实际界面标签 |
+| `service.getAllText(minLength)` | String | 采集当前页面文字，过滤内容黑名单，逐项长度严格大于 minLength（Java 字符长度），以逗号和换行追加 |
+| `service.getAllTextList()` | Java ArrayList<String> | 页面采集列表，不能假设对应整篇可见文章 |
+| `service.getAllTextList(focus)` | Java ArrayList<String> | 按给定焦点相关扫描，须传非 nil 节点；不等于按任意子树读取 |
+| `service.getAllTextSplitList(node)` | Java ArrayList<String> | 按节点相关拆分文字列表，用于分段浏览 |
+| `service.getWebAllText(minLength)` | String | 网页相关文字采集并过滤，按换行分隔 |
+| `service.getWebAllTextList()` | Java ArrayList<String> | 网页文字列表，当前页面必须暴露相应节点 |
+| `service.getEditText()` | 节点或 nil | 查找当前可编辑节点；可能改变焦点。不能默认是用户期望的输入框 |
+| `service.getAllEditTextList()` / `getAllEditTextList(node)` | Java ArrayList<AccessibilityNodeInfo> | 搜集输入框，后者从指定节点范围；应通过标签/ID 校验具体目标 |
+
+**严格焦点读取**：若任务只允许对真正无障碍焦点操作，优先检查注入节点并验证 `isAccessibilityFocused()`；对根节点回退不执行高影响动作。获取页面所有文字是读取当前可访问内容，不要自动上传给外部 AI。示例见 `examples/focus-strict/main.lua`、`examples/page-preview/main.lua`。
+
+## 应用和环境
+
+| 调用 | 返回 | 说明 |
+|---|---|---|
+| `service.getAppName()` / `getAppName(node)` | String | 当前焦点或指定节点所在应用的显示名，未知为空 |
+| `service.getAppName(packageName)` | String | 由包名解析显示名；不存在为空 |
+| `service.getPackageName(node)` | String | 获取节点包名，异常/空节点需防护；与 Android Context 无参 getPackageName 区分 |
+| `service.getAllAppList()` | Java ArrayList<String> | 解说记录的应用名称列表；应用缓存可能尚未准备好 |
+| `service.startApp(name)` / `startApp2(name)` | boolean | 尝试按显示名（拼音映射）或包名启动，2 版减少部分失败提示；true 只表示发起启动 |
+| `service.getWidth()` / `getHeight()` | int | 服务宿主宽高，坐标边界受布局/系统栏影响 |
+| `service.getDisplayWidth()` / `getDisplayHeight()` | int | 显示宽高，用于比例坐标转换 |
+| `service.isLandscape()` | boolean | 横屏判断；布局变化后重新读取 |
+| `service.getHandler()` | Handler | 宿主处理器，延时 Runnable 见 [异步](async.md) |
+| `service.getGestureId()` / `getGestureId2()` | int | 当前手势状态相关编号；不要自行推断编号映射 |
+| `service.getGesturePackage()` | String | 当前手势包相关状态，具体情境需实际方案验证 |
+| `service.toPinyin(text)` | String | 以解说的拼音转换实现处理文本；多音字不保证唯一 |
+| `service.openUrl(url)` | void | 启动外部 URL 处理；只接受用户确认的安全 HTTPS URL，不当网络请求接口 |
+
+## 读屏状态与导航
+
+| 调用 | 返回 | 说明 |
+|---|---|---|
+| `service.isEnabled()` | boolean | 解说内部启用状态，不等于 Android 所有权限都存在 |
+| `service.isAutoRead()` / `isAutoReadEnabled()` | boolean | 自动朗读状态与可用设置分别判断 |
+| `service.isEditMode()` / `isCharMode()` / `isSelectionMode()` | boolean | 编辑、逐字、选取状态；不能用其中一项替代另一项 |
+| `service.isScreenOn()` | boolean | 屏幕是否处于开启状态 |
+| `service.isSpeaking()` | boolean | TTS 当前说话状态，不能作为某条任务完成的唯一条件 |
+| `service.isSpeeching()` / `isSpeaking2()` | boolean | 宿主内部朗读状态的不同判断；不要混用作精确队列完成事件 |
+| `service.toNext()` / `toPrevious()` | boolean | 解说顺序焦点移动；包含读屏列表/网页规则 |
+| `service.toNext(node,child)` / `toPrevious(node,child)` | boolean | 从给定节点按子节点策略导航；不能猜测 child 对复杂布局的全部影响 |
+| `service.toNextChar()` / `toPreviousChar()` | boolean | 向后/向前移动文字字符，受当前文本模式影响 |
+| `service.toNextWord()` / `toPreviousWord()` | boolean | 移动词 |
+| `service.toNextLine()` / `toPreviousLine()` | boolean | 移动行 |
+| `service.toNextParagraph()` / `toPreviousParagraph()` | boolean | 移动段 |
+| `service.toNextRow()` / `toPreviousRow()` | boolean | 宿主按行/条目的移动动作，非任意字符串索引 |
+| `service.toTextStart()` / `toTextEnd()` | boolean | 当前文字范围开始/末尾 |
+| `service.toNextPage()` / `toPreviousPage()` | boolean | 解说下一/上一页动作 |
+| `service.toBack()` / `toHome()` / `toRecents()` / `toNotifications()` | void | 系统/读屏导航动作，状态变化后重新取节点；非所有情景等同于系统原生返回 |
+
+更多节点属性与查找见 [node.md](node.md)，操作与语音见 [actions.md](actions.md)。设置开关类的公开方法在声明索引中仅用于检索，不推荐插件任意改动；需要更改具体设置时先明确用户授权、原状态和恢复策略。
+===== END references/api/service.md =====
+
+
+===== BEGIN references/api/node.md =====
+# 节点查找、选择器、遍历和 Android 节点 API
+
+节点类型：`android.view.accessibility.AccessibilityNodeInfo`。解说 service 的查找不是浏览器 DOM、Auto.js selector 或 UIAutomator。Android 节点标准 API 仅作使用指导，系统版本/权限以设备为准。
+
+## 解说查找接口（行为核对）
+
+| 调用 | 返回与注意 |
+|---|---|
+| `service.findAccessibilityNodeInfo("搜索#1")` | 单节点或 nil。解说选择器支持文字、首尾 `*`、候选 `|`、`#序号`、`@应用限定`、`@包名:id/控件`、`$子节点路径` 等。未指定序号通常最后一项 |
+| `service.findAccessibilityNodeInfoByText("搜索")` | Java List<节点>，可能空。支持解说文本匹配语法，不是 Android 自带的简单包含查询 |
+| `service.findAccessibilityNodeInfoByText("搜索",0)` | 第一项节点或 nil，Java 参数 i 从 0 开始；-1 为最后项；不能把 `#1` 的序号直接当此参数 |
+| `service.findAccessibilityNodeInfoById("com.example:id/search")` | 当前根节点中的 Java List<节点>；必须是真实 ID，不能根据文字推测 |
+| `service.findAccessibilityNodeInfoByPinyin("sousuo")` | Java List<节点>，拼音相关查找；按实际页面和拼音结果验证 |
+| `service.check("可编辑",node)` | 布尔值，按解说的当前节点条件判断；类型名称使用设备语言的真实内置值 |
+| `service.checkParent(node)` | 尝试寻找可执行父级的节点，可能与原节点不同；操作前确认目标范围 |
+| `service.isEditable(node)` / `isEditView(node)` | 解说的可编辑节点判定（不一定只看 Android isEditable） |
+| `service.isListView(node)` / `isInListView(node)` | 节点是列表 / 位于列表内 |
+| `service.isScrollView(node)` / `isInScrollView(node)` | 节点可滚动类别 / 位于滚动容器内 |
+| `service.isInWebView(node)` | 是否处于网页节点相关范围 |
+| `service.findListView(node)` / `getListView(node)` / `getListViewItem(node)` | 尝试取列表或条目；结果可能 nil，需区分列表与条目 |
+| `service.isClickable(node)` | 解说自身的可点击判定，可能包含与普通 node.isClickable 不同的规则 |
+| `service.isAccessibilityFocusable(node)` | 解说可无障碍聚焦判断，结果不等于已经聚焦 |
+| `service.isSeekBar(node)` | 进度条类别判断 |
+| `service.getCustomActions(node)` | API 21+ 读取有 label 的 AccessibilityAction 列表，可能为空；不能直接猜动作 ID |
+| `service.accessibilityFocus(node)` / `setAccessibilityFocus(node)` | boolean，尝试改变无障碍焦点，后者有宿主状态副作用；与输入焦点不同 |
+| `service.clearAccessibilityFocus(node)` | boolean，尝试清除无障碍焦点 |
+
+**注意选择器存在副作用**：`findAccessibilityNodeInfo` 不是纯查询。以 `%` 或 `>` 开头的字符串可以执行内置动作/打开应用并返回内部占位节点；ByText 也解析 `%`、`&` 条件等。不要把外部输入、语音、网页或任意用户文本直接拼入选择器。读取未知正文时使用节点 `getText()`/`getContentDescription()` 后做 `string.find(...,1,true)` 的纯文本比较。纯查询不要使用功能前缀。
+
+## 节点标准方法（Android 平台）
+
+| 方法 | 返回/用法 |
+|---|---|
+| `n.getText()` / `n.getContentDescription()` | CharSequence 或 nil，转字符串前判断；输入框实际文字优先 raw getText |
+| `n.getClassName()` / `n.getPackageName()` | CharSequence 或 nil |
+| `n.getViewIdResourceName()` | API 18+，可能 nil，需系统/服务报告 view ID |
+| `n.getParent()` | 父节点或 nil |
+| `n.getChildCount()` / `n.getChild(i)` | 子节点数、0 起始子节点或 nil |
+| `n.isVisibleToUser()` / `isEnabled()` | 可见/启用状态，非点击结果证明 |
+| `n.isClickable()` / `isLongClickable()` / `isScrollable()` | 节点声明的行为能力 |
+| `n.isCheckable()` / `isChecked()` / `isSelected()` | 是否可勾选、是否勾选、是否 selected（不同概念） |
+| `n.isEditable()` / `isFocused()` / `isAccessibilityFocused()` | 可编辑、输入焦点、无障碍焦点 |
+| `n.getTextSelectionStart()` / `getTextSelectionEnd()` | UTF-16 选区偏移，可为 -1 |
+| `n.getBoundsInScreen(rect)` | 填充 android.graphics.Rect，无有用返回值；计算坐标前校验区域非空 |
+| `n.getActionList()` / `n.performAction(actionId[,bundle])` | API 21+ 列表与动作执行；返回 boolean 是动作结果，不证明后续页面状态 |
+| `n.refresh()` | 尝试刷新节点，失败后应重新查找，不继续持有旧节点 |
+
+```lua
+require "import"
+import "android.view.accessibility.AccessibilityNodeInfo"
+local target = service.findAccessibilityNodeInfoByText("搜索", 0)
+if target and target.isVisibleToUser() and target.isEnabled() then
+  local ok = target.performAction(AccessibilityNodeInfo.ACTION_ACCESSIBILITY_FOCUS)
+  if not ok then service.speak("无法定位目标") end
+else
+  service.speak("当前页面没有目标")
+end
+```
+
+节点的 `ACTION_CLICK`、`ACTION_FOCUS`、`ACTION_ACCESSIBILITY_FOCUS`、`ACTION_SCROLL_FORWARD`、`ACTION_SCROLL_BACKWARD`、`ACTION_SET_TEXT` 等常量通过导入的类引用，不要硬编码未核对的数字。自定义动作通过 `getCustomActions(node)` 取 label/id，由用户选择后再调用，不能猜测 app 私有动作。Android API 和系统版本要求需设备核对。
+
+## 有限遍历和 Java 集合
+
+```lua
+local root = service.getRootInActiveWindow()
+local count = 0
+local function visit(n, depth)
+  if not n or depth > 8 or count >= 100 then return end
+  count = count + 1
+  -- 仅处理需要的节点字段；不要默认输出完整隐私内容。
+  for i = 0, n.getChildCount() - 1 do
+    if count >= 100 then break end
+    visit(n.getChild(i), depth + 1)
+  end
+end
+visit(root, 0)
+service.speak("检查了" .. count .. "个节点")
+```
+
+查找返回 Java List 时用 `list.size()` 与 `list.get(i)`（0 起），或 `luajava.astable(list)` 转成 Lua 表后使用 `ipairs`。页面变化、滚动或延时后重新取节点，不无限扫描、不缓存整个树、不在后台线程随意调用 UI 动作。应用的安全窗口、无障碍暴露范围和系统权限限制无法通过此 API 保证绕过。
+
+## 辅助类与区别
+
+`com.nirenr.talkman.util.AccessibilityNodeInfoUtil` 包含静态判断/安全节点访问及实例查找方法；优先使用 service 已公开包装的方法。索引提供 `getParent(node)`、`getChild(node,i)`、`isEditView`、`checkClassName` 等签名候选，实例方法需要正确宿主实例；不要任意 new 内部工具或使用占位节点。完整声明见 [索引](../index/README.md)。
+
+更完整的选择器、条件、副作用和 `@/#` 解析顺序见 [点击选择器](../click/selectors.md)；查询带 `%` 或 `>` 可能执行动作，不能当作纯查询或拼入不可信文字。
+===== END references/api/node.md =====
+
+
+===== BEGIN references/api/actions.md =====
+# 点击、手势注入、输入、复制、语音和解说功能调用
+
+所有操作仅在用户指定页面/节点执行。UI 行为不能保证由返回 true 推导业务完成；对输入、点击等操作先验证目标、再检查页面状态。
+
+## 点击、滑动和焦点
+
+| 调用 | 返回 | 说明 |
+|---|---|---|
+| `service.click(node)` | boolean | 先尝试定位焦点，再按节点中心模拟点击（Android 7+ 且服务支持），否则尝试 ACTION_CLICK；与纯节点动作不同 |
+| `service.toClick(node)` | boolean | 设置无障碍焦点并执行节点 ACTION_CLICK；可能朗读焦点 |
+| `service.tap(node)` | boolean | 尝试节点中心的坐标手势，需要有效屏幕范围和 Android 7+ 手势能力 |
+| `service.click2(node)` | void | 先检查父节点再尝试 click；无布尔成功返回 |
+| `service.toClick6(node)` | void | 尝试可操作父级/单个子节点/原节点等；可能选中不同层级，不能当精确点击 |
+| `service.longClick(node)` / `longClick(x,y)` | boolean | 节点中心长按或坐标长按；权限和版本限制 |
+| `service.click(intX,intY)` | boolean | 像素点击，API 24+ 且手势能力可用 |
+| `service.click(doubleX,doubleY)` | void | 双精度重载；两数均不大于 1 时按显示宽高比例转像素，否则转整数；应限制输入范围 0..1 或有效像素，不能依赖返回 true |
+| `service.press(intX,intY,ms)` | boolean | 指定像素按住指定毫秒 |
+| `service.press(doubleX,doubleY,ms)` | void | 比例/像素的双精度重载，同上 |
+| `service.press(node,ms)` | boolean | 当前节点相关长按，检查节点及范围 |
+| `service.swipe(x1,y1,x2,y2,ms)` | boolean | 整数重载为像素；double 重载四个值均 <=1 时按屏幕比例换算；实际注入需 Android 7+ |
+| `service.swipe2(x1,y1,x2,y2,ms)` | boolean | 另一滑动实现，有整数和 double 重载；没有需求时优先 swipe |
+| `service.scrollForward(node)` / `scrollBackward(node)` | boolean | 解说滚动动作，受节点及列表模式影响 |
+| `service.scrollForward(node,listener)` / `scrollBackward(node,listener)` | boolean | 带 `OnScrolledListener.onScrolled(node) -> boolean` 的重载；全局监听/失败和异步边界需设备验证 |
+| `service.click(LuaTable[,callback])` | boolean | 自动化按钮表执行器，不是简单坐标点击，见 [click-flow](click-flow.md) |
+
+整数/浮点桥接重载可能出现歧义；优先节点操作，坐标需要按屏幕布局检查。用户希望“一次点击”时不要无限重试或连续发送多次点击。`node.performAction` 与 `service.click(node)` 的行为不同，按需求选择。
+
+## 编辑、选取、剪贴板
+
+| 调用 | 返回与注意 |
+|---|---|
+| `service.setText(node,text)` | boolean，尝试设置整个编辑框内容（会替换）。可能先改变焦点；需确认 node 的编辑属性及用户授权 |
+| `service.setText(text)` | boolean，先查找编辑框再替换；存在多输入框时优先指定节点版本 |
+| `service.insert(node,text)` / `insertText(node,text)` | boolean，尝试在选区结束位置插入或走粘贴分支。**存在已经设置文字但最终返回 false 的路径**，不能简单根据 false 重试，否则可能重复插入 |
+| `service.paste(node,text)` | boolean，写入剪贴板并尝试粘贴；非编辑节点可能回退其他编辑框，不应把它用于未确认目标 |
+| `service.paste(node)` / `paste()` | boolean，按当前剪贴板粘贴到指定/自动查找编辑框 |
+| `service.paste(text)` | boolean，查找编辑框后粘贴指定文字；注意重载，不传 nil 作单参 |
+| `service.clear(node)` | boolean，清空输入框；可能回退其他编辑框，必须用户明确要求，不作为普通初始化 |
+| `service.getSelectionText()` | String，解说当前选区文本，不一定与其他应用原始系统选区一致 |
+| `service.getSelectionStart()` / `getSelectionEnd()` | int，解说选区内部偏移，按 Java 字符索引语义处理 |
+| `service.setSelection(node,index)` | void，改变解说选区状态并尝试 Android ACTION_SET_SELECTION；index 为 Java/UTF-16 偏移，不直接使用 Lua 字节长度 |
+| `service.copy(text)` / `copy()` | boolean，复制明确文本或当前选区/焦点，更新系统剪贴板及解说历史，并可能结束选取模式 |
+| `service.appendCopy(text)` / `appendCopy()` | boolean，追加到剪贴板/历史；影响原剪贴板内容 |
+| `service.getClipboardList()` | Java ArrayList<String>，解说剪贴板历史，不是当前剪贴板单个文本；只在用户明确要求时读取必要部分 |
+| `service.addFavorites(text)` / `getFavoritesList()` | boolean / Java ArrayList<String>，收藏及读取收藏历史；不要未经同意写入或外传 |
+
+`service.copy` 对某些特殊前缀的文本还会触发指令确认对话框；对任意外来文字不应无条件使用它复制。若只做普通文字复制，先确认内容类型；需要保留原剪贴板应明确告知，不在后台恢复/覆盖用户最新内容。用于朗读/搜索的文字应优先保持在局部变量中。
+
+## 朗读及反馈
+
+| 调用 | 返回 | 说明 |
+|---|---|---|
+| `service.speak(text)` | void | 提交普通朗读文本；受设置、服务状态、字典等影响；不等待播放结束 |
+| `service.speak(resourceId)` | void | int 重载是资源 ID，不是要朗读的数字。数字先 `tostring` |
+| `service.asyncSpeak(text)` | void | 宿主异步朗读处理；不等于后台线程任意可调用的保证 |
+| `service.appendSpeak(text)` | void | 追加朗读队列，依设置而定 |
+| `service.postSpeak(ms,text)` | void | 毫秒延时后调用 speak |
+| `service.rawSpeak(text)` / `ttsSpeak(text)` | void | 不同语音处理路径；除非明确需要相关行为，优先普通 speak |
+| `service.splitSpeak(text)` / `splitSpeak(text,slow)` | void | 分段朗读，有慢速选项；不作完成事件 |
+| `service.getLastSpeakText()` | String 或 nil | 最近宿主记录的朗读内容；不自动收集隐私 |
+| `service.isSpeaking()` | boolean | TTS 正在发声状态，见 [service](service.md) |
+| `service.stop()` / `allStop()` / `cancelAll()` | void | 不同停止范围；会影响用户其他读屏操作，不能随意全局停止。详见 [点击流程](click-flow.md) |
+| `service.beep()` / `vibrate()` / `vibrate(int)` | void | 解说提示音/震动，int 由宿主按震动强度处理，不应假定等于毫秒 |
+| `service.play(name)` | void | 按音效名称播放，使用设备实际音效名；如未确认不编造名称 |
+| `service.showToast(text)` / `sendMsg(text)` | void | 宿主反馈/调试提示；不保证是明确 TTS，重要提示可用 speak |
+
+## 调用现成功能、插件和指令
+
+| 调用 | 返回 | 说明 |
+|---|---|---|
+| `service.execute(name)` / `execute(name,node)` | boolean | 按内置动作名称执行；使用本机语言和真实动作名，不代表异步业务完成 |
+| `service.postExecute(ms,name,node)` | void | 延时发起 execute，过时的 node 可能失效 |
+| `service.postExecute(ms,name,node,callback)` | void | callback(ok, menu, node)，ok 为 execute 返回值，不是后续页面完成 |
+| `service.plugin(name,node)` | Object | 执行已安装插件，返回项目入口值或宿主分支结果；未找到可为 nil |
+| `service.cmd(name)` | Object | 执行已保存普通指令，不是 Lua 函数名；注意 [指令版本边界](../commands.md) |
+| `service.tool(name)` | boolean | 发起独立工具页面，非工具完成结果 |
+| `service.plugin(dir,name,node)` / `cmd(dir,name)` / `tool(dir,name)` | Object/boolean | 从指定解说资源目录执行的重载；不接受任意网络输入路径，优先正常安装的无 dir 版本 |
+| `service.doCmd(path)` | Object | 指令转换器入口，可能接收文件路径或转换器支持的文本；普通用户优先 service.cmd，不执行不可信正文 |
+
+内置动作名见 [builtins](builtins.md)。不要让项目直接或间接调用自身。手势绑定和语音触发须按实际项目名称处理。
+
+多步自动化优先阅读 [点击引擎](../click/README.md)。`cancelAll()` 不取消循环执行器的全局列表，`cancelAll(true)` 才同时取消它；两者都影响全局，不用于默认项目清理。
+===== END references/api/actions.md =====
+
+
+===== BEGIN references/api/click-flow.md =====
+# Lua 点击流程、步骤语法与回调（2.1）
+
+完整手册已扩展到 [点击引擎导航](../click/README.md)，原链接保留。开发点击流程前必读：
+
+- [表结构与嵌套](../click/table.md)
+- [选择器与条件](../click/selectors.md)
+- [重试、重复与延时](../click/schedule.md)
+- [Lua 函数步骤](../click/functions.md)
+- [坐标、手势和颜色](../click/coordinates.md)
+- [回调、循环和取消](../click/lifecycle.md)
+- [示例与静态检查](../click/examples.md)
+
+## 立即使用的规则
+
+`service.click({"甲","乙"})` 是候选，不是连续点击；`service.click({{"甲","乙"}})` 才是顺序。内层首步应是字符串（或有效候选子表），直接 Lua function 只在后续步执行。外层字符串不解析调度前后缀。失败后若已排入重试，不自动回退外层分支；嵌套后续子流程失败可能继续父流程。空子表和异常可能无回调。
+
+```lua
+service.click({{"<搜索#1>5$500"}},function(ok,buttons,name,idx)
+  service.speak(ok and "定位流程结束，请核对焦点" or "定位失败")
+end)
+```
+
+`>` 后缀是有限尝试次数（首轮计入）；`<` 后缀为重复，首次未找到可能直接失败，不能用 `>N` 保证组合重试；`$` 是尝试后的等待，默认 1000ms；前缀 `<` 仅对普通节点点击有效，不能阻止动作或数字坐标解析中的副作用；前缀 `?` 可选，组合为 `<?`。如需真正延迟启动，使用 `service.postClick(ms,t[,callback])`。
+
+命名 `%函数#i` 接收焦点和未转换的 i（默认 -1）；返回 true、节点、表有专门分支。后续直接函数只接收焦点，nil 推进，字符串成为下一步，其他非表类型转字符串；true 不是成功占位。动态表达式默认禁止。详情见分篇手册。
+
+即时返回 true 与回调 true 均非业务成功；回调 `(ok,buttons,name,idx)` 可能同步、延后或缺失。`loopClick(ms,count,t)` 是按周期启动的有限循环而非串行完成循环，受授权条件影响。`cancelAll()` 与 `cancelAll(true)` 会影响全局，不能作为本项目常规清理。普通指令见 [commands.md](../commands.md)；标准 Lua 解析器不能据省略 then 判定本解说脚本错误。
+===== END references/api/click-flow.md =====
+
+
+===== BEGIN references/api/async.md =====
+# 异步、定时器与线程
+
+`ctx` 代表当前的 `service` 或 `activity`。不同宿主可用方法以运行时和声明索引为准。Android UI 主线程不能用 sleep、无限循环等待网络、OCR 或控件出现。任务开始不等于任务成功。
+
+| 调用（行为核对） | 参数与结果 |
+|---|---|
+| `ctx.task(delay, callback)` | 延时毫秒，在后台等待后回调；返回 LuaAsyncTask；用正延时 |
+| `ctx.task(worker[,callback])` | 后台 Lua 任务，独立 LuaState；callback 接收任务结果 |
+| `ctx.task(worker, update, callback)` | 增加进度回调；进度发出方式需按实际任务环境测试 |
+| `ctx.newTask(...)` | 创建任务对象，不等同已启动，具体重载见索引 |
+| `ctx.thread(worker[,args])` | LuaThread，通常创建并启动；args Java Object[]；新状态 |
+| `ctx.timer(worker,period)` / `ctx.timer(worker,delay,period[,args])` | LuaTimer，单位毫秒，启动周期执行；后台新状态 |
+| `ctx.ticker(callback,period)` | Ticker，由 Handler 分发回调；调用即启动 |
+| `task(worker,...args,callback)` | require import 后的辅助全局，最后函数为完成回调；不假定可捕获 UI 对象 |
+| `task(delay,callback)` | 辅助全局的延时形式 |
+| `service.getHandler()` | Android Handler，用 Runnable 代理 postDelayed/removeCallbacks |
+
+后台函数通过字节码在独立 LuaState 中运行，不能依赖原来闭包的任意 upvalue、View、AccessibilityNodeInfo 或当前全局变量；将纯数据显式传入。回调应处理失败、退出、过期响应，重新检查页面/目标。优先单次 task；周期任务要保存对象并停止，避免泄漏与重复执行。
+
+```lua
+-- service 环境，延时后重新查询焦点
+service.task(500, function()
+  local current = service.getFocusView()
+  if current ~= nil then
+    local text=service.getText(current)
+    if text~=nil and tostring(text)~="" then service.speak(tostring(text)) end
+  end
+end)
+```
+
+```lua
+-- activity 工具环境，退出时取消自己的周期任务
+local ticker
+local count=0
+local function start()
+  if ticker then return end
+  ticker=activity.ticker(function()
+    count=count+1
+    -- 更新本工具的 View（若还在显示）
+  end,1000)
+end
+function onDestroy()
+  if ticker then ticker.stop(); ticker=nil end
+end
+```
+
+`LuaAsyncTask.cancel(true)`（继承的异步任务取消），`LuaTimer.stop()`、`Ticker.stop()`；HTTP 的 HttpTask 有无参 `cancel()`。不同对象不要混用。取消可能不立即中断正在运行的操作，也可能不再回调；超时状态需独立设置。`LuaThread` 生命周期和消息接口见声明索引，不做无上限后台监控。`task/thread/timer` 的路径重载及 worker 全局注入随宿主变化，复杂例子要测试。
+
+自定义 Handler 例：`local r=luajava.createProxy("java.lang.Runnable",{run=function() ... end})`；`handler.postDelayed(r,500)`；必要时 `handler.removeCallbacks(r)`，保存同一代理引用。不得将不可信文字编译为 worker。
+===== END references/api/async.md =====
+
+
+===== BEGIN references/packaging.md =====
+# 项目结构、安装包和验证
+
+| 类型 | 交付形式 |
+|---|---|
+| 插件 | 项目目录及可选 .ppk；ZIP 根直接包含 main.lua |
+| 独立工具 | 项目目录及可选 .xpk；ZIP 根直接包含 main.lua |
+| 超级语音 | 项目目录及可选 .vpk；ZIP 根直接包含 main.lua |
+| 普通指令 | UTF-8 文本文件，文件名即口令名称，不默认加扩展名；也可贴到编辑器 |
+| 手势功能 | 单独 Lua 文件和绑定说明 |
+| 手势整包 | .gpk；必须依据目标版本的导出样例 |
+
+项目包采用 ZIP 容器，但与 Agent Skill ZIP 层级不同：项目包不再套一层同名项目目录。名称中的下划线、括号可能被导入流程截断；使用简单中文名称，并在导入确认时核对。不要写死绝对路径，优先通过本机资源管理导入或各类创建入口操作。安装后检查项目出现，再启用对应方案或语音能力。覆盖前备份。
+
+脚本（仅本地，不连接手机）：
+```
+python scripts/project.py check plugin assets/plugin
+python scripts/project.py pack plugin assets/plugin 读出焦点.ppk
+python scripts/project.py pack tool assets/tool 计数练习.xpk
+python scripts/project.py pack voice assets/voice 复述练习.vpk
+```
+`check` 检查结构，并优先使用标准 luac 做可移植语法检查；没有 luac 时明确跳过。标准 luac 不认识解说定制的 continue/switch/省略 then 等语法，拒绝输入仅表示可移植检查失败，不能当成解说语法错误。为避免错误打包，此时默认停止；可用 `--checker /path/to/trusted-syntax-checker` 指定接受单文件路径、只解析不执行的可信同源检查器（本包不分发内核/二进制）。脚本不执行项目 Lua、不修改源项目、不自动安装；不支持 gpk。实际导入和运行必须在目标设备测试。Python 3.9+。
+===== END references/packaging.md =====
+
+
+===== BEGIN assets/plugin/main.lua =====
+local focus = node or service.getFocusView()
+if focus == nil then
+  service.speak("当前没有可读取的焦点")
+  return true
+end
+local text = service.getText(focus)
+if text == nil or tostring(text) == "" then
+  service.speak("这个焦点没有可读取的文字")
+else
+  service.speak(tostring(text))
+end
+return true
+===== END assets/plugin/main.lua =====
+
+
+===== BEGIN examples/focus-strict/main.lua =====
+-- 插件：只朗读真实无障碍焦点，不把窗口根节点回退视为焦点。
+local n = node or service.getFocusView()
+if not n or not n.isAccessibilityFocused() then
+  service.speak("没有可确认的无障碍焦点")
+  return false
+end
+local text=service.getText(n)
+if not text or tostring(text)=="" then
+  service.speak("焦点没有可读文字")
+  return false
+end
+service.speak(tostring(text))
+return true
+===== END examples/focus-strict/main.lua =====
+
+
+===== BEGIN examples/click-flow/main.lua =====
+-- 插件：只聚焦指定控件。把“搜索”替换成实际页面标签。
+-- 内层是顺序表，回调不等于页面业务完成。
+local finished=false
+local function done(message)
+  if finished then return end
+  finished=true
+  service.speak(message)
+end
+local timeout=service.task(8000,function() done("定位流程尚未确认完成，请检查当前页面") end)
+local started=service.click({{"<搜索#1>5$500"}},function(ok, buttons, name, idx)
+  if timeout then timeout.cancel(true) end
+  if ok then done("流程已结束，请核对当前焦点") else done("未能完成定位") end
+end)
+if not started and not finished then
+  -- 调度器也可能稍后回调；不立即重复调用。
+end
+return true
+===== END examples/click-flow/main.lua =====

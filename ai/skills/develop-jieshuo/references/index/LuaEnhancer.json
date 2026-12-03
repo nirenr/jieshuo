@@ -1,0 +1,66 @@
+{
+  "class": "com.androlua.LuaEnhancer",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaEnhancer",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "String cls",
+      "static": false,
+      "modifiers": "public",
+      "throws": "ClassNotFoundException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaEnhancer",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "Class<?> cls",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setInterceptor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "EnhancerInterface obj, MethodInterceptor interceptor",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "create",
+      "kind": "method",
+      "return": "Class<?>",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "create",
+      "kind": "method",
+      "return": "Class<?>",
+      "parameters": "MethodFilter filer",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 5,
+  "field_count": 0,
+  "group": "internal",
+  "class_reference": "references/androlua/internal.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

@@ -1,0 +1,76 @@
+{
+  "class": "com.androlua.LuaDrawable",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "Drawable",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaDrawable",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaFunction func",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "draw",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Canvas p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAlpha",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setColorFilter",
+      "kind": "method",
+      "return": "void",
+      "parameters": "ColorFilter p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getOpacity",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getPaint",
+      "kind": "method",
+      "return": "Paint",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 6,
+  "field_count": 0,
+  "group": "graphics",
+  "class_reference": "references/androlua/graphics.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

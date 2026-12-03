@@ -1,0 +1,223 @@
+{
+  "class": "com.nirenr.talkman.util.GlobalActionAutomator",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 26,
+  "methods": [
+    {
+      "name": "GlobalActionAutomator",
+      "kind": "constructor",
+      "return": "constructor",
+      "parameters": "@NonNull Handler handler",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setService",
+      "kind": "method",
+      "return": "void",
+      "parameters": "TalkManAccessibilityService service",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setScreenMetrics",
+      "kind": "method",
+      "return": "void",
+      "parameters": "ScreenMetrics screenMetrics",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "back",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "home",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "powerDialog",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "notifications",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "quickSettings",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "recents",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "splitScreen",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "gesture",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final long start, final long duration, int[]... points",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "gestures",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "GestureDescription.StrokeDescription... strokes",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "cancel",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "click",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x, int y",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "click",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int[] xy",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "press",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x, int y, int delay",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "longClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x, int y",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "swipe",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x1, int y1, int x2, int y2, int delay",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "doubleSwipe",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x1, int y1, int x2, int y2, final int delay",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "swipe2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x1, int y1, int x2, int y2, int delay",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "swipe",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x1, int y1, int x2, int y2, int delay, int loop",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "swipe",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x1, int y1, int x2, int y2, int delay, int loop, String app",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "rawClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x, int y, int delay",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "rawClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int[] xy, int delay",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "rawClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int[] xy, int delay, long start",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "longHold",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x, int y",
+      "static": false,
+      "status": "declaration-only"
+    }
+  ]
+}

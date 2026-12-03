@@ -1,0 +1,66 @@
+{
+  "class": "com.androlua.LuaContentObserver",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "ContentObserver",
+  "implements": "LuaGcable",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaContentObserver",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext context, String uri",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaContentObserver",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext context, Uri mUri",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onChange",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean selfChange, Uri uri",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnChangeListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "OnChangeListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "gc",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 5,
+  "field_count": 0,
+  "group": "async",
+  "class_reference": "references/androlua/async.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

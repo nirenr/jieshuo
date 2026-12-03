@@ -1,0 +1,47 @@
+{
+  "class": "com.androlua.Main",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "LuaActivity",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "onCreate",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Bundle savedInstanceState",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "implicit_constructor_not_counted": true,
+  "count": 3,
+  "field_count": 0,
+  "group": "host",
+  "class_reference": "references/androlua/host.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

@@ -1,0 +1,77 @@
+{
+  "class": "com.androlua.LuaEditActivity",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "BaseActivity",
+  "implements": "DialogInterface.OnClickListener, FileDialog.OnAddListener, EditDialog.EditDialogCallback",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "extractText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "InputStream var1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "Exception",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onRequestPermissionsResult",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int requestCode, String[] permissions, int[] grantResults",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onOptionsItemSelected",
+      "kind": "method",
+      "return": "void",
+      "parameters": "View item",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onClick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "DialogInterface dialog, int which",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onAdd",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String type, String text",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onCallback",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "implicit_constructor_not_counted": true,
+  "count": 6,
+  "field_count": 0,
+  "group": "host",
+  "class_reference": "references/androlua/host.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

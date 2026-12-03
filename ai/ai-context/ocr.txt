@@ -1,0 +1,116 @@
+# JIESHUO-DEV-2.1.0 · ocr
+本文档由调用端获取正文后提供给 AI；不是自动加载 URL 的协议。仅使用核对过的 Lua/专用指令；未知方法查分类正文和声明。
+完整导航：https://jieshuo.ltd/ai/llms.txt
+所有示例未 Android 真机验证。
+
+
+===== BEGIN references/api/ocr.md =====
+# OCR、截图与图片识别
+
+以下为行为核对的调用入口；不保证所有设备、授权与识别引擎可用。图像可能含私人信息；必须明确用户主动请求、确认识别引擎是否向外部服务传输图片，不处理受保护画面，不擅自保存或转发。对于无权限或会员/识别引擎未加载，不绕过限制。
+
+| 调用 | 说明 |
+|---|---|
+| `service.getScreenShot(listener)` | 截图；通常需要 Android 5+ 和有效权限；也有 Rect/node 重载 |
+| `service.ocrScreen(listener)` | 异步全屏 OCR；无参数重载 `ocrScreen()` 是另一类内置功能入口 |
+| `service.ocr(rect,listener)` | 指定矩形 OCR，Rect 使用 Android 坐标；部分条件下可能直接返回 |
+| `service.ocrScreen2()` | 另一识别入口，具体设置决定行为，不能假定返回识别字符串 |
+
+回调 `com.nirenr.screencapture.ScreenCaptureListener`：`onScreenCaptureDone(bitmap)`、`onScreenCaptureError(message)`。Bitmap 的生命周期、空值与回收需按实际版本验证；不回收宿主仍在使用的对象。
+
+OCR 回调 `com.nirenr.talkman.ai.OcrResult$OCRListener`：`onDone(result)`、`onError(message)`。Java 内部接口类名使用 `$`；通过 `luajava.createProxy` 构建。`result.getString()` 可取文本，`getStringList()` 为 Java String[] 数组，`getItems()` 为结果条目数组；`getJson()` 返回 JSON 对象。部分结果只有文本，没有可靠位置。OcrItem 的 text、x、y、width、height、size、confidence 字段需结合引擎核对，不能把识别坐标直接当作原屏幕坐标或无条件点击。
+
+`ocrScreen(listener)` 在引擎未加载/权限不满足等情况下可能没有回调。要做超时提示和一次性完成状态；超时不代表底层识别已取消，不要重复启动无限次。完整最小示例见 `examples/ocr-preview/main.lua`。用于用户主动触发的单次识别，实际运行前确认当前设置、授权和引擎，退出或过期后不要继续自动操作。
+
+截图和 OCR 的异步回调需区分请求启动、图像获得、识别完成三个阶段；无关或失败时给出简洁反馈。标准 Lua/桌面模拟无法验证 Android 截图、权限和识别服务。
+===== END references/api/ocr.md =====
+
+
+===== BEGIN references/api/async.md =====
+# 异步、定时器与线程
+
+`ctx` 代表当前的 `service` 或 `activity`。不同宿主可用方法以运行时和声明索引为准。Android UI 主线程不能用 sleep、无限循环等待网络、OCR 或控件出现。任务开始不等于任务成功。
+
+| 调用（行为核对） | 参数与结果 |
+|---|---|
+| `ctx.task(delay, callback)` | 延时毫秒，在后台等待后回调；返回 LuaAsyncTask；用正延时 |
+| `ctx.task(worker[,callback])` | 后台 Lua 任务，独立 LuaState；callback 接收任务结果 |
+| `ctx.task(worker, update, callback)` | 增加进度回调；进度发出方式需按实际任务环境测试 |
+| `ctx.newTask(...)` | 创建任务对象，不等同已启动，具体重载见索引 |
+| `ctx.thread(worker[,args])` | LuaThread，通常创建并启动；args Java Object[]；新状态 |
+| `ctx.timer(worker,period)` / `ctx.timer(worker,delay,period[,args])` | LuaTimer，单位毫秒，启动周期执行；后台新状态 |
+| `ctx.ticker(callback,period)` | Ticker，由 Handler 分发回调；调用即启动 |
+| `task(worker,...args,callback)` | require import 后的辅助全局，最后函数为完成回调；不假定可捕获 UI 对象 |
+| `task(delay,callback)` | 辅助全局的延时形式 |
+| `service.getHandler()` | Android Handler，用 Runnable 代理 postDelayed/removeCallbacks |
+
+后台函数通过字节码在独立 LuaState 中运行，不能依赖原来闭包的任意 upvalue、View、AccessibilityNodeInfo 或当前全局变量；将纯数据显式传入。回调应处理失败、退出、过期响应，重新检查页面/目标。优先单次 task；周期任务要保存对象并停止，避免泄漏与重复执行。
+
+```lua
+-- service 环境，延时后重新查询焦点
+service.task(500, function()
+  local current = service.getFocusView()
+  if current ~= nil then
+    local text=service.getText(current)
+    if text~=nil and tostring(text)~="" then service.speak(tostring(text)) end
+  end
+end)
+```
+
+```lua
+-- activity 工具环境，退出时取消自己的周期任务
+local ticker
+local count=0
+local function start()
+  if ticker then return end
+  ticker=activity.ticker(function()
+    count=count+1
+    -- 更新本工具的 View（若还在显示）
+  end,1000)
+end
+function onDestroy()
+  if ticker then ticker.stop(); ticker=nil end
+end
+```
+
+`LuaAsyncTask.cancel(true)`（继承的异步任务取消），`LuaTimer.stop()`、`Ticker.stop()`；HTTP 的 HttpTask 有无参 `cancel()`。不同对象不要混用。取消可能不立即中断正在运行的操作，也可能不再回调；超时状态需独立设置。`LuaThread` 生命周期和消息接口见声明索引，不做无上限后台监控。`task/thread/timer` 的路径重载及 worker 全局注入随宿主变化，复杂例子要测试。
+
+自定义 Handler 例：`local r=luajava.createProxy("java.lang.Runnable",{run=function() ... end})`；`handler.postDelayed(r,500)`；必要时 `handler.removeCallbacks(r)`，保存同一代理引用。不得将不可信文字编译为 worker。
+===== END references/api/async.md =====
+
+
+===== BEGIN examples/ocr-preview/main.lua =====
+-- 插件：用户明确授权单次全屏 OCR 后使用。
+-- 先核对实际 OCR 引擎隐私设置。默认不识别、不上传、不保存。
+local user_confirmed=false -- 用户确认引擎/权限及单次识别后改为 true
+if not user_confirmed then service.speak("尚未确认识别引擎及截图授权");return false end
+require "import"
+local finished=false
+local function finish(message)
+  if finished then return end
+  finished=true
+  service.speak(message)
+end
+local timeout=service.task(20000,function() finish("识别尚未确认完成，请检查权限或识别设置") end)
+local ok=pcall(function()
+  local listener=luajava.createProxy("com.nirenr.talkman.ai.OcrResult$OCRListener",{
+    onDone=function(result)
+      if finished then return end
+      if timeout then timeout.cancel(true) end
+      local text=result and tostring(result.getString() or "") or ""
+      if text=="" then finish("没有识别到文字")
+      else finish(text) end
+    end,
+    onError=function(message)
+      if timeout then timeout.cancel(true) end
+      finish("识别失败，请检查识别设置")
+    end
+  })
+  service.ocrScreen(listener)
+end)
+if not ok then
+  if timeout then timeout.cancel(true) end
+  finish("无法启动识别")
+end
+return true
+===== END examples/ocr-preview/main.lua =====

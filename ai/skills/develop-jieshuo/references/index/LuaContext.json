@@ -1,0 +1,288 @@
+{
+  "class": "com.androlua.LuaContext",
+  "kind": "interface",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "getClassLoaders",
+      "kind": "method",
+      "return": "ArrayList<ClassLoader>",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "call",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String func, Object... args",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "set",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String name, Object value",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/activity.md"
+    },
+    {
+      "name": "getLuaPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String path",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/activity.md"
+    },
+    {
+      "name": "getLuaPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String dir, String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/activity.md"
+    },
+    {
+      "name": "getLuaDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/activity.md"
+    },
+    {
+      "name": "getLuaDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String dir",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/activity.md"
+    },
+    {
+      "name": "getLuaExtDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/activity.md"
+    },
+    {
+      "name": "getLuaExtDir",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String dir",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/activity.md"
+    },
+    {
+      "name": "getLuaExtPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String path",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaExtPath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String dir, String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaLpath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaCpath",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getContext",
+      "kind": "method",
+      "return": "Context",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLuaState",
+      "kind": "method",
+      "return": "LuaState",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "doFile",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String path, Object... arg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "sendMsg",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String msg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "sendError",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String title, Exception msg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getWidth",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/activity.md"
+    },
+    {
+      "name": "getHeight",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/activity.md"
+    },
+    {
+      "name": "getGlobalData",
+      "kind": "method",
+      "return": "Map",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSharedData",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String key",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/activity.md"
+    },
+    {
+      "name": "getSharedData",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String key, Object def",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/activity.md"
+    },
+    {
+      "name": "setSharedData",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String key, Object value",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/activity.md"
+    },
+    {
+      "name": "regGc",
+      "kind": "method",
+      "return": "void",
+      "parameters": "LuaGcable obj",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 26,
+  "field_count": 0,
+  "group": "host",
+  "class_reference": "references/androlua/host.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

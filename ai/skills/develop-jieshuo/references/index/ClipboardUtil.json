@@ -1,0 +1,127 @@
+{
+  "class": "com.nirenr.talkman.util.ClipboardUtil",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 15,
+  "methods": [
+    {
+      "name": "load",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "save",
+      "kind": "method",
+      "return": "void",
+      "parameters": "ArrayList<String> list",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadFavorites",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "saveFavorites",
+      "kind": "method",
+      "return": "void",
+      "parameters": "ArrayList<String> list",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadPluginHistory",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "savePluginHistory",
+      "kind": "method",
+      "return": "void",
+      "parameters": "ArrayList<String> list",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadToolHistory",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "saveToolHistory",
+      "kind": "method",
+      "return": "void",
+      "parameters": "ArrayList<String> list",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadCmdHistory",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "saveCmdHistory",
+      "kind": "method",
+      "return": "void",
+      "parameters": "ArrayList<String> list",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadTimerHistory",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadTimerHistory2",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "saveTimerHistory",
+      "kind": "method",
+      "return": "void",
+      "parameters": "ArrayList<String> list",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "saveTimerHistory",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String name, HashMap<String, Object> list",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "saveTimerHistory",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String name, JSONObject json",
+      "static": true,
+      "status": "declaration-only"
+    }
+  ]
+}

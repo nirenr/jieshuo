@@ -1,0 +1,126 @@
+{
+  "class": "com.androlua.LuaDexLoader",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaDexLoader",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext context",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getTheme",
+      "kind": "method",
+      "return": "Resources.Theme",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getClassLoaders",
+      "kind": "method",
+      "return": "ArrayList<ClassLoader>",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadApp",
+      "kind": "method",
+      "return": "LuaDexClassLoader",
+      "parameters": "String pkg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadLibs",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadLib",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLibrarys",
+      "kind": "method",
+      "return": "HashMap<String, String>",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadDex",
+      "kind": "method",
+      "return": "DexClassLoader",
+      "parameters": "String path",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadResources",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String path",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getAssets",
+      "kind": "method",
+      "return": "AssetManager",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getResources",
+      "kind": "method",
+      "return": "Resources",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 11,
+  "field_count": 0,
+  "group": "internal",
+  "class_reference": "references/androlua/internal.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

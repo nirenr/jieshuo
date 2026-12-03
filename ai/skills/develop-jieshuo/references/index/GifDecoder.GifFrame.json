@@ -1,0 +1,51 @@
+{
+  "class": "com.androlua.GifDecoder.GifFrame",
+  "kind": "class",
+  "modifiers": "public static",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "GifFrame",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "Bitmap im, int del",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [
+    {
+      "name": "image",
+      "type": "Bitmap",
+      "modifiers": "public",
+      "static": false,
+      "final": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "delay",
+      "type": "int",
+      "modifiers": "public",
+      "static": false,
+      "final": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "nextFrame",
+      "type": "GifFrame",
+      "modifiers": "public",
+      "static": false,
+      "final": false,
+      "status": "declaration-only"
+    }
+  ],
+  "count": 1,
+  "field_count": 3,
+  "group": "graphics",
+  "class_reference": "references/androlua/graphics.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

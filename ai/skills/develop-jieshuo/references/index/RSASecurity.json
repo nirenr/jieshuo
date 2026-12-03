@@ -1,0 +1,47 @@
+{
+  "class": "com.androlua.util.RSASecurity",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "generateKeyPair",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "Exception",
+      "status": "declaration-only"
+    },
+    {
+      "name": "encrypt",
+      "kind": "method",
+      "return": "byte[]",
+      "parameters": "String source",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "Exception",
+      "status": "declaration-only"
+    },
+    {
+      "name": "decrypt",
+      "kind": "method",
+      "return": "byte[]",
+      "parameters": "byte[] cryptograph",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "Exception",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "implicit_constructor_not_counted": true,
+  "count": 3,
+  "field_count": 0,
+  "group": "internal",
+  "class_reference": "references/androlua/internal.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

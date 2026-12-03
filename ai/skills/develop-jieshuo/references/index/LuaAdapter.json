@@ -1,0 +1,226 @@
+{
+  "class": "com.androlua.LuaAdapter",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "BaseAdapter",
+  "implements": "Filterable",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaAdapter",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext context, LuaTable layout",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaAdapter",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext context, LuaTable<Integer, LuaTable<String, Object>> data, LuaTable layout",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAnimation",
+      "kind": "method",
+      "return": "void",
+      "parameters": "LuaFunction<Animation> animation",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAnimationUtil",
+      "kind": "method",
+      "return": "void",
+      "parameters": "LuaFunction<Animation> animation",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getCount",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getItem",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "int position",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getItemId",
+      "kind": "method",
+      "return": "long",
+      "parameters": "int position",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getData",
+      "kind": "method",
+      "return": "LuaTable<Integer, LuaTable<String, Object>>",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "add",
+      "kind": "method",
+      "return": "void",
+      "parameters": "LuaTable<String, Object> item",
+      "static": false,
+      "modifiers": "public",
+      "throws": "Exception",
+      "status": "declaration-only"
+    },
+    {
+      "name": "addAll",
+      "kind": "method",
+      "return": "void",
+      "parameters": "LuaTable<Integer, LuaTable<String, Object>> items",
+      "static": false,
+      "modifiers": "public",
+      "throws": "Exception",
+      "status": "declaration-only"
+    },
+    {
+      "name": "insert",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int position, LuaTable<String, Object> item",
+      "static": false,
+      "modifiers": "public",
+      "throws": "Exception",
+      "status": "declaration-only"
+    },
+    {
+      "name": "remove",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int position",
+      "static": false,
+      "modifiers": "public",
+      "throws": "Exception",
+      "status": "declaration-only"
+    },
+    {
+      "name": "clear",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNotifyOnChange",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean notifyOnChange",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "notifyDataSetChanged",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getDropDownView",
+      "kind": "method",
+      "return": "View",
+      "parameters": "int position, View convertView, ViewGroup parent",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setStyle",
+      "kind": "method",
+      "return": "void",
+      "parameters": "LuaTable<String, Object> theme",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getView",
+      "kind": "method",
+      "return": "View",
+      "parameters": "int position, View convertView, ViewGroup parent",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFilter",
+      "kind": "method",
+      "return": "Filter",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "filter",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence constraint",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setFilter",
+      "kind": "method",
+      "return": "void",
+      "parameters": "LuaFunction filter",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 21,
+  "field_count": 0,
+  "group": "ui",
+  "class_reference": "references/androlua/ui.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

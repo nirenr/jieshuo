@@ -1,0 +1,123 @@
+{
+  "class": "com.nirenr.talkman.util.LuaStringUtil",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 13,
+  "methods": [
+    {
+      "name": "find",
+      "kind": "method",
+      "return": "MatchResult",
+      "parameters": "String s, String pat",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/lua-extensions.md"
+    },
+    {
+      "name": "find",
+      "kind": "method",
+      "return": "MatchResult",
+      "parameters": "String s, String pat, int init",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/lua-extensions.md"
+    },
+    {
+      "name": "find",
+      "kind": "method",
+      "return": "MatchResult",
+      "parameters": "String s, String pat, int init, boolean fastMatch",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/lua-extensions.md"
+    },
+    {
+      "name": "gmatch",
+      "kind": "method",
+      "return": "GMatchAux",
+      "parameters": "String src, String pat",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/lua-extensions.md"
+    },
+    {
+      "name": "gfind",
+      "kind": "method",
+      "return": "GMatchAux",
+      "parameters": "String src, String pat",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/lua-extensions.md"
+    },
+    {
+      "name": "sub",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String s, int start",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/lua-extensions.md"
+    },
+    {
+      "name": "sub",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String s, int start, int end",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/lua-extensions.md"
+    },
+    {
+      "name": "gsub",
+      "kind": "method",
+      "return": "MatchResult",
+      "parameters": "String src, String p, Object repl",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/lua-extensions.md"
+    },
+    {
+      "name": "gsub",
+      "kind": "method",
+      "return": "MatchResult",
+      "parameters": "String src, String p, Object repl, int max_s",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/lua-extensions.md"
+    },
+    {
+      "name": "match",
+      "kind": "method",
+      "return": "MatchResult",
+      "parameters": "String s, String pat",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/lua-extensions.md"
+    },
+    {
+      "name": "match",
+      "kind": "method",
+      "return": "MatchResult",
+      "parameters": "String s, String pat, int init",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/lua-extensions.md"
+    },
+    {
+      "name": "match",
+      "kind": "method",
+      "return": "MatchResult",
+      "parameters": "String s, String pat, int init, boolean fastMatch",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/lua-extensions.md"
+    },
+    {
+      "name": "rep",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String s, int n",
+      "static": true,
+      "status": "declaration-only"
+    }
+  ]
+}

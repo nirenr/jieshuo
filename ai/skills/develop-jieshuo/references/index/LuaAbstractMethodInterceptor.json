@@ -1,0 +1,36 @@
+{
+  "class": "com.luajava.LuaAbstractMethodInterceptor",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "MethodInterceptor",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaAbstractMethodInterceptor",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaObject obj",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "intercept",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "Object object, Object[] args, MethodProxy methodProxy",
+      "static": false,
+      "modifiers": "public",
+      "throws": "Exception",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 2,
+  "field_count": 0,
+  "group": "bridge",
+  "class_reference": "references/api/bridge-details.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

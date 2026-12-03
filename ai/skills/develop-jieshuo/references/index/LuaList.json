@@ -1,0 +1,258 @@
+{
+  "class": "com.luajava.LuaList",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "LuaObject",
+  "implements": "List",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "clear",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isEmpty",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "remove",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Object p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "size",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/luajava.md"
+    },
+    {
+      "name": "add",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int p1, Object p2",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "add",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Object p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "addAll",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int p1, Collection p2",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "addAll",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Collection p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "contains",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Object p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "containsAll",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Collection p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "get",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "int p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/luajava.md"
+    },
+    {
+      "name": "indexOf",
+      "kind": "method",
+      "return": "int",
+      "parameters": "Object p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "iterator",
+      "kind": "method",
+      "return": "Iterator",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "lastIndexOf",
+      "kind": "method",
+      "return": "int",
+      "parameters": "Object p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "listIterator",
+      "kind": "method",
+      "return": "ListIterator",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "listIterator",
+      "kind": "method",
+      "return": "ListIterator",
+      "parameters": "int p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "remove",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "int p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "removeAll",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Collection p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "retainAll",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Collection p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "set",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "int p1, Object p2",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "subList",
+      "kind": "method",
+      "return": "List",
+      "parameters": "int p1, int p2",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "toArray",
+      "kind": "method",
+      "return": "Object[]",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "toArray",
+      "kind": "method",
+      "return": "Object[]",
+      "parameters": "Object[] p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaList",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaState L",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 24,
+  "field_count": 0,
+  "group": "bridge",
+  "class_reference": "references/api/bridge-details.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

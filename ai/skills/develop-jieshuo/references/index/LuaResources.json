@@ -1,0 +1,324 @@
+{
+  "class": "com.androlua.LuaResources",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "Resources",
+  "implements": "LuaMetaTable",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "isEnabled",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isEnabled",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Context context",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Context context, boolean enabled",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "load",
+      "kind": "method",
+      "return": "Map<String, String>",
+      "parameters": "Context context",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "save",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Context context, Map<String, String> data",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "export",
+      "kind": "method",
+      "return": "String",
+      "parameters": "Context context, String lang",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "export",
+      "kind": "method",
+      "return": "String",
+      "parameters": "HashMap<String, String> map, String lang",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "export",
+      "kind": "method",
+      "return": "String",
+      "parameters": "Context context, HashMap<String, String> map, String lang",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "export",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String lang",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "init",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Context context, Resources superRes",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "clear",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaResources",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "Resources superRes, AssetManager assets, DisplayMetrics metrics, Configuration config",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setText",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int id, String text",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/layout.md"
+    },
+    {
+      "name": "setDrawable",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int id, Drawable drawable",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setColor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int id, int color",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getResName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "int id",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getText",
+      "kind": "method",
+      "return": "CharSequence",
+      "parameters": "int id",
+      "static": false,
+      "modifiers": "public",
+      "throws": "NotFoundException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getString",
+      "kind": "method",
+      "return": "String",
+      "parameters": "int id",
+      "static": false,
+      "modifiers": "public",
+      "throws": "NotFoundException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getString",
+      "kind": "method",
+      "return": "String",
+      "parameters": "int id, Object... formatArgs",
+      "static": false,
+      "modifiers": "public",
+      "throws": "NotFoundException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getText",
+      "kind": "method",
+      "return": "CharSequence",
+      "parameters": "int id, CharSequence def",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getStringArray",
+      "kind": "method",
+      "return": "String[]",
+      "parameters": "int id",
+      "static": false,
+      "modifiers": "public",
+      "throws": "NotFoundException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getDrawable",
+      "kind": "method",
+      "return": "Drawable",
+      "parameters": "int id",
+      "static": false,
+      "modifiers": "public",
+      "throws": "NotFoundException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getDrawable",
+      "kind": "method",
+      "return": "Drawable",
+      "parameters": "int id, Theme theme",
+      "static": false,
+      "modifiers": "public",
+      "throws": "NotFoundException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getColor",
+      "kind": "method",
+      "return": "int",
+      "parameters": "int id",
+      "static": false,
+      "modifiers": "public",
+      "throws": "NotFoundException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "__call",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "Object... arg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "put",
+      "kind": "method",
+      "return": "int",
+      "parameters": "String key, Object value",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "get",
+      "kind": "method",
+      "return": "Integer",
+      "parameters": "String key",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "__index",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String key",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "__newIndex",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String key, Object value",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [
+    {
+      "name": "stringIds",
+      "type": "int[]",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "stringNames",
+      "type": "String[]",
+      "modifiers": "final public static",
+      "static": true,
+      "final": true,
+      "status": "declaration-only"
+    }
+  ],
+  "count": 29,
+  "field_count": 2,
+  "group": "host",
+  "class_reference": "references/androlua/host.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

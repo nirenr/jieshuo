@@ -1,0 +1,67 @@
+{
+  "class": "com.androlua.util.ZipUtil",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "zip",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String sourceFilePath, String zipFilePath",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "unzip",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String zipPath, String destPath",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "unzip",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "File zipFile, String destPath",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "copy",
+      "kind": "method",
+      "return": "void",
+      "parameters": "InputStream input, OutputStream output",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "IOException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "append",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String zipFilePath, String appendFilePath",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "Exception",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "implicit_constructor_not_counted": true,
+  "count": 5,
+  "field_count": 0,
+  "group": "files",
+  "class_reference": "references/androlua/files.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

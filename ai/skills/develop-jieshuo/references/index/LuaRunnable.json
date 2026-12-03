@@ -1,0 +1,235 @@
+{
+  "class": "com.androlua.LuaRunnable",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "Thread",
+  "implements": "Runnable, LuaMetaTable, LuaGcable",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "gc",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "__call",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "Object[] arg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "__index",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "final String key",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "__newIndex",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String key, Object value",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaRunnable",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext luaContext, String src",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaRunnable",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext luaContext, String src, Object[] arg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaRunnable",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext luaContext, String src, boolean isLoop",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaRunnable",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext luaContext, String src, boolean isLoop, Object[] arg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaRunnable",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext luaContext, LuaObject func",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaRunnable",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext luaContext, LuaObject func, Object[] arg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaRunnable",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext luaContext, LuaObject func, boolean isLoop",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaRunnable",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext luaContext, LuaObject func, boolean isLoop, Object[] arg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "run",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "call",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String func",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "call",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String func, Object[] args",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "set",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String key, Object value",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "get",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String key",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "quit",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "push",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int what, String s",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "push",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int what, String s, Object[] args",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "doAsset",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String name, Object... args",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException, IOException",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [
+    {
+      "name": "isRun",
+      "type": "boolean",
+      "modifiers": "public",
+      "static": false,
+      "final": false,
+      "status": "declaration-only"
+    }
+  ],
+  "count": 21,
+  "field_count": 1,
+  "group": "async",
+  "class_reference": "references/androlua/async.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

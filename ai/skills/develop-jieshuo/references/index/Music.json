@@ -1,0 +1,194 @@
+{
+  "class": "com.nirenr.talkman.util.Music",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 23,
+  "methods": [
+    {
+      "name": "setVolume",
+      "kind": "method",
+      "return": "void",
+      "parameters": "float vol",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setPlayList",
+      "kind": "method",
+      "return": "void",
+      "parameters": "PlayList list",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNameList",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "play",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "release",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getInstance",
+      "kind": "method",
+      "return": "Music",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "searchRadio",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String name",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "searchAudio",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String name",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "search",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String name",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "play",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String path",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "next",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isPlaying",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "stop",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "pause",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "start",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onDone",
+      "kind": "method",
+      "return": "void",
+      "parameters": "HttpUtil.HttpResult result",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onCompletion",
+      "kind": "method",
+      "return": "void",
+      "parameters": "MediaPlayer mp",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "previous",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "searchUniAudio",
+      "kind": "method",
+      "return": "void",
+      "parameters": "JSONArray jsonArray",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "searchKugou",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String key",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "searchXimalaya",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String key",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "searchQQ",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String key",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "searchKg",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String key",
+      "static": false,
+      "status": "declaration-only"
+    }
+  ]
+}

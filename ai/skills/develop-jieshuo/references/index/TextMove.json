@@ -1,0 +1,335 @@
+{
+  "class": "com.nirenr.talkman.util.TextMove",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 41,
+  "methods": [
+    {
+      "name": "TextMove",
+      "kind": "constructor",
+      "return": "constructor",
+      "parameters": "TalkManAccessibilityService service",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNodeInfo",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toPreviousLine",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toNextLine",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toNextLine",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toNextParagraph",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toPreviousParagraph",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toNextWord",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toPreviousWord",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toNextChar",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toNextChar",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toPreviousChar",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toPreviousChar",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toTextStart",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toTextEnd",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toNextPage",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toPreviousPage",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFocusView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkStart",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkEnd",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setIdx",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toNextChar2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toPreviousChar2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toNextChar21",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toPreviousChar21",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toNextRow",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toPreviousRow",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toNextWord2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toPreviousWord2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toNextParagraph2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toPreviousParagraph2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setBool",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean bool",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setBool2",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean bool",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setSelectionMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean selectionMode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSelectionStart",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSelectionEnd",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSelectionText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setSelection",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo node, final int idx",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isBool",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLength",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setText",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String s",
+      "static": false,
+      "status": "declaration-only"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "version": "2.1.0",
+  "id": "JIESHUO-DEV-2.1.0",
+  "note": "核心五类按任务选一份，click/androlua-* 等按需补充；调用端下载正文，不只传 URL。字节数非 token 数。",
+  "system_prompt": "../ai-system-prompt.txt",
+  "contexts": [
+    {
+      "name": "plugin",
+      "path": "plugin.txt",
+      "bytes": 57448,
+      "files": [
+        "SKILL.md",
+        "references/runtime.md",
+        "references/api/luajava.md",
+        "references/api/lua-extensions.md",
+        "references/api/service.md",
+        "references/api/node.md",
+        "references/api/actions.md",
+        "references/api/click-flow.md",
+        "references/api/async.md",
+        "references/packaging.md",
+        "assets/plugin/main.lua",
+        "examples/focus-strict/main.lua",
+        "examples/click-flow/main.lua"
+      ]
+    },
+    {
+      "name": "command",
+      "path": "command.txt",
+      "bytes": 30149,
+      "files": [
+        "SKILL.md",
+        "references/runtime.md",
+        "references/commands.md",
+        "references/api/click-flow.md",
+        "references/packaging.md",
+        "assets/command/教程问候"
+      ]
+    },
+    {
+      "name": "gesture",
+      "path": "gesture.txt",
+      "bytes": 57667,
+      "files": [
+        "SKILL.md",
+        "references/runtime.md",
+        "references/api/luajava.md",
+        "references/api/lua-extensions.md",
+        "references/gestures.md",
+        "references/api/service.md",
+        "references/api/node.md",
+        "references/api/actions.md",
+        "references/api/async.md",
+        "references/packaging.md",
+        "assets/gesture/读出焦点.lua",
+        "references/api/click-flow.md"
+      ]
+    },
+    {
+      "name": "tool",
+      "path": "tool.txt",
+      "bytes": 59281,
+      "files": [
+        "SKILL.md",
+        "references/runtime.md",
+        "references/api/luajava.md",
+        "references/api/lua-extensions.md",
+        "references/tools.md",
+        "references/api/activity.md",
+        "references/api/layout.md",
+        "references/api/storage.md",
+        "references/api/async.md",
+        "references/packaging.md",
+        "assets/tool/main.lua",
+        "examples/layout-tool/main.lua",
+        "examples/preferences-tool/main.lua",
+        "references/androlua/host.md",
+        "references/androlua/ui.md",
+        "references/api/bridge-details.md",
+        "examples/expandable-tool/main.lua"
+      ]
+    },
+    {
+      "name": "voice",
+      "path": "voice.txt",
+      "bytes": 50900,
+      "files": [
+        "SKILL.md",
+        "references/runtime.md",
+        "references/api/luajava.md",
+        "references/api/lua-extensions.md",
+        "references/voice.md",
+        "references/api/actions.md",
+        "references/api/service.md",
+        "references/api/async.md",
+        "references/packaging.md",
+        "assets/voice/main.lua",
+        "references/api/click-flow.md"
+      ]
+    },
+    {
+      "name": "network",
+      "path": "network.txt",
+      "bytes": 7881,
+      "files": [
+        "references/api/http.md",
+        "references/api/async.md",
+        "examples/http-preview/main.lua"
+      ]
+    },
+    {
+      "name": "ocr",
+      "path": "ocr.txt",
+      "bytes": 7075,
+      "files": [
+        "references/api/ocr.md",
+        "references/api/async.md",
+        "examples/ocr-preview/main.lua"
+      ]
+    },
+    {
+      "name": "actions",
+      "path": "actions.txt",
+      "bytes": 14215,
+      "files": [
+        "references/api/builtins.md"
+      ]
+    },
+    {
+      "name": "click",
+      "path": "click.txt",
+      "bytes": 32761,
+      "files": [
+        "references/click/README.md",
+        "references/click/table.md",
+        "references/click/selectors.md",
+        "references/click/schedule.md",
+        "references/click/functions.md",
+        "references/click/coordinates.md",
+        "references/click/lifecycle.md",
+        "references/click/examples.md",
+        "references/api/click-flow.md",
+        "examples/click-sequence/main.lua",
+        "examples/click-branch/main.lua",
+        "examples/click-functions/main.lua"
+      ]
+    },
+    {
+      "name": "androlua-ui",
+      "path": "androlua-ui.txt",
+      "bytes": 20733,
+      "files": [
+        "references/androlua/README.md",
+        "references/androlua/host.md",
+        "references/androlua/ui.md",
+        "references/androlua/graphics.md",
+        "references/api/bridge-details.md",
+        "examples/editor-tool/main.lua",
+        "examples/expandable-tool/main.lua",
+        "examples/drawable-tool/main.lua"
+      ]
+    },
+    {
+      "name": "androlua-async",
+      "path": "androlua-async.txt",
+      "bytes": 7752,
+      "files": [
+        "references/androlua/async.md",
+        "references/api/async.md",
+        "examples/ticker-tool/main.lua"
+      ]
+    },
+    {
+      "name": "androlua-network-files",
+      "path": "androlua-network-files.txt",
+      "bytes": 11691,
+      "files": [
+        "references/androlua/network.md",
+        "references/androlua/files.md",
+        "references/api/http.md",
+        "references/api/storage.md"
+      ]
+    },
+    {
+      "name": "androlua-catalog",
+      "path": "androlua-catalog.txt",
+      "bytes": 19466,
+      "files": [
+        "references/androlua/README.md",
+        "references/androlua/classes.md",
+        "references/androlua/internal.md",
+        "references/api/bridge-details.md"
+      ]
+    }
+  ]
+}

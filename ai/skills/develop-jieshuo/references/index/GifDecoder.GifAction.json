@@ -1,0 +1,26 @@
+{
+  "class": "com.androlua.GifDecoder.GifAction",
+  "kind": "interface",
+  "modifiers": "public static",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "parseOk",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean parseStatus, int frameIndex",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 1,
+  "field_count": 0,
+  "group": "graphics",
+  "class_reference": "references/androlua/graphics.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

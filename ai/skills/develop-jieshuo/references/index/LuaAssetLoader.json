@@ -1,0 +1,46 @@
+{
+  "class": "com.androlua.LuaAssetLoader",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "JavaFunction",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaAssetLoader",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext luaContext, LuaState L",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "execute",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "readAsset",
+      "kind": "method",
+      "return": "byte[]",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "IOException",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 3,
+  "field_count": 0,
+  "group": "internal",
+  "class_reference": "references/androlua/internal.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

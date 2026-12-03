@@ -1,0 +1,47 @@
+{
+  "class": "com.luajava.LuaStack",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "put",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String name, LuaState L",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "get",
+      "kind": "method",
+      "return": "LuaState",
+      "parameters": "String name",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "call",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String name, String func, Object[] arg",
+      "static": true,
+      "modifiers": "public static",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "implicit_constructor_not_counted": true,
+  "count": 3,
+  "field_count": 0,
+  "group": "bridge",
+  "class_reference": "references/api/bridge-details.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

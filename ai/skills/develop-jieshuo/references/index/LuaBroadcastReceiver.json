@@ -1,0 +1,36 @@
+{
+  "class": "com.androlua.LuaBroadcastReceiver",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "BroadcastReceiver",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaBroadcastReceiver",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "OnReceiveListerer rlt",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onReceive",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Context context, Intent intent",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 2,
+  "field_count": 0,
+  "group": "async",
+  "class_reference": "references/androlua/async.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

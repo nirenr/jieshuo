@@ -1,0 +1,7462 @@
+{
+  "class": "com.nirenr.talkman.TalkManAccessibilityService",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 907,
+  "methods": [
+    {
+      "name": "isTatansIme",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSystemService",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "@NonNull String name",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isWindowStateChanged",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLastSetFocusViewTime",
+      "kind": "method",
+      "return": "long",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseRawTap",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseRawTap",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseRawClick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean useRawClick",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseRawClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getGesturePackage",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "setNotificationInTouchNoSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNotificationInCallNoSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNotificationInAutoReadNoSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNotificationInInterruptionFilterNoSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNotificationInMediaAppPlayingNoSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNotificationInTimerModeNoSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "swipe",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo button, int x, int y, int t",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "focusHtml",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseKeepType",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseKeepType",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseMultiTouchMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getTextMove",
+      "kind": "method",
+      "return": "TextMove",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkAction",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node, AccessibilityNodeInfo.AccessibilityAction action",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasChildNodeInfoText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasChildNodeInfoText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source, boolean isList",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasChildNodeInfoTextAux",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTouchExplorationMode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "boolean mode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseAccessibilityVolume",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseAsyncAccessibilityVolume",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseAccessibilityVolume",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAccessibilityVolume",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isAccessibilityVolume",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseAccessibilityVolumeFix",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseAccessibilityVolumeFix",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "startReadMode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "nodeChangedListManager",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "addNodeChangedList",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "unlock",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "lock",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isLock",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isTimerMode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "asyncTrans",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseSpeakKey",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAutoSpeakApps",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Set<String> newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadAutoSpeakBlacklist",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseTouchStop",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseLoopMoveSpace",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseLoopMoveSpace",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseViewTypeMoveMode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseViewTypeMoveMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseMoreNode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseMoreNode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "editDict",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getAllTextSplitList",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "isUseAlarm",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseListItemIndexRealTime",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean bool",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseCustomDictRegex",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean bool",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setProfiles",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setProfiles",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String p",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTtsPitch",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAsyncTTSSpeed",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int value",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAsyncTTSVolume",
+      "kind": "method",
+      "return": "void",
+      "parameters": "float v",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAsyncAudioFocus",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isAsyncUseProixmitySensor",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAsyncUseProixmitySensor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAsyncUseTouchStop",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAsyncUseWakeLock",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAsyncTtsPitch",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int i",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTtsScale",
+      "kind": "method",
+      "return": "void",
+      "parameters": "float v",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getTtsScale",
+      "kind": "method",
+      "return": "float",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAsyncTtsScale",
+      "kind": "method",
+      "return": "void",
+      "parameters": "float v",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAsyncUseAccessibilityVolume",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "asyncStop",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseNavigationGesture",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseNavigationGesture",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNavigationGestureWidth",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int width",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNavigationGestureWidth",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseScrollListKeepPosition",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLastEdittext",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getRawNodeInfoText3",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "setUseNewWebMove",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseNewWebMove",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setFalseTouchPreventionEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setFalseTouchPrevention",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseProximityFalseTouchPrevention",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseProximityFalseTouchPrevention",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseProximityFalseTouchPreventionOnlyLock",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAutoShowVirtualScreen",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "startDebug",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "stopDebug",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseCustomSpeakClear",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseCustomSpeakSymbolNumber",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseEmojiSpeakClear",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setIncallMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setIncallMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isIncallMode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseNoBluetooth",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "editNodeName",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseCustomNodeName",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseInputMethodNoTouch",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseInputMethodDoubleTap",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseInputMethodSpeakKey",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseInputMethodSpeakWord",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseInputMethodSpeakCandidate",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseInputMethodSpeakCommit",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseInputMethodSpeakPassword",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseInputMethodSpeakCommitSpace",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTTSSpeed",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean add",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseScreenOnSpeakBattery",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseScreenOnSpeakNotification",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseFastMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseFastMode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "speakAllNotification",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isCN",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setModeAudio",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int i",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseGameModeNoSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseGameModeNoEdge",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isNear",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getWxNode",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getWtNode",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "sendKeyEvent",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int keycode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "sendKeyEvent",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int keycode, int meta",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "commitText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onAsyncSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onSpeak2",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onAsyncSpeak2",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLastSpeakText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "getSelectionText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "setUseShowText",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseWindowTitleChanged",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTouchExplorationModeRunnable",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Runnable runnable, long l",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseEditHint",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseSpeakState",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseNewTextMoveType",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isRingMode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setDoubleFlingTime",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int i",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseScrollListIndex",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkId",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node, String s",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkId2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node, String s",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "editNodeInfo",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final AccessibilityNodeInfo mNode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "speakTimer",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "long sec",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "speakTimer",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "long sec, long start, Set<String> cs",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getEdgeGestures",
+      "kind": "method",
+      "return": "EdgeGestures",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "showText2",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String s",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseImageToText",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseImageToText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "showAllNode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseMoveWindow",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setPauseGesture",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isInGestureDetectionPassthroughRegion",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x, int y",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isPauseGesture",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "reLoadTTS",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseAutoViewType",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseAutoViewType",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseInputMethodNoGesture",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean useInputMethodNoGesture",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseInputMethodNoGesture",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "showGrid",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNavBarHeight",
+      "kind": "method",
+      "return": "int",
+      "parameters": "Context context",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSoundClockTime",
+      "kind": "method",
+      "return": "long",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSoundTickTime",
+      "kind": "method",
+      "return": "long",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSplitContext",
+      "kind": "method",
+      "return": "List<String>",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseEffectPro",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseEffectPro",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onGestureDetectionStarted",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setPauseGestureDetection",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setInEdgeGesture",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNoTouch",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getGestureId",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getGestureId2",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "isUseLeftRight",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getInstance",
+      "kind": "method",
+      "return": "TalkManAccessibilityService",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "unregisterReceiver",
+      "kind": "method",
+      "return": "void",
+      "parameters": "BroadcastReceiver receiver",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "registerReceiver",
+      "kind": "method",
+      "return": "Intent",
+      "parameters": "@Nullable BroadcastReceiver receiver, IntentFilter filter",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "registerReceiver",
+      "kind": "method",
+      "return": "Intent",
+      "parameters": "LuaBroadcastReceiver.OnReceiveListerer ltr, IntentFilter filter",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "registerReceiver",
+      "kind": "method",
+      "return": "Intent",
+      "parameters": "LuaBroadcastReceiver receiver, IntentFilter filter",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "registerReceiver",
+      "kind": "method",
+      "return": "Intent",
+      "parameters": "@Nullable BroadcastReceiver receiver, IntentFilter filter, int flags",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "registerReceiver",
+      "kind": "method",
+      "return": "Intent",
+      "parameters": "@Nullable BroadcastReceiver receiver, IntentFilter filter, @Nullable String broadcastPermission, @Nullable Handler scheduler",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "registerReceiver",
+      "kind": "method",
+      "return": "Intent",
+      "parameters": "@Nullable BroadcastReceiver receiver, IntentFilter filter, @Nullable String broadcastPermission, @Nullable Handler scheduler, int flags",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "pauseTouchMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long sec",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isTouchMode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isDimmed",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "sendText",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "sendKey",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setGameMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean mode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setInputMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean mode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTouchMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean mode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseNode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseNode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isSelectionMode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "setSelectionMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean selectionMode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getHandler",
+      "kind": "method",
+      "return": "Handler",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "isVolumeKeyEnabled",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setVolumeKeyEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean volumeKeyEnabled",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isCharMode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "setCharMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "allStop",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "isSpeeching",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "setSpeeching",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean speeching",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isSpeaking",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "isSpeaking2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "setSpeaking",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean speaking",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getRecordNode",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLight",
+      "kind": "method",
+      "return": "float",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "speakLight",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isWakeLock",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setWakeLock",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean wakeLock",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setWakeLock_aux",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final boolean wakeLock",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setWakeLock",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long wakeLock",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isPartialWakeLock",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setPartialWakeLock",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean wakeLock",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAcquireWakeLock",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean wakeLock",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isAutoSpeechEnabled",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAutoSpeechEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean autoSpeechEnabled",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isAutoSpeech",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAutoSpeech",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean autoSpeech",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isTTSEnabled",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTTSEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean TTSEnabled",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "findFocusView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo def",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getFocusView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "findFocusView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "setFocusView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTextToSpeechListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final TextToSpeechListener lister",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setSpeechRecognitionListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final SpeechRecognitionListener lister",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setSpeechRecognitionListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final SpeechRecognitionListener lister, int flag",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onTTSStart",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onTTSStop",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onTTSEnd",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onTTSStart",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int type",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onTTSStop",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int type",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onTTSEnd",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int type",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onASRStart",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "resetStreamVolume",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onASRStop",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onASREnd",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String nbest",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getStreamVolume",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setStreamVolume",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int volume",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setVoiceHelperMediaMuteMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean mode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isInLongSpeak",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "lowerVolume",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "raiseVolume",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "lowerVolume2",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "raiseVolume2",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getAudioMode",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getMode",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getRawMode",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onCreate",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSpeechRecognizer",
+      "kind": "method",
+      "return": "BaiduSpeechRecognizer",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "create",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkSelfPermission",
+      "kind": "method",
+      "return": "int",
+      "parameters": "String permission",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "acceptRingingCall",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "endRingingCall",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "acceptCall",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "endCall",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getAlarmInterval",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "nextAlarm",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "nextTimer",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseShowDisabledQuickMenu",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseShowDisabledQuickMenu",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "reLoad",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSharedPreferences",
+      "kind": "method",
+      "return": "SharedPreferences",
+      "parameters": "String name, int mode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isLoad",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasNavigationBar",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Context context",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "deviceHasNavigationBar",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFileName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String name, String ext",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadHotKeyPackage",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Set<String> hotKeyPackageList",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadHotKeyPackage",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String hotKeyPackage",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadHotKey",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setup",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String p",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getStatusBarWindowHeight",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getStatusBarHeight",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadNotificationWhiteList",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadNotificationBlackList",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadContentBlacklist",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "addContentBlacklist",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadSound",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadSoundPackage",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String path",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getDurationFromFilePath",
+      "kind": "method",
+      "return": "long",
+      "parameters": "String filePath",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkNetwork",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkNetworkWiFi",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "keyLock",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isSupperMode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setSupperMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean enable",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setSupperModeAux",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean enable",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkTalkback",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getEventCount",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getEventTime",
+      "kind": "method",
+      "return": "long",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getHoverCount",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getHoverTime",
+      "kind": "method",
+      "return": "long",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getTouchExpCount",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getTouchExpTime",
+      "kind": "method",
+      "return": "long",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "clearStatInfo",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onAccessibilityEvent",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final AccessibilityEvent event",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkWeixinVer",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onScreenOff",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onScreenOn",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onScreenOn2",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isEditMode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "regEvent",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String name, LuaFunction function",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getEventFunc",
+      "kind": "method",
+      "return": "LuaFunction",
+      "parameters": "String name",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setClearNode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getRootNode",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getRootInActiveWindow",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getRootInActiveWindow",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "addAutoSpeakCache",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "showAutoSpeakCache",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAutoSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isAutoSpeak",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getAutoSpeakBlacklist",
+      "kind": "method",
+      "return": "List<String>",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkBlackList",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String text, List<String> mAutoSpeakBlacklist",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "stop",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "getClickList",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUsePagerScroll",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseMoveWindow",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseSupperFilter",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseUpLongQuickMenu",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseEdgeGesture",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseEdgeGesture",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setEdgeGesture",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseBottomMenuEdgeGesture",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getTTS",
+      "kind": "method",
+      "return": "AutoTTS",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseRingtoneVolume",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x, int y",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "isRawClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toRawClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x, int y",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "click",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Point p",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "ocrClick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String[] b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "rawClick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int[] p",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "click",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x, int y",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "longClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Point p",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "longClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x, int y",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "press",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Point p, int delay",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "press",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int x, int y, int delay",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "tap",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "swipe",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Point p1, Point p2, int delay",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "swipe",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final int x1, final int y1, final int x2, final int y2, final int delay",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "doubleSwipe",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "double x1, double y1, double x2, double y2, int d",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "doubleSwipe",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final int x1, final int y1, final int x2, final int y2, final int delay",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "swipe",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final int x1, final int y1, final int x2, final int y2, final int delay, int loop",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "swipe",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final int x1, final int y1, final int x2, final int y2, final int delay, int loop, String app",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "left",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "right",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "leftPage",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "rightPage",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "upPage",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "downPage",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "longClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "click2",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "select",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "click3",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "click",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "longHold",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "doubleClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "rawDoubleClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "press",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo, int t",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "toClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "toClick1",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toClick2",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toClick3",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toClick4",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toClick5",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toClick6",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "toLongClick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isTouch",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTouchIdx",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int i",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "canAddLabel",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLastScrollIndex",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onIncall",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityEvent event",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "focusSound",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "clearAccessibilityFocus",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "reAccessibilityFocus",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "accessibilityFocus",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final AccessibilityNodeInfo nodeInfo, final boolean isStart",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "accessibilityFocus",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "showOnScreen",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "showOnScreen2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkBound4",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "accessibilityFocus2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAccessibilityFocus",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "setAccessibilityFocus2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isSeekBar",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo nodeInfo",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "findCheckView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSelectionEnd",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "getSelectionStart",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "onNotificationBar",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Notification not",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getAppName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "Notification not",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "addNotificationMap",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String appName, String text, PendingIntent pt",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isInterruptionFilter",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isMediaAppPlaying",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onToast",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityEvent event",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "beep",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "vibrate",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "vibrate_aux",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "vibrate",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean bool",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "vibrate",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final int vibrateIntensity",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "playSoundGestureBegin",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "playSoundGestureEnd",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "playSoundTick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "playSoundScroll",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "playSoundActionItem",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "playSoundScroll",
+      "kind": "method",
+      "return": "void",
+      "parameters": "float f",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "playSoundTick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int loop",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "playSoundClock",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "playSoundClock",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int loop",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "playSoundClick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "play",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final String name",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "getAppName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityEvent event",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getAppName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getAppName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getAppNameAndVer",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String pkg",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getAppName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String pkg",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "isEditView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isListView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isListView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityEvent source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isScrollView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isListView2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "findListView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isInListView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isInHome",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isInWebView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isInWebView2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isInScrollView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "getListView2",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getListView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "getWebScrollView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getListViewItem",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isClickable",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isAccessibilityFocusable",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "checkParent",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "checkParent",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityEvent event, AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "checkNumber",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkGoogleNumber",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkSamsungNumber",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkNode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityEvent event, AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkBound3",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkOneNode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkNode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isNoneFocusView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo parent",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "noneFocus",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "noneFocusView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkClassName",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node, String name",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkPackageName",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node, String name",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkPackageName",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node, String name, String name2",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkPackageName",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityEvent node, String name",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkPackageName",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityEvent node, String name, String name2",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkPackageName",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityEvent node, String[] name",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkPackageName",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node, String... name",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "checkBound2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasChildNodeInfoClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasChildNodeInfoAllClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasChildNodeInfoNoneClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "nodeInfoEquals",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node1, AccessibilityNodeInfo node2",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onHoverEnter",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getRootNodeInfo",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "speakSourceText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityEvent event, AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSpeakSourceText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityEvent event, AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getRawSpeakSourceText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityEvent event, AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isWebView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNodeInfoResId",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getCloudNodeInfoLabel",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final String appName, final String id",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setCloudNodeInfoLabel",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final String appName, final String id, final String label",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getIndexLabel",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getViewIdResourceName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "getNodeInfoLabel",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getNodeInfoLabelExt",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNodeIndexId",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNodeLabel",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNodeLabel",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source, String label, boolean isCloud",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNodeLabel",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String packageName, String viewId, String label, boolean isCloud",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getEventText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityEvent event",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getText3",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSourceText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getText4",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getRawNodeInfoText2",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNodeInfoText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "splitRow",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "String ss",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "splitRow2",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "String ss",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "splitRow3",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "String ss",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getRawNodeInfoText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "hasNodeInfoText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNodeInfoText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "StringBuilder buf, AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getRawNodeInfoText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "StringBuilder buf, AccessibilityNodeInfo source",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getHintText",
+      "kind": "method",
+      "return": "CharSequence",
+      "parameters": "AccessibilityNodeInfo mInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getViewName2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "StringBuilder buf, AccessibilityNodeInfo source, boolean hasText",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getRoleDescription",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "StringBuilder buf, AccessibilityNodeInfo mInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getRoleDescription",
+      "kind": "method",
+      "return": "CharSequence",
+      "parameters": "AccessibilityNodeInfo mInfo",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getViewName",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "StringBuilder buf, AccessibilityNodeInfo source, boolean hasText",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isInputWindowOnScreen",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isShowInputWindow",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getInputWindowNode",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isInInputWindow",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getWindows",
+      "kind": "method",
+      "return": "List<AccessibilityWindowInfo>",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getInputMethodManager",
+      "kind": "method",
+      "return": "InputMethodManager",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isShowIME",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onInterrupt",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getGestureCount",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getGestureTime",
+      "kind": "method",
+      "return": "long",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onGesture",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "@NonNull AccessibilityGestureEvent gestureEvent",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toMulti",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "findView",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "AccessibilityNodeInfo source, AccessibilityNodeInfo.AccessibilityAction action",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toHeadsetHook",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "doGestureFile",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int gestureId, AccessibilityNodeInfo focusView",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "doBooleanFile",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String path, AccessibilityNodeInfo focusView, String arg",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "doBooleanFile",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String path, AccessibilityNodeInfo focusView",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toStart",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toEnd",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toListViewStart",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toListViewEnd",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toNextWindow",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toPreviousWindow",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toNext",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toPrevious",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toNext",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node, boolean child",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toPrevious",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node, boolean child",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toChild",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toQuickSettings",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toLockScreen",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toPowerDialog",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toTakeScreenshot",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toTakeScreenshot3",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "showAllNode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String path",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toTakeScreenshot",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toParent",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toBack",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toHome",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toSplitScreen",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toRecents",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toNotifications",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toClick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "toLongClick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getMessage",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getButton1",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getButton2",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isAutoNext",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAutoNext",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean autoNext",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isAutoPrevious",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAutoPrevious",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean autoPrevious",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isAutoRead",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "setAutoRead",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean autoNext",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isAutoReadEnabled",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "setAutoReadEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean autoNext",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "asyncSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "asyncSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int type, String text",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "asyncAppendSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int type, String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "postSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long time, final String text",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "appendSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "appendSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int t, String text",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "appendSpeak2",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "speak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int id",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "ttsSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "speak_aux",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "speak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "splitSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "splitSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text, boolean slow",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "rawSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String text",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "setRawSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "startListening",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "stopInputting",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "startInputting",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "startInput",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "startInput",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "startInputting",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onConfigurationChanged",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Configuration newConfig",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getOrientation",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isLandscape",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "onDestroy",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/async.md"
+    },
+    {
+      "name": "destroy",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "bindService",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Intent service, ServiceConnection conn, int flags",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "unbindService",
+      "kind": "method",
+      "return": "void",
+      "parameters": "ServiceConnection conn",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "print",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String tag",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "print",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String tag, Object arg",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseAppTTS",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTtsEngine",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTtsEngine",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAsyncTtsEngine",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseProixmitySensor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean isUseSensor",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseProixmitySensor",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseHotkey",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseHotkey",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toSelect",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo focusView",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "check",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String type, AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "longCopy",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isLongCopy",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setLongCopy",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean bool",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "cancelAll",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "cancelAll",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean bool",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "execute",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String menu",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "execute",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String menu, final AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "execute_action",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node, String cmd",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ocrScreen",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/ocr.md"
+    },
+    {
+      "name": "ocrScreen2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/ocr.md"
+    },
+    {
+      "name": "showQuickView",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "showVirtualScreen",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "showVirtualTableScreen",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getPackageName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo focusView",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "navigation",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String menu",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "click",
+      "kind": "method",
+      "return": "void",
+      "parameters": "double x, double y",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "press",
+      "kind": "method",
+      "return": "void",
+      "parameters": "double x, double y, int d",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "swipe2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final int x1, final int y1, final int x2, final int y2, final int delay",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "swipe2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "double x1, double y1, double x2, double y2, int d",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "swipe",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "double x1, double y1, double x2, double y2, int d",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "swipe",
+      "kind": "method",
+      "return": "void",
+      "parameters": "double x1, double y1, double x2, double y2, int d, int l",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "swipe",
+      "kind": "method",
+      "return": "void",
+      "parameters": "double x1, double y1, double x2, double y2, int d, int l, String app",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "asyncSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int id",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "findAccessibilityNodeInfo",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "String s",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "findAccessibilityNodeInfoByText",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "String s, int i",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "speakOnScreen",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getMissedCallsCount",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getDefaultDialerPackage",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "speakTime",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "speakNowTime",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "speakNetInfo",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "speakTimeInfo",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getBatteryLevel",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isBatteryConnected",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getMobileLevel",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getWifiLevel",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "tool",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String dir, String cmd",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "cmd",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String dir, String cmd",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "plugin",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String dir, String cmd, AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "navigation",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String dir, String menu",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "tool",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String cmd",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "cmd",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String cmd",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "plugin",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String cmd, AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "postExecute",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long time, final String menu, final AccessibilityNodeInfo node, final LuaFunction callback",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "postExecute",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long time, final String menu, final AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "postClick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long time, final LuaTable buttons",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/click-flow.md"
+    },
+    {
+      "name": "postClick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long time, final LuaTable buttons, final LuaFunction callback",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/click-flow.md"
+    },
+    {
+      "name": "click",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "LuaTable buttons",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "click",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "LuaTable buttons, final LuaFunction callback",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "loopClick",
+      "kind": "method",
+      "return": "LoopClickRunnable",
+      "parameters": "long delayMillis, int idx, final LuaTable buttons",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/click-flow.md"
+    },
+    {
+      "name": "findClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String[] buttons",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "findClick",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String name",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "findFocus",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String[] buttons",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "click",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String appName, String label, int[] buttons",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "youTu",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int type, final AccessibilityNodeInfo node, OcrResult.OCRListener listener",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "youTu",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int type, OcrResult.OCRListener listener",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "big",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int type, String q, final AccessibilityNodeInfo node, OcrResult.OCRListener listener",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "big",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int type, String q, OcrResult.OCRListener listener",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ocrScreen",
+      "kind": "method",
+      "return": "void",
+      "parameters": "OcrResult.OCRListener listener",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/ocr.md"
+    },
+    {
+      "name": "ocrToLayout2",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final BaiduAI.AipTaskCallback callback",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isOcring",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ocr3",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final Rect rect, OcrResult.OCRListener listener",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "ocr",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final Rect node, OcrResult.OCRListener listener",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/ocr.md"
+    },
+    {
+      "name": "getScreenShot",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final Rect rect, final ScreenCaptureListener listener",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/ocr.md"
+    },
+    {
+      "name": "getScreenShot2",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final ScreenCaptureListener listener",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getScreenShot",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final AccessibilityNodeInfo node, final ScreenCaptureListener listener",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/ocr.md"
+    },
+    {
+      "name": "setDimmed",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setDimmedEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getScreenShot",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final ScreenCaptureListener listener",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/ocr.md"
+    },
+    {
+      "name": "showNotificationBox",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "notificationBox",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toastNotificationBox",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "announcementNotificationBox",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "windowsNotificationBox",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUpTap",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUpTap",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean upTap",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isMenuUpTap",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setMenuUpTap",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean upTap",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNaviUpTap",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean useUpTap",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnlyNotification",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean only",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setLongClickTime",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int time",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTimerMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean mode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTimerModeAux",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean mode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getTimerModePauseTime",
+      "kind": "method",
+      "return": "long",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTimerModePause",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean mode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "addTimer",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "addTimer",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "ArrayList<String> tag",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getTimerTags",
+      "kind": "method",
+      "return": "String[]",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseUpLongClick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseOfflineTTS",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean useOfflineTTS",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getEditText",
+      "kind": "method",
+      "return": "AccessibilityNodeInfo",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getAllEditTextList",
+      "kind": "method",
+      "return": "ArrayList<AccessibilityNodeInfo>",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getAllEditTextList",
+      "kind": "method",
+      "return": "ArrayList<AccessibilityNodeInfo>",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getEditText",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo node, ArrayList<AccessibilityNodeInfo> textList",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getAllText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "int minLength",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getAllTextList",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "AccessibilityNodeInfo focus",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getAllTextList",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getWebAllText",
+      "kind": "method",
+      "return": "String",
+      "parameters": "int minLength",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getWebAllTextList",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "getAllAppList",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "asyncGetAllApp",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toPinyin",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String text",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "startApp",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String appName",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "startApp2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String appName",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "startAppExtend",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String appName",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "deleteApp",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String appName",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "installApp",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String appName",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getClipboardList",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "toPreviousLine",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toNextLine",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toNextParagraph",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toPreviousParagraph",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toNextRow",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toPreviousRow",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toNextWord",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toPreviousWord",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toNextChar",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toPreviousChar",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toTextStart",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toTextEnd",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "setSelection",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo node, int idx",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "toNextPage",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "toPreviousPage",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "scrollForward",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "scrollBackward",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "scrollForwardFind",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final AccessibilityNodeInfo listNode, final AccessibilityNodeInfo focusView",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "scrollForwardFind2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final AccessibilityNodeInfo listNode, final AccessibilityNodeInfo focusView",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "scrollBackwardFind",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final AccessibilityNodeInfo listNode, final AccessibilityNodeInfo focusView",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "scrollBackwardFind2",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final AccessibilityNodeInfo listNode, final AccessibilityNodeInfo focusView",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "openActivity",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String path",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "speakAllText",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "speakAllText",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AccessibilityNodeInfo focus",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onLockedBootCompleted",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "onUnlockedBootCompleted",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTTSSpeed",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int aFloat",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTTSVolume",
+      "kind": "method",
+      "return": "void",
+      "parameters": "float v",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTTSSpeaker",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUsageHints",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setSound",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setVibrate",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setScreenOffSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseListIndex",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "openUrl",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String jurl",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "setAudioFocus",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean audioFocus",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseLog",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isDebug",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNotificationSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean notificationSpeak",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnScrolledListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "OnScrolledListener listener",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnAccessibilityFocusedListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "OnAccessibilityFocusedListener listener",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "insert",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo mEditView, String text",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "pasteText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo mEditView, String text",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "paste",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo mEditView, CharSequence text",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "paste",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo mEditView",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "paste",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "paste",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "CharSequence text",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "clear",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "addFavorites",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String text",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "addClipboard",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "copy",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "copy",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "CharSequence t",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "appendCopy",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "appendCopy",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "CharSequence t",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "insertText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo mEditView, String s",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "setText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String s",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "setText",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo mEditView, String s",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "setUseTouchMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean touchMode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUnknownLabel",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean unknown_label",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setSingleTap",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean singleTap",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUpTapEnabled",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUpTapEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean upTap",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isAsyncSpeakEnabled",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAsyncSpeakEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean enabled",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setSoundVolume",
+      "kind": "method",
+      "return": "void",
+      "parameters": "float volume",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNotificationBarSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean enabled",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNotificationToastSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean enabled",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNotificationAnnouncementSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean enabled",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNotificationBlackList",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String blackList",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNotificationWhiteList",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String whiteList",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNotificationAppNameSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean appNameSpeak",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isEnabled",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "setEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean enabled",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isTapMode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTapMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean tapMode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setVibrateIntensity",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int intensity",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getVibrateIntensity",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseProgress",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseScrollListIndex",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseContentChanged",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setDoubleFling",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean doubleFling",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseViewName",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseNodeInfo",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseContentTreeChanged",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadGesturePackage",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String path",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadGesturePackage",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Set<String> path",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseOCR",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseOCR",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setContentBlacklist",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String contentBlacklist",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseHeadSetKey",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseWakeLock",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseVolumeKeyEnabled",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseVolumeKeyEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "init",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setCharModeGesture",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean charModeGesture",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isCharModeGesture",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNotificationSummary",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean summary",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseImageFilter",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getFavoritesList",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "getDescriptionFromConfig",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String appName",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseLeftRight",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseListItemIndex",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseOldPrevious",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseOldPrevious",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseSingleTTS",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseSingleTTS",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isRinging",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseForeground",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseForeground",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean useForeground",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setForeground2",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean useForeground",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseSpeakQqChanged",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNextChapterKeyword",
+      "kind": "method",
+      "return": "String[]",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getPreviousChapterKeyword",
+      "kind": "method",
+      "return": "String[]",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getLeftButton",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setLeftButton",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String button",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getRightButton",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setRightButton",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String button",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "findAccessibilityNodeInfoByText",
+      "kind": "method",
+      "return": "List<AccessibilityNodeInfo>",
+      "parameters": "String s",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "findAccessibilityNodeInfoById",
+      "kind": "method",
+      "return": "List<AccessibilityNodeInfo>",
+      "parameters": "String s",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "findAccessibilityNodeInfoByPinyin",
+      "kind": "method",
+      "return": "List<AccessibilityNodeInfo>",
+      "parameters": "String s",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isScreenOn",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "setUseAlarm",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean useAlarm",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasClickSpan",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseLongClickVoiceInput",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseLongClickVoiceImage",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isVoiceInputAppendMode",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setVoiceInputAppendMode",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean mode",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getTextFormatter",
+      "kind": "method",
+      "return": "TextFormatter",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseForegroundPro",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUsePowerSave",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setSensor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean sensor",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setKeepFocusPosition",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean keep",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseAutoFocus",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "scrollForward",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final AccessibilityNodeInfo node, final OnScrolledListener listener",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "scrollBackward",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "final AccessibilityNodeInfo node, final OnScrolledListener listener",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "isEditable",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo focusView",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "isInCalling",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "doBooleanFunction",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String substring, AccessibilityNodeInfo focus",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isQuickView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isQuickView",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseInputMethodGesture",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseVolumeKeyMoveText",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseScreenOffSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseScreenOnSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isSpeakListViewItem",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setSpeakListViewItem",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean speak",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseMoveListViewItem",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseMoveListViewItem",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUsePinyinSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "reCreate",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getUserName",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseCloudLabel",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseCloudLabel",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAlarmInterval",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int interval",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseSpeakWindowAllChanged",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "doCmd",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String path",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "setUseWakeLockPro",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseTextFormatFirst",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean useTextFormatFirst",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseTextFormatFirst",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseTextFormatCharNumber",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean useTextFormatCharNumber",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseUseTextFormatCharNumber",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseSlowSpeed",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean useSlowSpeed",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseSlowSpeed",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTimerInterval",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int interval",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getTimerInterval",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNowTime",
+      "kind": "method",
+      "return": "long",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseFingerprintGesture",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUnknownIndex",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAlarmStartHour",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Integer hour",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAlarmHours",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Set<String> hours",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAlarmEndHour",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Integer hour",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "colorClick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final double x1, final double y1, final double x2, final double y2, final int r, final int g, final int b, final int d",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setEdgeGestureWidth",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Integer edgeGestureWidth",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseSmallFilter",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseTextFormatCharUpper",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseTextFormatCharUpper",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseFloatMenu",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseFloatMenu",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isAutoTrans",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAutoTrans",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean autoTrans",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getCustomActions",
+      "kind": "method",
+      "return": "ArrayList<AccessibilityNodeInfo.AccessibilityAction>",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/node.md"
+    },
+    {
+      "name": "getExtActions",
+      "kind": "method",
+      "return": "ArrayList<AccessibilityExtAction>",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseWebMove",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseWebMove",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseTextFormatReadWord",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseTextFormatReadWord",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setGameModeList",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Set<String> gameModeList",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNoKeyList",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Set<String> noKeyList",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseDpadKey",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean use",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseDpadKey",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "requestPermissions",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String permission",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "requestPermissions",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String[] permission",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNodeTree",
+      "kind": "method",
+      "return": "ArrayList<AccessibilityNodeInfo>",
+      "parameters": "",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/service.md"
+    },
+    {
+      "name": "isAutoEnabled",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "nextRun",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final String action, final int[] ints",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadAllTimerRun",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseWebViewName",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean useWebViewName",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseCustomDictSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean value",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseCustomSymbolSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean value",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseEmojiSpeak",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean value",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseLoopMove",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean value",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseLoopMove",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseScrollListContent",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseScrollListContent",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseViewMove",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean newValue",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isUseViewMove",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "showNodeInfo",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final AccessibilityNodeInfo node",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNodeIndexId2",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getIndexLabel2",
+      "kind": "method",
+      "return": "String",
+      "parameters": "AccessibilityNodeInfo source",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseTwoFingerRotor",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean enabled",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getAllDisplays",
+      "kind": "method",
+      "return": "List<Display>",
+      "parameters": "Context context",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setUseGestureDetection",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTouchFocusUserIntentTimeout",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int t",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setDoubleTapUserIntentTimeout",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int t",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTypingFocusUserIntentTimeout",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int t",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setServiceHandlesDoubleTap",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "setMultiFingerGesturesEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean b",
+      "static": false,
+      "status": "declaration-only"
+    }
+  ]
+}

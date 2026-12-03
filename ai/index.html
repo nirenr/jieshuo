@@ -1,11 +1,155 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="解说读屏开发 Skill、接口参考、项目模板与用户教程。"><title>解说 AI 开发中心</title><link rel="stylesheet" href="site.css"></head><body>
-<a class="skip" href="#main">跳到主要内容</a><header><div class="wrap bar"><a class="brand" href="index.html">解说 AI 开发中心</a><nav aria-label="网站导航"><a href="docs/index.html">用户教程</a><a href="skills/develop-jieshuo/index.html">开发技能</a><a href="llms.txt">AI 资料索引</a></nav></div></header><main id="main" class="wrap" tabindex="-1"><p class="tag">AGENT SKILL / 开发参考 / 用户教程</p><h1>让 AI 学会开发解说功能</h1><p class="lead">面向解说安卓读屏的插件、普通指令、手势功能、扩展工具与超级语音开发资料。可以在线查阅，也可以下载完整技能安装到支持 Agent Skills 的 AI 工具。</p><div class="action"><a class="primary" href="skills/develop-jieshuo.zip" download>下载完整 Skill ZIP</a><a href="skills/develop-jieshuo/SKILL.md">在线阅读 SKILL.md</a></div>
-<section aria-labelledby="start"><h2 id="start">选择使用方式</h2><div class="grid"><article class="tile"><h3>直接交给 AI</h3><p>提供技能入口和资料索引，让有网页访问能力的 AI 按任务读取。</p><a href="llms.txt">AI 资料索引 llms.txt</a></article><article class="tile"><h3>一次读取核心资料</h3><p>将技能入口、六份开发参考和五个模板合并为文本，便于无法递归访问网页的 AI。</p><a href="ai-reference.txt">打开核心开发资料</a></article><article class="tile"><h3>安装 Skill</h3><p>下载原始完整技能包，再按目标客户端的要求安装或导入。</p><a href="skills/develop-jieshuo/index.html">开发技能目录</a></article><article class="tile"><h3>学习解说使用</h3><p>31 篇用户教程，支持章节导航和全文搜索。</p><a href="docs/index.html">打开用户教程</a></article></div></section>
-<section aria-labelledby="prompt-title"><h2 id="prompt-title">复制给 AI</h2><div class="panel"><p>以下提示会使用当前站点的实际地址。AI 必须具有访问这些地址的能力；不能联网时，请下载技能包并上传相应文件。</p><label for="ai-prompt">开发请求提示词（可编辑）</label><textarea id="ai-prompt" rows="6">请阅读本站的 skills/develop-jieshuo/SKILL.md 和 llms.txt，根据任务加载相关参考与模板。仅使用资料明确支持的接口、语法和项目格式，交付完整文件及安装、绑定和测试步骤。未在手机实测时请注明。
-我的需求：请在此填写。</textarea><div class="action"><button type="button" id="copy-prompt">复制提示词</button><a href="ai-reference.txt">单文件开发资料</a></div><p role="status" id="copy-status"></p></div></section>
-<section aria-labelledby="refs"><h2 id="refs">开发参考</h2><div class="panel"><ul class="linklist"><li><a href="skills/develop-jieshuo/references/runtime.md">Lua 运行环境与常用接口</a></li><li><a href="skills/develop-jieshuo/references/commands.md">普通指令语法</a></li><li><a href="skills/develop-jieshuo/references/gestures.md">手势绑定与方案内功能</a></li><li><a href="skills/develop-jieshuo/references/tools.md">扩展工具开发</a></li><li><a href="skills/develop-jieshuo/references/voice.md">超级语音开发</a></li><li><a href="skills/develop-jieshuo/references/packaging.md">项目结构、打包与检查</a></li></ul></div></section><section aria-labelledby="more"><h2 id="more">下载与维护</h2><div class="panel"><ul class="linklist"><li><a href="docs/jieshuo-user-guide.zip" download>用户教程 ZIP</a></li><li><a href="skills/develop-jieshuo/version.json">版本与 SHA-256 校验信息</a></li><li><a href="部署说明.md">部署与更新说明</a></li></ul><p class="meta">本站不包含 MCP 后端、在线代码执行或手机连接。示例需在相应版本上验证后使用。</p></div></section></main><footer class="wrap foot">静态资料站 · 站点发布版 1.0.0 · 非解说应用版本号。技能与示例未进行 Android 真机验证。</footer><script>(()=>{const area=document.getElementById('ai-prompt'),status=document.getElementById('copy-status');const url=(p)=>new URL(p,document.baseURI).href;area.value=`请阅读解说开发 Skill：${url('skills/develop-jieshuo/SKILL.md')}
-资料索引：${url('llms.txt')}
-如不能逐个访问参考文件，请读取：${url('ai-reference.txt')}
-请先判断作品类型，再按需读取接口、语法和模板。不要编造接口；交付完整文件、安装/绑定步骤和测试方法。未真机测试请明确说明。
-我的需求：请在此填写。`;document.getElementById('copy-prompt').addEventListener('click',async()=>{try{if(!navigator.clipboard)throw new Error('Clipboard unavailable');await navigator.clipboard.writeText(area.value);status.textContent='已复制提示词。'}catch(e){area.focus();area.select();status.textContent='自动复制不可用，已选中文本，请使用设备的复制功能。'}});})();</script></body></html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="解说 AI 开发中心：输入需求，一键复制解说开发 Skill 提示词，查阅 Lua 接口、点击引擎、项目模板和用户教程。">
+<title>解说 AI 开发中心</title>
+<style>
+:root{color-scheme:light dark;--bg:#f5f8fa;--paper:#fff;--text:#17313a;--muted:#475e69;--accent:#00636c;--line:#d4e1e6;--tint:#e8f4f3}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 system-ui,-apple-system,BlinkMacSystemFont,"Microsoft YaHei",sans-serif}a{color:var(--accent);text-underline-offset:.19em;overflow-wrap:anywhere}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,textarea:focus-visible{outline:3px solid #c67600;outline-offset:4px}.wrap{max-width:1040px;margin:auto;padding:0 24px}.skip{position:absolute;top:-9em;left:1em;background:var(--paper);padding:.6em;z-index:4}.skip:focus{top:1em}header{background:#123946;color:#fff;padding:26px 0}header a{color:#fff}.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.brand{font-weight:740;font-size:20px}nav{display:flex;flex-wrap:wrap;gap:20px;font-size:14px}main{padding:40px 0 24px!important}h1,h2,h3{line-height:1.3;letter-spacing:.01em}h1{font-size:clamp(30px,5vw,46px);margin:0 0 14px}h2{font-size:23px;margin:36px 0 15px}h3{font-size:18px;margin:0 0 7px}p{margin:0 0 12px}.lead{font-size:19px;max-width:760px}.tag{font-size:13px;color:var(--muted);letter-spacing:.08em;margin:0 0 10px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:14px}.tile,.panel{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:19px}.tile p{color:var(--muted);font-size:14px}.tile a{display:inline-block;font-weight:650}.primary{display:inline-block;padding:.65rem 1.05rem;background:#00636c;color:white;text-decoration:none;border-radius:6px;font-weight:650}.primary:hover{text-decoration:underline}.action{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:22px}.meta{font-size:13px;color:var(--muted)}button{font:inherit;font-weight:600;background:var(--paper);color:var(--text);border:1px solid var(--line);padding:7px 13px;border-radius:6px;cursor:pointer}textarea{font:inherit;display:block;width:100%;min-height:130px;border:1px solid var(--line);border-radius:6px;padding:12px;background:var(--bg);color:var(--text);resize:vertical;overflow-wrap:anywhere}.linklist{margin:0;padding-left:1.4em}.linklist li{padding:.25em 0}.foot{border-top:1px solid var(--line);margin-top:30px;padding:20px 0 34px;color:var(--muted);font-size:13px}code{overflow-wrap:anywhere}#copy-status{min-height:1.7em;font-size:14px;color:var(--muted);margin:8px 0 0}@media(max-width:560px){.wrap{padding:0 16px}header{padding:18px 0}main{padding-top:26px!important}.tile,.panel{padding:15px}}@media(prefers-color-scheme:dark){:root{--bg:#10232b;--paper:#172e37;--text:#edf4f5;--muted:#c1d2d7;--accent:#94e2e5;--line:#415c66;--tint:#26424a}}
+
+/* Homepage-only styles; no changes to the existing site.css. */
+main.wrap{padding:32px 24px 24px!important}header .bar{gap:12px} .lead{font-size:17px}.tag{letter-spacing:.05em}.hero-actions{margin-top:15px}.generator{border-top:4px solid var(--accent);padding:24px}.generator h3{margin-top:22px}label,.field-label{font-weight:650}label[for]{display:block;margin:0 0 6px}.field{margin-top:18px}.field:first-child{margin-top:0}select{display:block;width:100%;max-width:360px;font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:10px;min-height:44px}select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #c67600;outline-offset:3px}textarea{min-height:0;line-height:1.65}#request{min-height:155px}#preview{min-height:235px;font-size:14px}#preview[readonly]{background:var(--bg)}fieldset{margin:18px 0 0;padding:12px 15px 10px;border:1px solid var(--line);border-radius:8px;min-width:0}legend{font-weight:650;padding:0 5px}.choice{display:flex;align-items:flex-start;gap:9px;padding:7px 0;font-weight:500}.choice input{width:18px;height:18px;flex:0 0 auto;margin:5px 0 0;accent-color:var(--accent)}.choice small{display:block;color:var(--muted);font-size:13px;line-height:1.5;font-weight:400}.subgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:0 18px}.help{color:var(--muted);font-size:14px;margin:7px 0 0}details{margin:16px 0 0;border:1px solid var(--line);border-radius:8px;padding:10px 13px}summary{cursor:pointer;font-weight:650;min-height:30px}button.primary{border-color:#00636c;min-height:46px}button{min-height:44px}button:disabled{cursor:not-allowed;opacity:.62}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}.status{font-size:14px;min-height:1.6em;margin:10px 0 0;color:var(--text);overflow-wrap:anywhere}.status.error{color:#9f311e}.preview-info{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:18px 0 5px}.preview-info label{margin:0}.length{font-size:13px;color:var(--muted)}.foot{padding:20px 24px 34px} .tile a{font-weight:600}.linklist li{padding:.35em 0}[hidden]{display:none!important} @media(max-width:560px){main.wrap{padding:24px 16px!important}.generator{padding:15px}header .bar{align-items:flex-start;flex-direction:column}nav{gap:10px 16px}.hero-actions{gap:10px}.actions button.primary{width:100%}.actions button:not(.primary){flex-grow:1}.foot{padding:18px 16px 28px}}@media(prefers-color-scheme:dark){.status.error{color:#ffb9a8}} @media(forced-colors:active){button.primary,.primary{border:1px solid ButtonText}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<header><div class="wrap bar"><a class="brand" href="index.html">解说 AI 开发中心</a><nav aria-label="网站导航"><a href="#prompt-title">生成 AI 提示词</a><a href="docs/index.html">用户教程</a><a href="skills/develop-jieshuo/index.html">开发技能</a><a href="llms.txt">AI 资料索引</a></nav></div></header>
+<main id="main" class="wrap" tabindex="-1">
+<p class="tag">解说开发 · Skill 2.1 资料兼容</p>
+<h1>让 AI 学会开发解说功能</h1>
+<p class="lead">输入你想实现的功能，自动生成包含解说开发规则、参考资料和你的需求的完整提示词。复制给 AI，即可开始编写插件、指令、手势功能、扩展工具和超级语音指令。</p>
+<div class="action hero-actions"><a href="skills/develop-jieshuo.zip" download>下载完整 Skill ZIP</a><a href="skills/develop-jieshuo/SKILL.md">在线阅读 SKILL.md</a></div>
+<section aria-labelledby="prompt-title">
+<h2 id="prompt-title">生成完整 AI 开发提示词</h2>
+<div class="panel generator">
+<noscript><p>需要启用 JavaScript 才能自动拼接和复制提示词。你仍可阅读下方开发资料，并将 Skill 入口网址和自己的需求一起发送给 AI。</p></noscript>
+<div id="prompt-controls" hidden>
+<div class="field"><label for="kind">开发类型</label><select id="kind" aria-describedby="kind-help"><option value="auto">自动判断（推荐）</option><option value="plugin">插件</option><option value="command">普通指令 / 普通语音指令</option><option value="gesture">手势绑定 / 手势功能</option><option value="tool">扩展工具</option><option value="voice">超级语音指令</option></select><p class="help" id="kind-help">不确定类型时保留“自动判断”；已知类型时选择对应资料，可以减少无关上下文。</p></div>
+<div class="field"><label for="request">请输入你的开发需求</label><textarea id="request" rows="5" required placeholder="例如：制作一个插件，读取当前焦点文字并朗读；没有焦点时给出提示，最后打包成 PPK 文件。" aria-describedby="request-help"></textarea><p class="help" id="request-help">可写功能、启动方式、目标应用、期望结果或错误提示。需求只在本页面拼接，不会自动发送给 AI 或服务器。</p><div class="actions"><button type="button" id="sample">填入示例（替换需求）</button><button type="button" id="clear">清空需求</button></div></div>
+<fieldset><legend>提示词包含方式</legend><label class="choice"><input type="radio" name="mode" value="links" checked><span>在线链接版（推荐）<small>生成精简提示词，要求 AI 实际访问技能和相应参考资料。适合有网页读取能力的 AI。</small></span></label><label class="choice"><input type="radio" name="mode" value="body"><span>附带开发资料正文<small>浏览器先下载选定资料，再将正文和需求一起复制。适合不能联网的 AI、普通聊天 API 的手动测试；内容较长。</small></span></label></fieldset>
+<details id="extra-details"><summary>按需添加高级开发资料（可选）</summary><p class="help">涉及自动化、内置类、网络等功能时选择相应资料。正文版默认只加载所选资料；自动判断类型时使用核心合并资料。</p><div class="subgrid">
+<label class="choice"><input type="checkbox" name="extra" value="click"><span>点击引擎与复杂指令</span></label>
+<label class="choice"><input type="checkbox" name="extra" value="androlua-ui"><span>AndroLua 界面与内置控件</span></label>
+<label class="choice"><input type="checkbox" name="extra" value="androlua-async"><span>线程、定时与事件监听</span></label>
+<label class="choice"><input type="checkbox" name="extra" value="androlua-network-files"><span>AndroLua 网络与文件</span></label>
+<label class="choice"><input type="checkbox" name="extra" value="androlua-catalog"><span>内置类目录及 LuaJava 桥接</span></label>
+<label class="choice"><input type="checkbox" name="extra" value="network"><span>HTTP 与网络请求</span></label>
+<label class="choice"><input type="checkbox" name="extra" value="ocr"><span>截图与 OCR</span></label>
+<label class="choice"><input type="checkbox" name="extra" value="actions"><span>内置动作</span></label>
+</div></details>
+<div id="load-panel" hidden class="field"><p class="help">正文需要从本站加载。选择具体类型、只添加必要资料可减少输入长度；如果 AI 上下文不足，改用链接版或上传相关文件。</p><div class="actions"><button type="button" id="load">生成正文提示词</button></div><p id="load-status" class="status" role="status" aria-live="polite"></p></div>
+<div class="preview-info"><label for="preview">完整提示词预览</label><span class="length" id="length">0 字符</span></div>
+<textarea id="preview" rows="10" readonly aria-describedby="preview-help" spellcheck="false"></textarea><p class="help" id="preview-help">修改需求或开发类型会自动更新链接版；正文版切换资料后需重新生成。复制内容包含完整需求，不只是网址。</p>
+<div class="actions"><button class="primary" type="button" id="copy">复制完整提示词</button><button type="button" id="select-all">选中全部提示词</button></div>
+<p id="copy-status" class="status" role="status" aria-live="polite"></p>
+</div>
+</div>
+</section>
+<section aria-labelledby="start"><h2 id="start">其他使用方式</h2><div class="grid">
+<article class="tile"><h3>直接交给 AI</h3><p>让支持网页访问的 AI 阅读技能入口和对应参考，不要仅凭网址编写。</p><a href="llms.txt">AI 资料索引 llms.txt</a></article>
+<article class="tile"><h3>一次读取核心资料</h3><p>包含开发约定和核心参考，供 AI 读取或手动上传。</p><a href="ai-reference.txt">打开核心开发资料</a></article>
+<article class="tile"><h3>安装 Skill</h3><p>下载完整技能包，再按目标客户端的要求安装或导入。</p><a href="skills/develop-jieshuo/index.html">开发技能目录</a></article>
+<article class="tile"><h3>学习解说使用</h3><p>面向用户的分篇教程，支持章节导航与全文搜索。</p><a href="docs/index.html">打开用户教程</a></article>
+</div></section>
+<section aria-labelledby="refs"><h2 id="refs">开发参考</h2><div class="panel"><ul class="linklist">
+<li><a href="skills/develop-jieshuo/references/runtime.md">Lua 运行环境与常用接口</a></li>
+<li><a href="skills/develop-jieshuo/references/commands.md">普通指令语法</a></li>
+<li><a href="skills/develop-jieshuo/references/gestures.md">手势绑定与方案内功能</a></li>
+<li><a href="skills/develop-jieshuo/references/tools.md">扩展工具开发</a></li>
+<li><a href="skills/develop-jieshuo/references/voice.md">超级语音开发</a></li>
+<li><a href="skills/develop-jieshuo/references/click/README.md">service.click(t) 点击引擎完整手册</a></li>
+<li><a href="skills/develop-jieshuo/references/androlua/README.md">com.androlua 内置类与 LuaJava 开发参考</a></li>
+<li><a href="skills/develop-jieshuo/api-index.json">机器可读 API 索引（声明不等于可调用保证）</a></li>
+<li><a href="skills/develop-jieshuo/references/packaging.md">项目结构、打包与检查</a></li>
+</ul></div></section>
+<section aria-labelledby="api"><h2 id="api">通过 API 使用</h2><div class="panel"><p>普通聊天 API 不会因为收到 Skill 链接就自动下载文件。调用端应主动获取系统提示词和相关开发资料的正文，再加入模型请求。</p><ul class="linklist"><li><a href="ai-system-prompt.txt">AI 系统提示词</a></li><li><a href="ai-context/index.json">按任务加载的上下文文件清单</a></li><li><a href="ai-context/click.txt">点击引擎上下文</a></li><li><a href="ai-context/androlua-catalog.txt">AndroLua 类目录上下文</a></li></ul></div></section>
+<section aria-labelledby="more"><h2 id="more">下载与维护</h2><div class="panel"><ul class="linklist"><li><a href="docs/jieshuo-user-guide.zip" download>用户教程 ZIP</a></li><li><a href="skills/develop-jieshuo/version.json">版本与 SHA-256 校验信息</a></li><li><a href="部署说明.md">部署与更新说明</a></li></ul><p class="meta">本页面不调用 AI API、不收集需求、不运行生成的代码，也不连接手机。MCP 后端需单独部署。开发示例仍需在目标 Android 和解说版本中验证。</p></div></section>
+</main>
+<footer class="wrap foot">解说 AI 开发中心 · 提示词生成器 · 适配 Skill 2.1 资料目录（非解说应用版本号）</footer>
+<script>
+(()=>{
+'use strict';
+const $=id=>document.getElementById(id);
+const base=location.protocol==='file:'?'https://jieshuo.ltd/ai/':new URL('./',location.href).href;
+const url=path=>new URL(path,base).href;
+// Downloaded HTML can still open the deployed documents; hosted copies use their own directory.
+if(location.protocol==='file:')document.querySelectorAll('a[href]').forEach(a=>{const h=a.getAttribute('href');if(!h.startsWith('#')&&!h.includes(':'))a.href=url(h);});
+const kind=$('kind'),request=$('request'),preview=$('preview'),copy=$('copy'),selectAll=$('select-all'),load=$('load');
+const labels={auto:'由 AI 根据需求判断',plugin:'插件',command:'普通指令 / 普通语音指令',gesture:'手势绑定 / 手势功能',tool:'扩展工具',voice:'超级语音指令'};
+const examples={auto:'制作一个读取当前焦点文字并朗读的解说插件。没有焦点或文字时给出提示，生成完整文件并打包为 PPK，提供安装和测试步骤。',plugin:'制作一个插件，读取当前焦点文字，复制到剪贴板并朗读结果；没有焦点时给出提示。提供完整 main.lua 和 PPK 安装包。',command:'编写普通指令：打开系统设置，有限次数查找“搜索”按钮并定位焦点，失败时给出提示。提供解说专用指令文本及测试方法。',gesture:'帮我将“读取当前焦点文字”的插件绑定到先下后右手势。能使用现成功能时不要编写新脚本，并说明如何选择及启用方案。',tool:'制作一个独立计数工具，具有增加、归零和关闭按钮，支持读屏反馈，生成完整 Lua 文件和 XPK 工具包。',voice:'制作超级语音指令，识别“复述加任意文字”，提取并朗读后面的内容。无关口令返回 false，生成完整 Lua 文件和 VPK 安装包。'};
+let loaded=null,revision=0,controller=null;
+const mode=()=>document.querySelector('input[name="mode"]:checked').value;
+const extras=()=>Array.from(document.querySelectorAll('input[name="extra"]:checked'),x=>x.value);
+const corePath=()=>kind.value==='auto'?'ai-reference.txt':`ai-context/${kind.value}.txt`;
+const files=()=>Array.from(new Set(['ai-system-prompt.txt',corePath(),...extras().map(x=>`ai-context/${x}.txt`)]));
+const key=()=>JSON.stringify(files());
+const status=(el,text,error=false)=>{el.textContent=text;el.classList.toggle('error',error);};
+function requestBlock(){return `\n\n【用户开发需求】\n${request.value.trim()}\n\n【交付要求】\n请先判断作品类型、运行环境和入口文件，依据已获取的资料核对所用接口及参数。提供完整文件（支持时打包）、安装或绑定步骤、成功与失败测试方法；如实说明语法检查、模拟测试和 Android 真机验证状态。缺少关键资料时明确说明，不编造接口或宣称已实测。`;}
+function constraints(){return '插件、手势方案内功能、扩展工具和超级语音以 Lua 为运行入口；普通指令与普通语音指令使用解说专用步骤文本；单纯手势绑定不必写代码。禁止用 JavaScript、TypeScript、Node.js、Python、Auto.js 或普通 Java 工程替代 Lua 入口。LuaJava 调用经过核对的 Java/Android 类不受此限制；辅助检查与打包脚本可用其他语言。不要把公开方法声明当成已验证可调用接口。';}
+function linkPrompt(){
+ const additional=extras().map(x=>`- ${url('ai-context/'+x+'.txt')}`);
+ const typed=kind.value==='auto'?`请先判断开发类型，并从清单选择与任务相符的正文和模板：${url('ai-context/index.json')}\n若无法逐份读取，可先读取核心合并资料：${url('ai-reference.txt')}`:`本次类型对应的开发资料（含参考和模板）：${url(corePath())}`;
+ return `请作为 Android 解说（Jieshuo）读屏开发助手，使用解说开发 Skill 完成以下任务。\n\n【必须实际读取的开发资料】\nSkill 入口：${url('skills/develop-jieshuo/SKILL.md')}\n开发资料导航：${url('llms.txt')}\n${typed}\n${additional.length?'本次选定的补充资料：\n'+additional.join('\n')+'\n':''}\n【按需核对】\n涉及 service.click(t)、postClick、loopClick、复杂自动化或选择器时，读取完整点击引擎资料：${url('ai-context/click.txt')}\n涉及 com.androlua、com.luajava、内置控件、Java 桥接时，读取类参考及相应分类：${url('skills/develop-jieshuo/references/androlua/README.md')}\n类和方法声明索引：${url('skills/develop-jieshuo/api-index.json')}（仅按需查询）。\n\n【开发规则】\n开发类型：${labels[kind.value]}。\n${constraints()}\n必须实际获取本次任务所需资料正文和模板，而非只看到链接或搜索摘要。不能访问时明确告知，请用户上传完整 Skill ZIP 或相关任务资料，不要凭猜测生成解说专用代码。\nSkill 下载：${url('skills/develop-jieshuo.zip')}${requestBlock()}`;
+}
+function bodyPrompt(){return `请作为 Android 解说（Jieshuo）读屏开发助手，根据下方提供的 Skill 开发资料完成任务。开发类型：${labels[kind.value]}。\n${constraints()}\n以下是浏览器取得的选定资料正文，并不代表全部接口都已加载。按实际提供内容核对接口与模板；需要未提供的资料时，说明缺失内容，若能联网再读取 ${url('llms.txt')} 中的相关文件，否则请用户补充。涉及复杂点击引擎或 AndroLua 内置类时尤其要核对对应完整参考。\n\n【已获取的参考资料】\n${loaded.entries.map(([path,text])=>`===== BEGIN ${path} =====\n${text}\n===== END ${path} =====`).join('\n\n')}${requestBlock()}`;}
+function refresh(){
+ const isBody=mode()==='body';$('load-panel').hidden=!isBody;
+ const valid=!isBody||(loaded&&loaded.key===key());
+ preview.value=valid?(isBody?bodyPrompt():linkPrompt()):'';
+ preview.placeholder=valid?'':'请先点击“生成正文提示词”，加载资料后这里会出现完整内容。';
+ $('length').textContent=preview.value.length.toLocaleString('zh-CN')+' 字符（非 Token 数）';
+ copy.disabled=!valid;selectAll.disabled=!valid;
+}
+function invalidate(){revision++;if(controller)controller.abort();controller=null;loaded=null;load.disabled=false;status($('load-status'),'');status($('copy-status'),'');refresh();}
+async function readText(path,signal){
+ const r=await fetch(url(path),{signal,cache:'no-cache',credentials:'omit'});
+ if(!r.ok)throw Error(`${path}：HTTP ${r.status}`);
+ const t=(await r.text()).trim();
+ if(!t||/text\/html/i.test(r.headers.get('content-type')||'')||/^\s*(?:<!doctype\s+html|<html\b)/i.test(t))throw Error(`${path}：没有获取到有效文本（可能是错误页）`);
+ if(t.length>800000)throw Error(`${path}：文件过大，请改用链接版或上传文件`);
+ return [path,t];
+}
+load.addEventListener('click',async()=>{
+ if(mode()!=='body')return;
+ const paths=files(),requestedKey=key(),job=++revision;loaded=null;
+ if(controller)controller.abort();
+ const ctrl=new AbortController();controller=ctrl;
+ load.disabled=true;refresh();status($('copy-status'),'');status($('load-status'),'正在读取选定开发资料…');
+ const timeout=setTimeout(()=>ctrl.abort(),30000);
+ try{
+   const entries=await Promise.all(paths.map(p=>readText(p,ctrl.signal)));
+   if(job!==revision)return;
+   loaded={key:requestedKey,entries};refresh();status($('load-status'),`已加载 ${entries.length} 份资料。请确认预览后点击“复制完整提示词”。`);
+ }catch(e){
+   if(job!==revision)return;
+   loaded=null;refresh();status($('load-status'),'无法生成正文提示词：'+(e.name==='AbortError'?'请求超时或取消':e.message)+'。可检查资料文件、在服务器页面重试或切换在线链接版。',true);
+ }finally{clearTimeout(timeout);if(job===revision){controller=null;load.disabled=false;}}
+});
+kind.addEventListener('change',invalidate);
+document.querySelectorAll('input[name="extra"],input[name="mode"]').forEach(x=>x.addEventListener('change',invalidate));
+request.addEventListener('input',()=>{status($('copy-status'),'');refresh();});
+$('sample').addEventListener('click',()=>{request.value=examples[kind.value];status($('copy-status'),'已填入示例，可继续修改。');refresh();request.focus();});
+$('clear').addEventListener('click',()=>{request.value='';status($('copy-status'),'已清空开发需求。');refresh();request.focus();});
+function ready(){if(!request.value.trim()){status($('copy-status'),'请先输入你的开发需求，再复制完整提示词。',true);request.focus();return false;}if(!preview.value){status($('copy-status'),'请先生成完整提示词。',true);return false;}return true;}
+function selectPreview(){preview.focus();preview.select();try{preview.setSelectionRange(0,preview.value.length);}catch(_){} }
+selectAll.addEventListener('click',()=>{if(!ready())return;selectPreview();status($('copy-status'),'已选中完整提示词，请使用系统复制功能。');});
+copy.addEventListener('click',async()=>{
+ if(!ready())return;
+ const value=preview.value;copy.disabled=true;
+ try{
+   if(!navigator.clipboard||!navigator.clipboard.writeText)throw Error('clipboard unavailable');
+   await navigator.clipboard.writeText(value);status($('copy-status'),'已复制完整提示词。现在可粘贴到 AI 对话中。');
+ }catch(_){
+   // The clipboard API can be unavailable on HTTP or in some embedded browsers.
+   // Never report success unless the browser reports it.
+   if(preview.value!==value){status($('copy-status'),'提示词已变化，请重新点击复制。',true);return;}
+   selectPreview();let ok=false;try{ok=!!document.execCommand('copy');}catch(_){}
+   status($('copy-status'),ok?'已复制完整提示词。现在可粘贴到 AI 对话中。':'自动复制不可用，已选中文本，请使用设备的复制功能。');
+ }finally{copy.disabled=mode()==='body'&&(!loaded||loaded.key!==key());}
+});
+$('prompt-controls').hidden=false;refresh();
+})();
+</script>
+</body>
+</html>

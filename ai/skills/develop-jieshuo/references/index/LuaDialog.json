@@ -1,0 +1,409 @@
+{
+  "class": "com.androlua.LuaDialog",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "AlertDialog",
+  "implements": "DialogInterface.OnClickListener",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "LuaDialog",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "Context context",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaDialog",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "Context context, int theme",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getTitle",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setTitle",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence title",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getMessage",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setMessage",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence message",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setIcon",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Drawable icon",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setButton",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence text",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setButton1",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence text",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setButton2",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence text",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setButton3",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence text",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setPosButton",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence text",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNegButton",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence text",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setNeuButton",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence text",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOkButton",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence text",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setCancelButton",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence text",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnClickListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "LuaDialog.OnClickListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setPositiveButton",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence text, DialogInterface.OnClickListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/layout.md"
+    },
+    {
+      "name": "setNegativeButton",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence text, DialogInterface.OnClickListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/layout.md"
+    },
+    {
+      "name": "setNeutralButton",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence text, DialogInterface.OnClickListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onClick",
+      "kind": "method",
+      "return": "void",
+      "parameters": "DialogInterface dialog, int which",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getView",
+      "kind": "method",
+      "return": "View",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setView",
+      "kind": "method",
+      "return": "void",
+      "parameters": "View view",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setItems",
+      "kind": "method",
+      "return": "void",
+      "parameters": "List<String> alist",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setItems",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String[] items",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAdapter",
+      "kind": "method",
+      "return": "void",
+      "parameters": "ListAdapter adp",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setSingleChoiceItems",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence[] items",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setSingleChoiceItems",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence[] items, int checkedItem",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setMultiChoiceItems",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence[] items",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setMultiChoiceItems",
+      "kind": "method",
+      "return": "void",
+      "parameters": "CharSequence[] items, int[] checkedItems",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getListView",
+      "kind": "method",
+      "return": "ListView",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnItemClickListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final AdapterView.OnItemClickListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnItemLongClickListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final AdapterView.OnItemLongClickListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnItemSelectedListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final AdapterView.OnItemSelectedListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnCancelListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "DialogInterface.OnCancelListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnDismissListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "DialogInterface.OnDismissListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "show",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/layout.md"
+    },
+    {
+      "name": "hide",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isShowing",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 39,
+  "field_count": 0,
+  "group": "ui",
+  "class_reference": "references/androlua/ui.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

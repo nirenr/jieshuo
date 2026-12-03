@@ -1,0 +1,56 @@
+{
+  "class": "com.luajava.LuaFunction",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "LuaObject",
+  "implements": "LuaMetaTable",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "__call",
+      "kind": "method",
+      "return": "T",
+      "parameters": "Object[] arg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "__index",
+      "kind": "method",
+      "return": "Object",
+      "parameters": "String key",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "__newIndex",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String key, Object value",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "call",
+      "kind": "method",
+      "return": "T",
+      "parameters": "Object... args",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 4,
+  "field_count": 0,
+  "group": "bridge",
+  "class_reference": "references/api/bridge-details.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

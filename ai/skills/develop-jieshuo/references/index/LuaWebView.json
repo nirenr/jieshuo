@@ -1,0 +1,216 @@
+{
+  "class": "com.androlua.LuaWebView",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "WebView",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "isWebViewDestroyed",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaWebView",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "Context context",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getSource",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadUrl",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String url",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getCurrUrl",
+      "kind": "method",
+      "return": "String",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnSourceSetListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "OnSourceSetListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAdsFilter",
+      "kind": "method",
+      "return": "void",
+      "parameters": "LuaFunction<Boolean> filter",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setAdsFilter",
+      "kind": "method",
+      "return": "void",
+      "parameters": "AdsFilter filter",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setProgressBarEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean visibility",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setProgressBar",
+      "kind": "method",
+      "return": "void",
+      "parameters": "ProgressBar pb",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setDownloadListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "DownloadListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnDownloadStartListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "final OnDownloadStartListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnDownloadCompleteListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "OnDownloadCompleteListener listener",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "destroy",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "onKeyDown",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int keyCode, KeyEvent event",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setOnKeyListener",
+      "kind": "method",
+      "return": "void",
+      "parameters": "View.OnKeyListener l",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "addJSInterface",
+      "kind": "method",
+      "return": "void",
+      "parameters": "JsInterface object, String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "addJsInterface",
+      "kind": "method",
+      "return": "void",
+      "parameters": "JsInterface object, String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setWebViewClient",
+      "kind": "method",
+      "return": "void",
+      "parameters": "LuaWebViewClient client",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "openFile",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String dir",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 20,
+  "field_count": 0,
+  "group": "ui",
+  "class_reference": "references/androlua/ui.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

@@ -1,0 +1,63 @@
+{
+  "class": "com.nirenr.talkman.util.StringUtil",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 7,
+  "methods": [
+    {
+      "name": "getSimilarityRatio",
+      "kind": "method",
+      "return": "float",
+      "parameters": "String str, String target",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "textEquals",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String text, String mLastHoverViewText",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "splitRow",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "String ss",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "splitRow2",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "String ss",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "split",
+      "kind": "method",
+      "return": "String[]",
+      "parameters": "String text, String reg",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "split2",
+      "kind": "method",
+      "return": "String[]",
+      "parameters": "String text, String reg",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "splitContent",
+      "kind": "method",
+      "return": "List<String>",
+      "parameters": "String text, String[] keywords",
+      "static": true,
+      "status": "declaration-only"
+    }
+  ]
+}

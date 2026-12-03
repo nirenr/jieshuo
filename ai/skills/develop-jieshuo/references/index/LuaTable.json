@@ -1,0 +1,179 @@
+{
+  "class": "com.luajava.LuaTable",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "LuaObject",
+  "implements": "Map<K, V>",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "clear",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "containsKey",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Object key",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "containsValue",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "Object value",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "entrySet",
+      "kind": "method",
+      "return": "Set<Entry<K, V>>",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "get",
+      "kind": "method",
+      "return": "V",
+      "parameters": "Object key",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/luajava.md"
+    },
+    {
+      "name": "isEmpty",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "keySet",
+      "kind": "method",
+      "return": "Set<K>",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "put",
+      "kind": "method",
+      "return": "V",
+      "parameters": "K key, V value",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/luajava.md"
+    },
+    {
+      "name": "putAll",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Map p1",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "remove",
+      "kind": "method",
+      "return": "V",
+      "parameters": "Object key",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isList",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "length",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "size",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/luajava.md"
+    },
+    {
+      "name": "values",
+      "kind": "method",
+      "return": "Collection<V>",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaTable",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaState L",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "insert",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int idx, Object table",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 16,
+  "field_count": 0,
+  "group": "bridge",
+  "class_reference": "references/api/bridge-details.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

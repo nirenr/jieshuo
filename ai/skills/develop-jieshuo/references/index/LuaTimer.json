@@ -1,0 +1,159 @@
+{
+  "class": "com.androlua.LuaTimer",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "TimerX",
+  "implements": "LuaGcable",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "gc",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaTimer",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext main, String src",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaTimer",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext main, String src, Object[] arg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaTimer",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext main, LuaObject func",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaTimer",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext main, LuaObject func, Object[] arg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaTimer",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "TimerTaskX task",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "start",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long delay, long period",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/async.md"
+    },
+    {
+      "name": "start",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long delay",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/async.md"
+    },
+    {
+      "name": "stop",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "related-reference",
+      "reference": "references/api/async.md"
+    },
+    {
+      "name": "setEnabled",
+      "kind": "method",
+      "return": "void",
+      "parameters": "boolean enabled",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "isEnabled",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getEnabled",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "setPeriod",
+      "kind": "method",
+      "return": "void",
+      "parameters": "long period",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getPeriod",
+      "kind": "method",
+      "return": "long",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 14,
+  "field_count": 0,
+  "group": "async",
+  "class_reference": "references/androlua/async.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

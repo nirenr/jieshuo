@@ -1,0 +1,1218 @@
+{
+ "count": 202,
+ "note": "Localized labels only. Availability/dispatch not guaranteed. Use actual UI language and confirm action effect.",
+ "actions": [
+  {
+   "enum": "COMMAND_START",
+   "zh-CN": "开头",
+   "default": "To top",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_END",
+   "zh-CN": "结尾",
+   "default": "To end",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_NOTHING",
+   "zh-CN": "无操作",
+   "default": "No command",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SLEEP",
+   "zh-CN": "延时",
+   "default": "Sleep",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_OFF_SCREEN",
+   "zh-CN": "关闭屏幕",
+   "default": "Lock screen",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_UNLOCK",
+   "zh-CN": "解锁",
+   "default": "Unlock",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_LOCK",
+   "zh-CN": "锁屏",
+   "default": "Lock device",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_GESTURE_SETTING",
+   "zh-CN": "手势设置",
+   "default": "Gesture scheme settings",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_VOICE_SETTING",
+   "zh-CN": "语音设置",
+   "default": "TTS settings",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_ACTION_SETTING",
+   "zh-CN": "@string/action_setting_title",
+   "default": "@string/action_setting_title",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_FEEDBACK_SETTING",
+   "zh-CN": "@string/feed_setting_title",
+   "default": "@string/feed_setting_title",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_HELP_FEED_SETTING",
+   "zh-CN": "帮助反馈",
+   "default": "Help and feedback",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_CONTENT_SETTING",
+   "zh-CN": "@string/content_setting_title",
+   "default": "@string/content_setting_title",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_NOTIFICATION_SETTING",
+   "zh-CN": "@string/notification_settings_title",
+   "default": "@string/notification_settings_title",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_LEFT_SHORTCUT",
+   "zh-CN": "左快捷功能",
+   "default": "Left shortcut",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RIGHT_SHORTCUT",
+   "zh-CN": "右快捷功能",
+   "default": "Right shortcut",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_MY_LOCATION",
+   "zh-CN": "我的位置",
+   "default": "My location",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_WHERE_I",
+   "zh-CN": "我在哪里",
+   "default": "Where am I",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_CURRENT_LOCATION",
+   "zh-CN": "当前位置",
+   "default": "Current location",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_VERIFICATION",
+   "zh-CN": "验证码",
+   "default": "Get CAPTCHA",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_VERIFICATION2",
+   "zh-CN": "验证码识别",
+   "default": "Recognize CAPTCHA",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_VERIFICATION3",
+   "zh-CN": "识别验证码",
+   "default": "Identify CAPTCHA",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_GESTURE_HELP",
+   "zh-CN": "手势说明",
+   "default": "Gesture scheme description",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_GESTURE_HELP2",
+   "zh-CN": "手势帮助",
+   "default": "Gesture scheme help",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_VIRTUAL_SCREEN",
+   "zh-CN": "虚拟屏幕",
+   "default": "Virtual screen",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_PLAY_CONTROL",
+   "zh-CN": "播放控制",
+   "default": "Playback control",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_READ_MODE",
+   "zh-CN": "阅读模式",
+   "default": "Reading mode",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_VERBATIM_SPEAK",
+   "zh-CN": "逐字解释",
+   "default": "Character by character browsing mode",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_VERBATIM_SPEAK2",
+   "zh-CN": "逐字朗读",
+   "default": "Spell current focus",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_PREVIOUS_SECTION",
+   "zh-CN": "上个标题",
+   "default": "Previous heading",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_NEXT_SECTION",
+   "zh-CN": "下个标题",
+   "default": "Next heading",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_PREVIOUS_LINK",
+   "zh-CN": "上个链接",
+   "default": "Previous link",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_NEXT_LINK",
+   "zh-CN": "下个链接",
+   "default": "Next link",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_PREVIOUS_CONTROL",
+   "zh-CN": "上个控件",
+   "default": "Previous control",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_NEXT_CONTROL",
+   "zh-CN": "下个控件",
+   "default": "Next control",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_PREVIOUS_FOCUS",
+   "zh-CN": "上个焦点",
+   "default": "Previous focusable element",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_NEXT_FOCUS",
+   "zh-CN": "下个焦点",
+   "default": "Next focusable element",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_PREVIOUS_PAGE",
+   "zh-CN": "上一页",
+   "default": "Previous page",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_NEXT_PAGE",
+   "zh-CN": "下一页",
+   "default": "Next page",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_PREVIOUS_SCROLL",
+   "zh-CN": "向上滚动",
+   "default": "Scroll back",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_NEXT_SCROLL",
+   "zh-CN": "向下滚动",
+   "default": "Scroll forward",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_PREVIOUS_PROGRESS",
+   "zh-CN": "减少进度",
+   "default": "Decrease slider value",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_NEXT_PROGRESS",
+   "zh-CN": "增加进度",
+   "default": "Increase slider value",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_LOWER_VOLUME",
+   "zh-CN": "减小音量",
+   "default": "Decrease media volume",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RAISE_VOLUME",
+   "zh-CN": "增大音量",
+   "default": "Increase media volume",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_NOW_TIME",
+   "zh-CN": "现在时间",
+   "default": "Current time",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TIMER_MODE",
+   "zh-CN": "计时器",
+   "default": "Timer",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TIMER_START",
+   "zh-CN": "开始计时",
+   "default": "Start timer",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_QUICK_MODE",
+   "zh-CN": "快速浏览",
+   "default": "Quick browsing",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SEND_LOG",
+   "zh-CN": "发送日志",
+   "default": "Share logs",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_CLICK",
+   "zh-CN": "点击",
+   "default": "Click",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_LONG_CLICK",
+   "zh-CN": "长按",
+   "default": "Long press",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_ACCESSIBILITY_SETTINGS",
+   "zh-CN": "辅助功能",
+   "default": "Accessibility settings",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TRANS",
+   "zh-CN": "翻译",
+   "default": "Translation",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_DISABLE_DIM_SCREEN",
+   "zh-CN": "退出黑屏",
+   "default": "Disable curtain",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_ENABLE_DIM_SCREEN",
+   "zh-CN": "黑屏模式",
+   "default": "Enable curtain",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_ENABLE_DIM_SCREEN2",
+   "zh-CN": "调暗屏幕",
+   "default": "Dim the screen",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_CLIPBOARD",
+   "zh-CN": "剪切板",
+   "default": "Clipboard history",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_FAVORITES",
+   "zh-CN": "收藏夹",
+   "default": "Favorites",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_INPUT_METHOD",
+   "zh-CN": "输入法",
+   "default": "Input",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_ADVANCED_MENU",
+   "zh-CN": "高级菜单",
+   "default": "Recognition menu",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_PASTE",
+   "zh-CN": "粘贴",
+   "default": "Paste",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_COPY",
+   "zh-CN": "复制",
+   "default": "Copy",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_APPEND_COPY",
+   "zh-CN": "追加复制",
+   "default": "Append",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_LONG_COPY",
+   "zh-CN": "长复制",
+   "default": "List copying",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_RECENTS",
+   "zh-CN": "最近任务",
+   "default": "Recent applications",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_CLEAN",
+   "zh-CN": "清空",
+   "default": "Clear",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_NOTIFICATION_BOX",
+   "zh-CN": "通知盒子",
+   "default": "Notification box",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_UP_TAP",
+   "zh-CN": "抬手激活",
+   "default": "Lift to activate",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TAP_MODE",
+   "zh-CN": "点击浏览",
+   "default": "Tapping to move focus mode",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_NODE_MODE",
+   "zh-CN": "节点浏览",
+   "default": "Node browsing mode",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_HOME",
+   "zh-CN": "主屏幕",
+   "default": "Home screen",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_BACK",
+   "zh-CN": "返回",
+   "default": "Go back",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RAW_CLICK",
+   "zh-CN": "模拟点击",
+   "default": "Direct click",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RAW_LONG_CLICK",
+   "zh-CN": "模拟长按",
+   "default": "Direct long press",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RAW_SWIPE_LEFT",
+   "zh-CN": "模拟左滑",
+   "default": "Direct swipe left",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RAW_SWIPE_RIGHT",
+   "zh-CN": "模拟右滑",
+   "default": "Direct swipe right",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RAW_SWIPE_UP",
+   "zh-CN": "模拟上滑",
+   "default": "Direct swipe up",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RAW_SWIPE_DOWN",
+   "zh-CN": "模拟下滑",
+   "default": "direct swipe down",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_LONG_EDIT",
+   "zh-CN": "长文本编辑",
+   "default": "edit current text",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_ACTION_MENU",
+   "zh-CN": "操作菜单",
+   "default": "Functions menu",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_MAIN_MENU",
+   "zh-CN": "主菜单",
+   "default": "Main menu",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_CHAR_MODE",
+   "zh-CN": "逐字浏览",
+   "default": "Character by character browsing mode",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_AUTO_NEXT",
+   "zh-CN": "自动浏览",
+   "default": "Automatic browsing",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_AUTO_READ",
+   "zh-CN": "自动朗读",
+   "default": "Automatic reading",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SPLIT_MODE",
+   "zh-CN": "拆分浏览",
+   "default": "Granular browsing mode",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SPLIT_EDIT",
+   "zh-CN": "拆分编辑",
+   "default": "Granular editing mode",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_ALL_SPEAK",
+   "zh-CN": "全屏朗读",
+   "default": "Read the whole screen",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_ALL_TEXT",
+   "zh-CN": "全文浏览",
+   "default": "Full text editing",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_LIST_MODE",
+   "zh-CN": "列表浏览",
+   "default": "List browsing",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_ALL_SELECT",
+   "zh-CN": "全文选取",
+   "default": "Full text selection",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_VOICE_HELPER",
+   "zh-CN": "语音助手",
+   "default": "Voice assistant",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_VOICE_INPUT",
+   "zh-CN": "语音输入",
+   "default": "Voice dictation",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_PLUGIN",
+   "zh-CN": "扩展插件",
+   "default": "Extensions",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TOOL",
+   "zh-CN": "扩展工具",
+   "default": "Tools",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_OCR",
+   "zh-CN": "图片识别",
+   "default": "Recognize image",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_OCR_TEXT",
+   "zh-CN": "文字识别",
+   "default": "Recognize text on the current screen",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_MAIN_SETTING",
+   "zh-CN": "程序设置",
+   "default": "Screen reader settings",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_CAMERA",
+   "zh-CN": "解说相机",
+   "default": "Jieshuo Camera",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_DISABLE_TOUCH",
+   "zh-CN": "暂停触摸浏览",
+   "default": "Suspend browse by touch",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_DISABLE_FEEDBACK",
+   "zh-CN": "暂停语音反馈",
+   "default": "Suspend speech feedback and browse by touch",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_NOTIFICATIONS",
+   "zh-CN": "打开通知栏",
+   "default": "Notification bar",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_NOTIFICATIONS",
+   "zh-CN": "通知栏",
+   "default": "Notification shade",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_BATTERY_LEVEL",
+   "zh-CN": "电池电量",
+   "default": "Battery level",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_BATTERY",
+   "zh-CN": "电量",
+   "default": "Current battery level",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_QUICK_MENU",
+   "zh-CN": "快捷菜单",
+   "default": "Current per-app gestures menu",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_GESTURES_EDIT",
+   "zh-CN": "编辑手势",
+   "default": "Edit current Per-App gesture scheme",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_ADVANCED_SETTING",
+   "zh-CN": "高级设置",
+   "default": "Advanced settings",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_MANAGER_SETTING",
+   "zh-CN": "资源管理",
+   "default": "Resource manager",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_ALL_SPEAK2",
+   "zh-CN": "全文朗读",
+   "default": "Read everything",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SUPPER_MODE",
+   "zh-CN": "强力模式",
+   "default": "Enhanced detailed focusing mode",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_VIRTUAL_NAVI",
+   "zh-CN": "虚拟导航",
+   "default": "Virtual navigation",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_OCR_FOCUS",
+   "zh-CN": "焦点识别",
+   "default": "Recognize text of the current focused element",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RAW_TAP",
+   "zh-CN": "指点模式",
+   "default": "Passthrough mode",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_AUTO_PREVIOUS",
+   "zh-CN": "向上浏览",
+   "default": "Backwards automatic browsing",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_ACTON",
+   "zh-CN": "操作",
+   "default": "Actions",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_LINKS",
+   "zh-CN": "链接",
+   "default": "Open an URL",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TAKE_SCREENSHOT",
+   "zh-CN": "截屏",
+   "default": "Take a screenshot",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_QUICK_SETTINGS",
+   "zh-CN": "控制中心",
+   "default": "Quick settings",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_POWER_DIALOG",
+   "zh-CN": "关机菜单",
+   "default": "Power menu",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_OFF_SCREEN_2",
+   "zh-CN": "关屏",
+   "default": "Screen lock",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RAW_DOUBLE_TAP",
+   "zh-CN": "模拟双击",
+   "default": "[Double tap]",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_PREVIOUS_GRANULARITY_ITEM",
+   "zh-CN": "上个导航项目",
+   "default": "Previous element of the specified type",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_NEXT_GRANULARITY_ITEM",
+   "zh-CN": "下个导航项目",
+   "default": "Next element of the specified type",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_PREVIOUS_GRANULARITY",
+   "zh-CN": "上个导航类型",
+   "default": "Previous navigation type",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_NEXT_GRANULARITY",
+   "zh-CN": "下个导航类型",
+   "default": "Next navigation type",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SELECT_GRANULARITY_MODE",
+   "zh-CN": "选择导航类型",
+   "default": "Select navigation type",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_APP",
+   "zh-CN": "程序",
+   "default": "Application",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_SPLIT_SCREEN",
+   "zh-CN": "分屏",
+   "default": "Split screen view",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_NEXT_CHAR",
+   "zh-CN": "下个字符",
+   "default": "Next character",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_PREVIOUS_CHAR",
+   "zh-CN": "上个字符",
+   "default": "Previous character",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_NEXT_WORD",
+   "zh-CN": "下个字词",
+   "default": "Next word",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_PREVIOUS_WORD",
+   "zh-CN": "上个字词",
+   "default": "Previous word",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_NEXT_ROW",
+   "zh-CN": "下个句子",
+   "default": "Next sentence",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_PREVIOUS_ROW",
+   "zh-CN": "上个句子",
+   "default": "Previous sentence",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_NEXT_PARAGRAPH",
+   "zh-CN": "下个段落",
+   "default": "Next paragraph",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_PREVIOUS_PARAGRAPH",
+   "zh-CN": "上个段落",
+   "default": "Previous paragraph",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TO_HEAD_SET_KEY",
+   "zh-CN": "播放暂停",
+   "default": "Play or pause",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_EDIT_DICT",
+   "zh-CN": "编辑词典",
+   "default": "Edit dictionary",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TOGGLE_TTS_ENGINE",
+   "zh-CN": "切换语音库",
+   "default": "Switch the currently used TTS engine",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SPEAK_LIGHT",
+   "zh-CN": "当前亮度",
+   "default": "Speak current lighting",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_ADD_CONTENT_BLACKLIST",
+   "zh-CN": "添加内容黑名单",
+   "default": "Add content blacklist",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_MEDIA_PREVIOUS",
+   "zh-CN": "上一曲",
+   "default": "Previous media",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_MEDIA_NEXT",
+   "zh-CN": "下一曲",
+   "default": "Next media",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_PREVIOUS_WINDOW",
+   "zh-CN": "上个窗口",
+   "default": "Previous screen area",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_NEXT_WINDOW",
+   "zh-CN": "下个窗口",
+   "default": "Next screen area",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SHOW_NODEINFO",
+   "zh-CN": "节点详情",
+   "default": "Properties of the currently focused node",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SET_PROFILES",
+   "zh-CN": "情景模式",
+   "default": "Profiles",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SET_TTS_ENGINE",
+   "zh-CN": "选择语音库",
+   "default": "Select TTS engine",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SPEAK_NET",
+   "zh-CN": "网络信息",
+   "default": "Speak network information",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SPEAK_TIME",
+   "zh-CN": "时间电量",
+   "default": "Speak time and battery level",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_AUTO_OCR",
+   "zh-CN": "自动OCR识别",
+   "default": "Automatically use OCR",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_DISABLED_HOTKEY",
+   "zh-CN": "暂停快捷键",
+   "default": "Disable hotkeys",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_FALSE_TOUCH_PREVENTION",
+   "zh-CN": "防误触模式",
+   "default": "Lock touch",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_DISABLE_ASYNC_TTS",
+   "zh-CN": "暂停副语音合成",
+   "default": "Suspend secondary TTS engine",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_DISABLE_MAIN_TTS",
+   "zh-CN": "暂停主语音合成",
+   "default": "Suspend main TTS engine",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_START_LOG",
+   "zh-CN": "开始记录日志",
+   "default": "Enable logging",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RECOGNITION_CAPTION",
+   "zh-CN": "朗读字幕",
+   "default": "Recognize subtitles",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_AUTO_TRANS",
+   "zh-CN": "自动翻译",
+   "default": "Automatic translation",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_VIRTUAL_TABLE",
+   "zh-CN": "表格识别",
+   "default": "Identify form",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_INCALL_MODE",
+   "zh-CN": "听筒模式",
+   "default": "Earpiece mode",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_EDIT_NODE_NAME",
+   "zh-CN": "编辑焦点别名",
+   "default": "Edit node alias",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_PAUSE_TIMER",
+   "zh-CN": "暂停计时",
+   "default": "Pause timer",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SHOW_INPUT_METHOD_PICKER",
+   "zh-CN": "选择输入法",
+   "default": "Change input method",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RAISE_SCR_VOLUME",
+   "zh-CN": "增大读屏音量",
+   "default": "Increase accessibility volume",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_LOWER_SCR_VOLUME",
+   "zh-CN": "减小读屏音量",
+   "default": "Decrease accessibility volume",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SPEED_TO_FAST",
+   "zh-CN": "加快语速",
+   "default": "Increase speech rate",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SPEED_TO_SLOW",
+   "zh-CN": "减慢语速",
+   "default": "Decrease speech rate",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SPEAK_ALL_NOTIFICATION",
+   "zh-CN": "朗读全部通知",
+   "default": "Read all notifications",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_PASTE_FROM_CLOUD",
+   "zh-CN": "从云剪切板粘贴",
+   "default": "Paste from cloud clipboard",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_COPY_TO_CLOUD",
+   "zh-CN": "复制到云剪切板",
+   "default": "Copy to cloud clipboard",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RAW_LEFT_SWIPE",
+   "zh-CN": "左滑翻页",
+   "default": "Direct scroll left",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RAW_RIGHT_SWIPE",
+   "zh-CN": "右滑翻页",
+   "default": "Direct scroll right",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RAW_UP_SWIPE",
+   "zh-CN": "上滑翻页",
+   "default": "Direct scroll up",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RAW_DOWN_SWIPE",
+   "zh-CN": "下滑翻页",
+   "default": "Direct scroll down",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_DISABLE_EDGE_GESTURE",
+   "zh-CN": "暂停边缘手势",
+   "default": "Suspend edge gestures",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_MEDIA_FAST_FORWARD",
+   "zh-CN": "快进",
+   "default": "Fast forward",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_MEDIA_REWIND",
+   "zh-CN": "快退",
+   "default": "Rewind",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_SELECTION_MODE",
+   "zh-CN": "选择模式",
+   "default": "Selection mode",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_WEB_ACTIVITY",
+   "zh-CN": "解说-浏览器",
+   "default": "Jieshuo web browser",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_EDIT_ACTIVITY",
+   "zh-CN": "解说-编辑器",
+   "default": "Jieshuo text editor",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_IMAGE_TO_TEXT",
+   "zh-CN": "图片描述",
+   "default": "Describe currently focused item",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_IMAGE_TO_TEXT2",
+   "zh-CN": "图片描述全屏",
+   "default": "Describe entire screen",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_PICTURE_DESCRIPTION",
+   "zh-CN": "图像理解",
+   "default": "Detailed description of focused item",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_PICTURE_DESCRIPTION2",
+   "zh-CN": "图像理解全屏",
+   "default": "Detailed description of entire screen",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_AUTO_LIST_SPEAK",
+   "zh-CN": "自动朗读消息",
+   "default": "Automatically read chat messages",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_AUTO_LIST_SPEAK_HISTORY",
+   "zh-CN": "自动朗读消息记录",
+   "default": "Automatic chat messages history",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_ACCEPT_CALL",
+   "zh-CN": "接听电话",
+   "default": "Answer call",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_END_CALL",
+   "zh-CN": "挂断电话",
+   "default": "End call",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_PAUSE_A11Y_VOLUME",
+   "zh-CN": "暂停无障碍音量",
+   "default": "Suspend the use of accessibility volume",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_LONG_HOLD",
+   "zh-CN": "点击按住",
+   "default": "Long press and hold",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_RECOGNITION_ICON",
+   "zh-CN": "图标识别",
+   "default": "Recognize the focused icon",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_CHAT_HISTORY",
+   "zh-CN": "对话记录",
+   "default": "Chat history",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_VOICE_PICTURE_DESCRIPTION",
+   "zh-CN": "语音询问",
+   "default": "Inquire by voice about current focus",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_VOICE_PICTURE_DESCRIPTION2",
+   "zh-CN": "语音询问全屏",
+   "default": "Inquire by Voice About the Entire Screen",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_VIDEO_DESCRIPTION",
+   "zh-CN": "视频描述",
+   "default": "Video description",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_ALL_NODE",
+   "zh-CN": "全部节点",
+   "default": "Show all nodes",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_NODE_MENU",
+   "zh-CN": "焦点菜单",
+   "default": "Focus menu",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_TAKE_SCREENSHOT2",
+   "zh-CN": "焦点截屏",
+   "default": "Take a screenshot of current focus",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_VOICE_INPUT_MODE",
+   "zh-CN": "听写模式",
+   "default": "continuous voice dictation",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_PAUSE_GESTURE",
+   "zh-CN": "暂停读屏手势",
+   "default": "Suspend screen reader gestures",
+   "status": "localized-label-only"
+  },
+  {
+   "enum": "COMMAND_GRID_MODE",
+   "zh-CN": "网格模式",
+   "default": "Screen Grid mode",
+   "status": "localized-label-only"
+  }
+ ]
+}

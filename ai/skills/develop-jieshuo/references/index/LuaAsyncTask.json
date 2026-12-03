@@ -1,0 +1,106 @@
+{
+  "class": "com.androlua.LuaAsyncTask",
+  "kind": "class",
+  "modifiers": "public",
+  "extends": "AsyncTaskX",
+  "implements": "LuaGcable",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "gc",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaAsyncTask",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext luaContext, long delay, LuaObject callback",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaAsyncTask",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext luaContext, String src, LuaObject callback",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaAsyncTask",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext luaContext, LuaObject func, LuaObject callback",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "LuaAsyncTask",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaContext luaContext, LuaObject func, LuaObject update, LuaObject callback",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "execute",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": false,
+      "modifiers": "public",
+      "throws": "IllegalArgumentException, ArrayIndexOutOfBoundsException, LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "update",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Object msg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "update",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String msg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "update",
+      "kind": "method",
+      "return": "void",
+      "parameters": "int msg",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 9,
+  "field_count": 0,
+  "group": "async",
+  "class_reference": "references/androlua/async.md",
+  "scope_note": "仅本类直接公开声明；继承方法查看父类；构造、字段、回调均不保证 Lua 可调用。"
+}

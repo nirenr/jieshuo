@@ -1,0 +1,56 @@
+{
+  "class": "com.luajava.JavaFunction",
+  "kind": "class",
+  "modifiers": "abstract public",
+  "extends": "",
+  "implements": "",
+  "status": "declarations-not-runtime-guarantee",
+  "methods": [
+    {
+      "name": "execute",
+      "kind": "method",
+      "return": "int",
+      "parameters": "",
+      "static": false,
+      "modifiers": "abstract public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    },
+    {
+      "name": "JavaFunction",
+      "kind": "constructor",
+      "return": "",
+      "parameters": "LuaState L",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "getParam",
+      "kind": "method",
+      "return": "LuaObject",
+      "parameters": "int idx",
+      "static": false,
+      "modifiers": "public",
+      "throws": "",
+      "status": "declaration-only"
+    },
+    {
+      "name": "register",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String name",
+      "static": false,
+      "modifiers": "public",
+      "throws": "LuaException",
+      "status": "declaration-only"
+    }
+  ],
+  "fields": [],
+  "count": 4,
+  "field_count": 0,
+  "group": "bridge",
+  "class_reference": "references/api/bridge-details.md",
+  "scope_note": "识别/排错用声明；不直接操作桥接内核、宿主、敏感配置或动态加载入口。"
+}

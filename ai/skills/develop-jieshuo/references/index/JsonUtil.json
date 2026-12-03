@@ -1,0 +1,159 @@
+{
+  "class": "com.nirenr.talkman.JsonUtil",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 19,
+  "methods": [
+    {
+      "name": "reset2",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "readName",
+      "kind": "method",
+      "return": "Map<String, String>",
+      "parameters": "String path",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "read",
+      "kind": "method",
+      "return": "Map<String, String>",
+      "parameters": "String path",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "read2",
+      "kind": "method",
+      "return": "Map<String, String>",
+      "parameters": "String path",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "save",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String path, Map<String, String> map",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "save",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String path, JSONObject json",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "load",
+      "kind": "method",
+      "return": "ArrayList<String>",
+      "parameters": "String path",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "save",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String path, List<String> map",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "saveText",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String path, List<String> map",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "reset",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadJson",
+      "kind": "method",
+      "return": "OcrResult.OcrItem[]",
+      "parameters": "String dir, String path",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadJson",
+      "kind": "method",
+      "return": "OcrResult.OcrItem[]",
+      "parameters": "String path",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "load",
+      "kind": "method",
+      "return": "TimerData",
+      "parameters": "String dir, String path",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toMap",
+      "kind": "method",
+      "return": "HashMap<String, Object>",
+      "parameters": "JSONObject json",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "readCmd",
+      "kind": "method",
+      "return": "HashMap<String, String>",
+      "parameters": "Context context",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getCmd",
+      "kind": "method",
+      "return": "String",
+      "parameters": "TalkManAccessibilityService service, String menu",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "toSet",
+      "kind": "method",
+      "return": "Set<String>",
+      "parameters": "JSONArray array",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadHistoryData",
+      "kind": "method",
+      "return": "ArrayList<HistoryData>",
+      "parameters": "String path",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "saveHistoryData",
+      "kind": "method",
+      "return": "void",
+      "parameters": "String path, ArrayList<HistoryData> history",
+      "static": true,
+      "status": "declaration-only"
+    }
+  ]
+}

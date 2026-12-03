@@ -1,0 +1,16 @@
+{
+  "class": "com.nirenr.talkman.OnScrolledListener",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 1,
+  "methods": [
+    {
+      "name": "onScrolled",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "AccessibilityNodeInfo node",
+      "static": false,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    }
+  ]
+}

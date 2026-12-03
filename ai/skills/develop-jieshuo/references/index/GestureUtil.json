@@ -1,0 +1,128 @@
+{
+  "class": "com.nirenr.talkman.util.GestureUtil",
+  "status": "declarations-not-runtime-guarantee",
+  "count": 15,
+  "methods": [
+    {
+      "name": "isRotorGesture",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int gestureId",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "isRotorGestureName",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String name",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "clear",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": true,
+      "status": "related-reference",
+      "reference": "references/api/actions.md"
+    },
+    {
+      "name": "clearNameMap",
+      "kind": "method",
+      "return": "void",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getNameMap",
+      "kind": "method",
+      "return": "HashMap<String, String>",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getDefMap",
+      "kind": "method",
+      "return": "HashMap<String, String>",
+      "parameters": "",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getDefMap2",
+      "kind": "method",
+      "return": "String",
+      "parameters": "String g, String k",
+      "static": true,
+      "status": "declaration-only"
+    },
+    {
+      "name": "GestureUtil",
+      "kind": "constructor",
+      "return": "constructor",
+      "parameters": "TalkManAccessibilityService service",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "reload",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadGesturePackage",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "String path",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "loadGesturePackage",
+      "kind": "method",
+      "return": "void",
+      "parameters": "Set<String> path",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "doGestureFile",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int gestureId, AccessibilityNodeInfo focusView",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "hasGestureFling",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int gestureId, AccessibilityNodeInfo focusView",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "getGestureFling",
+      "kind": "method",
+      "return": "String",
+      "parameters": "int gestureId, AccessibilityNodeInfo focusView",
+      "static": false,
+      "status": "declaration-only"
+    },
+    {
+      "name": "doGestureFile",
+      "kind": "method",
+      "return": "boolean",
+      "parameters": "int mGestureId, int gestureId, AccessibilityNodeInfo focusView",
+      "static": false,
+      "status": "declaration-only"
+    }
+  ]
+}
